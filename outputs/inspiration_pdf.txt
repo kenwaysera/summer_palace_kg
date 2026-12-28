@@ -1,0 +1,90 @@
+GraphRAG+知识图谱可视化--凡⼈修仙传
+GraphRAG（GraphRetrieval-AugmentedGeneration）是传统RAG（Retrieval-Augmented
+Generation）的⼀种扩展形式，它通过引⼊知识图谱（KnowledgeGraph）来增强信息检索和⽣成
+的质量。下⾯我们从核⼼逻辑、区别以及⼀个通俗案例来详细解释。
+🧠GraphRAG的核⼼逻辑
+GraphRAG的核⼼思想是：
+利⽤知识图谱中的结构化关系信息，辅助模型更精准地理解查询意图，并在海量数据中找到最相关的
+信息进⾏⽣成。
+它的关键技术包括：
+1. 构建或使⽤已有知识图谱：将实体与实体之间的关系以图的形式表⽰。
+2. 图检索（Graph-basedRetrieval）：根据⽤⼾问题，在知识图谱中查找相关的实体和关系。
+3. 图增强⽣成（Graph-enhancedGeneration）：结合图中检索到的路径或⼦图信息，⽣成更准
+确、连贯的回答。
+这种⽅式不仅依赖⽂档⽂本，还利⽤了实体之间的语义关联，从⽽提升了回答的深度和准确性。
+🔄环境配置
+OneApi安装和部署
+✅OneAPI是什么
+官⽅介绍：是OpenAI接⼝的管理、分发系统,⽀持Azure、AnthropicClaude、GooglePaLM2&
+Gemini、智谱ChatGLM、百度⽂⼼⼀⾔、讯⻜星⽕认知、阿⾥通义千问、360智脑以及腾讯混元
+🖍 项⽬地址:https://github.com/songquanpeng/one-api
+
+🌐创建渠道和令牌
+🧱构建GraphRAG
+📥2.1下载源码
+⼀键三连,评论区领取
+💻2.2构建项⽬
+使⽤PyCharm创建⼀个新的Python项⽬，并为其配置虚拟环境。
+• 项⽬名称： GraphragTest 
+📁2.3将相关代码拷⻉到项⽬⼯程中
+直接将下载的⽂件夹中的所有内容复制到新建项⽬的⽬录中。
+📦2.4安装项⽬依赖
+在终端运⾏以下命令安装所需的依赖包：
+pip install -r requirements.txt
+⚠注意：每个软件包都指定了本次测试所⽤的固定版本号。本视频使⽤的 graphrag 版本为0.3.0
+（最新）。
+📁2.5创建GraphRAG所需⽂件夹
+在当前项⽬下创建⼀个⾃定义⽂件夹 ragtest ，后续操作均在此⽬录下进⾏。
+mkdir ragtest
+cd ragtest
+
+mkdir input
+mkdir inputs
+mkdir cache
+📄2.6准备测试⽂档
+我们以《凡⼈修仙传》⽩话⽂前4章作为测试⽂本：
+⚠将 other/text/ ⽬录下的 1-4.txt ⽂件复制到 ragtest/input ⽂件夹中。
+🔧2.7初始化GraphRAG
+执⾏以下命令初始化GraphRAG索引结构：
+python -m graphrag.index --init --root ./
+⚙2.8设置参数
+编辑 .env 和 settings.yaml ⽂件：
+📌提⽰：可参考 other/temp ⽂件夹下的 .env 和 settings.yaml ⽰例⽂件，直接复制即
+可适配阿⾥通义千问⼤模型。
+🎯2.9优化提⽰词
+运⾏以下命令对提⽰词进⾏调优（适合中⽂）：
+python -m graphrag.prompt_tune --config ./settings.yaml --root ./ --no-
+entity-types --language Chinese --output ./prompts
+🔍2.10构建索引
+最后构建完整的知识图谱索引：
+python -m graphrag.index --root ./
+🧪3、测试GraphRAG
+
+请将 utils ⽂件夹复制到 ragtest 根⽬录下以便进⾏测试。
+📜3.1运⾏main.py脚本
+⚠注意事项：
+• 修改 main.py 中的输⼊路径为你的实际路径，例如：
+• INPUT_DIR = 
+"/your/project/path/GraphragTest/ragtest/inputs/artifacts"• 配置好⼤模型连接信息。
+• 指定向量数据库集合名（如 entity_description_embeddings ），根据实际情况修改：
+• description_embedding_store = 
+LanceDBVectorStore(collection_name="entity_description_embeddings")
+🧪3.2运⾏apiTest.py测试接⼝
+在另⼀个终端窗⼝中运⾏如下命令启动API测试：
+python apiTest.py
+确保 main.py 已成功运⾏后再执⾏此步骤。
+🗺3.3使⽤Neo4j可视化知识图谱
+访问Neo4j在线平台并注册账号，创建实例后打开查询界⾯：
+🌐Neo4j在线平台
+⚠注意事项：
+• 修改 neoo4jTest.py 中的路径为你的项⽬路径：
+• GRAPHRAG_FOLDER="/your/project/path/GraphragTest/ragtest/inputs/arti
+facts"
+• 配置Neo4j的数据库连接信息（⽤⼾名、密码、URI等）。
+🌐3.4使⽤3D图可视化知识图谱
+运⾏以下脚本以⽣成交互式3D图谱：
+⚠修改 graphrag3dknowledge.py 中的路径为你的实际路径：
+directory = '/your/project/path/GraphragTest/ragtest/inputs/artifacts'
+
+🎉⾄此，GraphRAG的构建与测试流程已完成！你可以通过API查询、Neo4j或3D图来探索知识图
+谱的强⼤功能了！

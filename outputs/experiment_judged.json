@@ -1,0 +1,392 @@
+[
+  {
+    "id": "Q01",
+    "question": "介绍一下佛香阁",
+    "order": "baseline_first",
+    "judge_model": "qwen-max",
+    "attempt": 1,
+    "raw": "{\n  \"A\": {\n    \"covered_points\": [1, 2, 3, 4],\n    \"errors\": [],\n    \"accuracy\": 5,\n    \"completeness\": 5,\n    \"groundedness\": 5,\n    \"naturalness\": 5,\n    \"overall\": 5\n  },\n  \"B\": {\n    \"covered_points\": [1, 2, 3, 4],\n    \"errors\": [],\n    \"accuracy\": 5,\n    \"completeness\": 5,\n    \"groundedness\": 5,\n    \"naturalness\": 5,\n    \"overall\": 5\n  },\n  \"winner\": \"A\",\n  \"reason\": \"A 版本在讲解时更详细地描述了佛香阁的结构和历史背景，同时语言更加流畅自然。\"\n}",
+    "reference_count": 4,
+    "baseline": {
+      "covered_points": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "errors": [],
+      "accuracy": 5,
+      "completeness": 5,
+      "groundedness": 5,
+      "naturalness": 5,
+      "overall": 5
+    },
+    "enhanced": {
+      "covered_points": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "errors": [],
+      "accuracy": 5,
+      "completeness": 5,
+      "groundedness": 5,
+      "naturalness": 5,
+      "overall": 5
+    },
+    "winner": "baseline",
+    "reason": "A 版本在讲解时更详细地描述了佛香阁的结构和历史背景，同时语言更加流畅自然。"
+  },
+  {
+    "id": "Q02",
+    "question": "长廊有什么特点？",
+    "order": "enhanced_first",
+    "judge_model": "qwen-max",
+    "attempt": 1,
+    "raw": "{\n  \"A\": {\n    \"covered_points\": [1, 2, 3, 4, 5, 6],\n    \"errors\": [],\n    \"accuracy\": 5,\n    \"completeness\": 5,\n    \"groundedness\": 5,\n    \"naturalness\": 5,\n    \"overall\": 5\n  },\n  \"B\": {\n    \"covered_points\": [1, 2, 3, 4, 5, 6],\n    \"errors\": [\"颐和园长廊是世界上最长的园林游廊\"],\n    \"accuracy\": 4,\n    \"completeness\": 5,\n    \"groundedness\": 4,\n    \"naturalness\": 5,\n    \"overall\": 4\n  },\n  \"winner\": \"A\",\n  \"reason\": \"版本A准确、完整地覆盖了所有参考要点，且没有错误。版本B虽然也覆盖了所有参考要点，但在描述长廊长度时称其为世界上最长的园林游廊，这与事实不符。\"\n}",
+    "reference_count": 6,
+    "baseline": {
+      "covered_points": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "errors": [
+        "颐和园长廊是世界上最长的园林游廊"
+      ],
+      "accuracy": 4,
+      "completeness": 5,
+      "groundedness": 4,
+      "naturalness": 5,
+      "overall": 4
+    },
+    "enhanced": {
+      "covered_points": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "errors": [],
+      "accuracy": 5,
+      "completeness": 5,
+      "groundedness": 5,
+      "naturalness": 5,
+      "overall": 5
+    },
+    "winner": "enhanced",
+    "reason": "版本A准确、完整地覆盖了所有参考要点，且没有错误。版本B虽然也覆盖了所有参考要点，但在描述长廊长度时称其为世界上最长的园林游廊，这与事实不符。"
+  },
+  {
+    "id": "Q03",
+    "question": "排云殿是做什么用的？",
+    "order": "baseline_first",
+    "judge_model": "qwen-max",
+    "attempt": 1,
+    "raw": "{\n  \"A\": {\n    \"covered_points\": [1, 2, 3, 4],\n    \"errors\": [],\n    \"accuracy\": 5,\n    \"completeness\": 4,\n    \"groundedness\": 5,\n    \"naturalness\": 5,\n    \"overall\": 5\n  },\n  \"B\": {\n    \"covered_points\": [1, 2, 3, 4],\n    \"errors\": [],\n    \"accuracy\": 5,\n    \"completeness\": 4,\n    \"groundedness\": 5,\n    \"naturalness\": 5,\n    \"overall\": 5\n  },\n  \"winner\": \"A\",\n  \"reason\": \"版本A在讲解中更加详细地描述了排云殿的功能和历史背景，同时语言流畅自然，适合伴游场景。\"\n}",
+    "reference_count": 5,
+    "baseline": {
+      "covered_points": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "errors": [],
+      "accuracy": 5,
+      "completeness": 4,
+      "groundedness": 5,
+      "naturalness": 5,
+      "overall": 5
+    },
+    "enhanced": {
+      "covered_points": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "errors": [],
+      "accuracy": 5,
+      "completeness": 4,
+      "groundedness": 5,
+      "naturalness": 5,
+      "overall": 5
+    },
+    "winner": "baseline",
+    "reason": "版本A在讲解中更加详细地描述了排云殿的功能和历史背景，同时语言流畅自然，适合伴游场景。"
+  },
+  {
+    "id": "Q04",
+    "question": "仁寿殿在颐和园历史上有什么作用？",
+    "order": "enhanced_first",
+    "judge_model": "qwen-max",
+    "attempt": 1,
+    "raw": "{\n  \"A\": {\n    \"covered_points\": [1, 3],\n    \"errors\": [],\n    \"accuracy\": 4,\n    \"completeness\": 4,\n    \"groundedness\": 4,\n    \"naturalness\": 4,\n    \"overall\": 4\n  },\n  \"B\": {\n    \"covered_points\": [1, 2],\n    \"errors\": [\"自光绪十四年（1888年）重建完成后，便取代紫禁城成为晚清实际上的理政中枢。\"],\n    \"accuracy\": 4,\n    \"completeness\": 3,\n    \"groundedness\": 3,\n    \"naturalness\": 4,\n    \"overall\": 3\n  },\n  \"winner\": \"A\",\n  \"reason\": \"版本A覆盖了更多的参考要点，并且没有错误，更加准确和完整。\"\n}",
+    "reference_count": 4,
+    "baseline": {
+      "covered_points": [
+        1,
+        2
+      ],
+      "errors": [
+        "自光绪十四年（1888年）重建完成后，便取代紫禁城成为晚清实际上的理政中枢。"
+      ],
+      "accuracy": 4,
+      "completeness": 3,
+      "groundedness": 3,
+      "naturalness": 4,
+      "overall": 3
+    },
+    "enhanced": {
+      "covered_points": [
+        1,
+        3
+      ],
+      "errors": [],
+      "accuracy": 4,
+      "completeness": 4,
+      "groundedness": 4,
+      "naturalness": 4,
+      "overall": 4
+    },
+    "winner": "enhanced",
+    "reason": "版本A覆盖了更多的参考要点，并且没有错误，更加准确和完整。"
+  },
+  {
+    "id": "Q05",
+    "question": "慈禧太后和颐和园有什么关系？",
+    "order": "baseline_first",
+    "judge_model": "qwen-max",
+    "attempt": 1,
+    "raw": "{\n  \"A\": {\n    \"covered_points\": [1, 2, 3],\n    \"errors\": [],\n    \"accuracy\": 5,\n    \"completeness\": 4,\n    \"groundedness\": 5,\n    \"naturalness\": 5,\n    \"overall\": 5\n  },\n  \"B\": {\n    \"covered_points\": [1, 2, 3],\n    \"errors\": [],\n    \"accuracy\": 5,\n    \"completeness\": 4,\n    \"groundedness\": 5,\n    \"naturalness\": 5,\n    \"overall\": 5\n  },\n  \"winner\": \"A\",\n  \"reason\": \"版本A提供了更多的细节，如中国首条皇家电话专线等，使得讲解更加丰富和有趣。\"\n}",
+    "reference_count": 5,
+    "baseline": {
+      "covered_points": [
+        1,
+        2,
+        3
+      ],
+      "errors": [],
+      "accuracy": 5,
+      "completeness": 4,
+      "groundedness": 5,
+      "naturalness": 5,
+      "overall": 5
+    },
+    "enhanced": {
+      "covered_points": [
+        1,
+        2,
+        3
+      ],
+      "errors": [],
+      "accuracy": 5,
+      "completeness": 4,
+      "groundedness": 5,
+      "naturalness": 5,
+      "overall": 5
+    },
+    "winner": "baseline",
+    "reason": "版本A提供了更多的细节，如中国首条皇家电话专线等，使得讲解更加丰富和有趣。"
+  },
+  {
+    "id": "Q06",
+    "question": "光绪皇帝与颐和园有什么关系？",
+    "order": "enhanced_first",
+    "judge_model": "qwen-max",
+    "attempt": 1,
+    "raw": "{\n  \"A\": {\n    \"covered_points\": [1, 2, 3],\n    \"errors\": [],\n    \"accuracy\": 5,\n    \"completeness\": 4,\n    \"groundedness\": 5,\n    \"naturalness\": 5,\n    \"overall\": 5\n  },\n  \"B\": {\n    \"covered_points\": [1, 2, 3],\n    \"errors\": [\"光绪帝以'颐养冲和'为由下诏重建清漪园，工程由海军衙门主导，实际经费中挪用了部分海军经费\"],\n    \"accuracy\": 4,\n    \"completeness\": 4,\n    \"groundedness\": 4,\n    \"naturalness\": 4,\n    \"overall\": 4\n  },\n  \"winner\": \"A\",\n  \"reason\": \"版本A在史实准确性、参考要点覆盖完整度以及克制性方面表现更好，且没有错误信息。\"\n}",
+    "reference_count": 5,
+    "baseline": {
+      "covered_points": [
+        1,
+        2,
+        3
+      ],
+      "errors": [
+        "光绪帝以'颐养冲和'为由下诏重建清漪园，工程由海军衙门主导，实际经费中挪用了部分海军经费"
+      ],
+      "accuracy": 4,
+      "completeness": 4,
+      "groundedness": 4,
+      "naturalness": 4,
+      "overall": 4
+    },
+    "enhanced": {
+      "covered_points": [
+        1,
+        2,
+        3
+      ],
+      "errors": [],
+      "accuracy": 5,
+      "completeness": 4,
+      "groundedness": 5,
+      "naturalness": 5,
+      "overall": 5
+    },
+    "winner": "enhanced",
+    "reason": "版本A在史实准确性、参考要点覆盖完整度以及克制性方面表现更好，且没有错误信息。"
+  },
+  {
+    "id": "Q07",
+    "question": "王国维在颐和园的什么位置投湖？",
+    "order": "baseline_first",
+    "judge_model": "qwen-max",
+    "attempt": 1,
+    "raw": "{\n  \"A\": {\n    \"covered_points\": [1, 2, 3, 4, 5],\n    \"errors\": [],\n    \"accuracy\": 5,\n    \"completeness\": 5,\n    \"groundedness\": 5,\n    \"naturalness\": 5,\n    \"overall\": 5\n  },\n  \"B\": {\n    \"covered_points\": [1, 2, 3, 4],\n    \"errors\": [],\n    \"accuracy\": 5,\n    \"completeness\": 4,\n    \"groundedness\": 5,\n    \"naturalness\": 5,\n    \"overall\": 4\n  },\n  \"winner\": \"A\",\n  \"reason\": \"版本A覆盖了所有参考要点，并且在准确性、完整度、克制性及自然流畅度上都表现优秀。\"\n}",
+    "reference_count": 5,
+    "baseline": {
+      "covered_points": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "errors": [],
+      "accuracy": 5,
+      "completeness": 5,
+      "groundedness": 5,
+      "naturalness": 5,
+      "overall": 5
+    },
+    "enhanced": {
+      "covered_points": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "errors": [],
+      "accuracy": 5,
+      "completeness": 4,
+      "groundedness": 5,
+      "naturalness": 5,
+      "overall": 4
+    },
+    "winner": "baseline",
+    "reason": "版本A覆盖了所有参考要点，并且在准确性、完整度、克制性及自然流畅度上都表现优秀。"
+  },
+  {
+    "id": "Q08",
+    "question": "耶律楚材和颐和园有什么关系？",
+    "order": "enhanced_first",
+    "judge_model": "qwen-max",
+    "attempt": 1,
+    "raw": "{\n  \"A\": {\n    \"covered_points\": [1, 3, 4],\n    \"errors\": [],\n    \"accuracy\": 5,\n    \"completeness\": 5,\n    \"groundedness\": 5,\n    \"naturalness\": 5,\n    \"overall\": 5\n  },\n  \"B\": {\n    \"covered_points\": [1, 2, 4],\n    \"errors\": [],\n    \"accuracy\": 5,\n    \"completeness\": 5,\n    \"groundedness\": 5,\n    \"naturalness\": 5,\n    \"overall\": 5\n  },\n  \"winner\": \"A\",\n  \"reason\": \"版本A在自然流畅度方面略胜一筹，且更全面地覆盖了参考要点。\"\n}",
+    "reference_count": 4,
+    "baseline": {
+      "covered_points": [
+        1,
+        2,
+        4
+      ],
+      "errors": [],
+      "accuracy": 5,
+      "completeness": 5,
+      "groundedness": 5,
+      "naturalness": 5,
+      "overall": 5
+    },
+    "enhanced": {
+      "covered_points": [
+        1,
+        3,
+        4
+      ],
+      "errors": [],
+      "accuracy": 5,
+      "completeness": 5,
+      "groundedness": 5,
+      "naturalness": 5,
+      "overall": 5
+    },
+    "winner": "enhanced",
+    "reason": "版本A在自然流畅度方面略胜一筹，且更全面地覆盖了参考要点。"
+  },
+  {
+    "id": "Q09",
+    "question": "昆明湖和西堤有什么特点？",
+    "order": "baseline_first",
+    "judge_model": "qwen-max",
+    "attempt": 1,
+    "raw": "{\n  \"A\": {\n    \"covered_points\": [1, 3],\n    \"errors\": [],\n    \"accuracy\": 5,\n    \"completeness\": 4,\n    \"groundedness\": 5,\n    \"naturalness\": 5,\n    \"overall\": 5\n  },\n  \"B\": {\n    \"covered_points\": [1, 2, 3],\n    \"errors\": [],\n    \"accuracy\": 5,\n    \"completeness\": 5,\n    \"groundedness\": 4,\n    \"naturalness\": 5,\n    \"overall\": 5\n  },\n  \"winner\": \"B\",\n  \"reason\": \"版本B覆盖了更多的参考要点，且在准确性、完整性和自然性方面均表现出色。\"\n}",
+    "reference_count": 4,
+    "baseline": {
+      "covered_points": [
+        1,
+        3
+      ],
+      "errors": [],
+      "accuracy": 5,
+      "completeness": 4,
+      "groundedness": 5,
+      "naturalness": 5,
+      "overall": 5
+    },
+    "enhanced": {
+      "covered_points": [
+        1,
+        2,
+        3
+      ],
+      "errors": [],
+      "accuracy": 5,
+      "completeness": 5,
+      "groundedness": 4,
+      "naturalness": 5,
+      "overall": 5
+    },
+    "winner": "enhanced",
+    "reason": "版本B覆盖了更多的参考要点，且在准确性、完整性和自然性方面均表现出色。"
+  },
+  {
+    "id": "Q10",
+    "question": "颐和园经历了哪些重要的历史事件？",
+    "order": "enhanced_first",
+    "judge_model": "qwen-max",
+    "attempt": 1,
+    "raw": "{\n  \"A\": {\n    \"covered_points\": [1, 2, 3, 6, 7],\n    \"errors\": [],\n    \"accuracy\": 5,\n    \"completeness\": 4,\n    \"groundedness\": 4,\n    \"naturalness\": 5,\n    \"overall\": 5\n  },\n  \"B\": {\n    \"covered_points\": [1, 2, 3, 6, 7],\n    \"errors\": [],\n    \"accuracy\": 5,\n    \"completeness\": 3,\n    \"groundedness\": 3,\n    \"naturalness\": 5,\n    \"overall\": 4\n  },\n  \"winner\": \"A\",\n  \"reason\": \"A 版本在完整性上更优，涵盖了更多参考要点，并且没有引入无关信息。\"\n}",
+    "reference_count": 7,
+    "baseline": {
+      "covered_points": [
+        1,
+        2,
+        3,
+        6,
+        7
+      ],
+      "errors": [],
+      "accuracy": 5,
+      "completeness": 3,
+      "groundedness": 3,
+      "naturalness": 5,
+      "overall": 4
+    },
+    "enhanced": {
+      "covered_points": [
+        1,
+        2,
+        3,
+        6,
+        7
+      ],
+      "errors": [],
+      "accuracy": 5,
+      "completeness": 4,
+      "groundedness": 4,
+      "naturalness": 5,
+      "overall": 5
+    },
+    "winner": "enhanced",
+    "reason": "A 版本在完整性上更优，涵盖了更多参考要点，并且没有引入无关信息。"
+  }
+]

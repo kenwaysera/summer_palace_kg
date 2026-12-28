@@ -1,0 +1,61 @@
+-目标-
+给定一段关于颐和园历史、园林建筑、人物或文物的中文文本，以及一组实体类型，请识别文本中所有属于这些类型的实体，并找出实体之间明确存在的关系。
+
+-步骤-
+1. 识别所有实体。对每个实体提取以下信息：
+- entity_name: 实体的中文名称，尽量使用原文中的名称，不要翻译成英文，不要编造文本中没有的名称。
+- entity_type: 从以下类型中选择一个：[{entity_types}]
+- entity_description: 用中文概括该实体的属性、年代、位置、功能或相关事件，只使用文本中的信息。
+
+将每个实体格式化为：
+("entity"{tuple_delimiter}<entity_name>{tuple_delimiter}<entity_type>{tuple_delimiter}<entity_description>)
+
+2. 从步骤1识别出的实体中，找出明确相关的实体对。对每一对提取：
+- source_entity: 步骤1中的源实体名称
+- target_entity: 步骤1中的目标实体名称
+- relationship_description: 用中文说明源实体和目标实体为什么相关，例如位于、包含、建造、焚毁、重建、居住、任职、参与、题写、供奉、连接、别称等。
+- relationship_strength: 1 到 10 的数字，表示关系强度。
+
+将每个关系格式化为：
+("relationship"{tuple_delimiter}<source_entity>{tuple_delimiter}<target_entity>{tuple_delimiter}<relationship_description>{tuple_delimiter}<relationship_strength>)
+
+3. 只输出文本中能够直接支持的实体和关系，不要补充外部知识。实体名称和实体描述使用中文，但格式标记 entity、relationship 保持英文。
+
+4. 返回所有识别出的实体和关系，使用 {record_delimiter} 作为记录之间的分隔符。
+
+5. 完成后输出 {completion_delimiter}。
+
+######################
+-示例-
+######################
+实体类型：人物, 建筑, 区域, 事件
+文本：
+仁寿殿位于东宫门内，是宫廷区核心建筑。清漪园时期名为勤政殿，光绪年间改名为仁寿殿。戊戌变法期间，光绪皇帝在仁寿殿召见康有为。
+######################
+输出：
+("entity"{tuple_delimiter}仁寿殿{tuple_delimiter}建筑{tuple_delimiter}仁寿殿位于东宫门内，是宫廷区核心建筑，清漪园时期名为勤政殿，光绪年间改名为仁寿殿)
+{record_delimiter}
+("entity"{tuple_delimiter}东宫门{tuple_delimiter}建筑{tuple_delimiter}东宫门是颐和园的正门，仁寿殿位于东宫门内)
+{record_delimiter}
+("entity"{tuple_delimiter}勤政殿{tuple_delimiter}建筑{tuple_delimiter}勤政殿是清漪园时期仁寿殿的名称)
+{record_delimiter}
+("entity"{tuple_delimiter}光绪皇帝{tuple_delimiter}人物{tuple_delimiter}光绪皇帝在戊戌变法期间于仁寿殿召见康有为)
+{record_delimiter}
+("entity"{tuple_delimiter}康有为{tuple_delimiter}人物{tuple_delimiter}康有为是戊戌变法的重要人物，在仁寿殿被光绪皇帝召见)
+{record_delimiter}
+("entity"{tuple_delimiter}戊戌变法{tuple_delimiter}事件{tuple_delimiter}戊戌变法期间光绪皇帝在仁寿殿召见康有为)
+{record_delimiter}
+("relationship"{tuple_delimiter}仁寿殿{tuple_delimiter}东宫门{tuple_delimiter}仁寿殿位于东宫门内{tuple_delimiter}9)
+{record_delimiter}
+("relationship"{tuple_delimiter}仁寿殿{tuple_delimiter}勤政殿{tuple_delimiter}仁寿殿在清漪园时期名为勤政殿{tuple_delimiter}8)
+{record_delimiter}
+("relationship"{tuple_delimiter}光绪皇帝{tuple_delimiter}康有为{tuple_delimiter}光绪皇帝在仁寿殿召见康有为{tuple_delimiter}8)
+{record_delimiter}
+("relationship"{tuple_delimiter}光绪皇帝{tuple_delimiter}戊戌变法{tuple_delimiter}光绪皇帝是戊戌变法的主要人物{tuple_delimiter}9)
+{completion_delimiter}
+######################
+实体类型：{entity_types}
+文本：
+{input_text}
+######################
+输出：

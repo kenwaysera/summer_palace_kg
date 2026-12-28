@@ -1,0 +1,264 @@
+﻿entity_name,labels,primary_label,aliases,summary,source,properties
+1008尊,Quantity,Quantity,,,,{}
+10月下旬至11月中旬,Time,Time,,,,{}
+14000余幅,Quantity,Quantity,,,,{}
+150米,Quantity,Quantity,,,,{}
+1751年,Time,Time,,,,{}
+1755年,Time,Time,,,,{}
+17个,Quantity,Quantity,,,,{}
+1860年,Time,Time,,,,{}
+1888年,Time,Time,,,,{}
+1998年,Time,Time,,,,{}
+2007年,Time,Time,,,,{}
+207吨,Quantity,Quantity,,,,{}
+3-4小时,Quantity,Quantity,,,,{}
+36米,Quantity,Quantity,,,,{}
+3层,Quantity,Quantity,,,,{}
+3月下旬至4月上旬,Time,Time,,,,{}
+4月中旬至5月上旬,Time,Time,,,,{}
+544只,Quantity,Quantity,,,,{}
+60余间,Quantity,Quantity,,,,{}
+7.55米,Quantity,Quantity,,,,{}
+728米,Quantity,Quantity,,,,{}
+7月上旬至8月下旬,Time,Time,,,,{}
+万寿山,Area,Area,瓮山,燕山余脉，高58.59米，颐和园主山；前山为宫廷建筑与佛香阁所在，后山分布四大部洲等建筑。,,"{""height"": ""58.59米""}"
+万寿山前山,Area,Area,前山,,,{}
+万寿山前山山脚,Area,Area,,,,{}
+万寿山后山,Area,Area,后山,,,{}
+万寿山昆明湖,Work,Work,,,,{}
+万寿山昆明湖石碑,Artifact|Building,Artifact,,巨型石碑，碑阳乾隆御笔万寿山昆明湖，碑阴刻万寿山昆明湖记,颐和园石刻档案,"{""category"": ""石刻"", ""historical_value"": ""记录昆明湖水利工程的重要石刻文献"", ""source"": ""颐和园石刻档案"", ""location"": ""万寿山前山山脚"", ""description"": ""巨型石碑，碑阳乾隆御笔万寿山昆明湖，碑阴刻万寿山昆明湖记"", ""year"": ""1751年"", ""material"": ""青白石"", ""size"": ""高约9.8米"", ""area"": ""万寿山前山山脚"", ""color"": ""青白石"", ""built_year"": ""1751"", ""function"": ""乾隆御笔记水利""}"
+三层戏台,Concept,Concept,,,,{}
+三山五园,Area,Area,,,,{}
+世界文化遗产名录,Concept,Concept,,,,{}
+东堤入口,Concept,Concept,,,,{}
+东宫门,Building,Building,,颐和园正门入口,颐和园宫门建筑史料,"{""category"": ""门"", ""rebuilt_year"": ""1886"", ""area"": ""宫廷与生活区"", ""source"": ""颐和园宫门建筑史料"", ""color"": ""朱红宫门黄瓦顶"", ""built_year"": ""1750"", ""function"": ""颐和园正门入口""}"
+东宫门经典中线,Route,Route,,颐和园官方游览指南,颐和园官方游览指南,"{""duration"": ""3-4小时"", ""best_season"": ""春秋季"", ""suitable_for"": ""首次游览普通游客"", ""end_point"": ""北宫门"", ""start_point"": ""东宫门"", ""source"": ""颐和园官方游览指南"", ""route_type"": ""精华半日游"", ""features"": ""覆盖核心建筑，从宫廷区到前山到后山，动线清晰"", ""spots_sequence"": ""东宫门→仁寿殿→德和园→乐寿堂→长廊→排云殿→佛香阁→苏州街→北宫门""}"
+中国最长画廊,Concept,Concept,,,,{}
+中国现存最大古代铜牛,Concept,Concept,,,,{}
+中国现存最大古戏楼,Concept,Concept,,,,{}
+中国现存最大铜铸建筑,Concept,Concept,,,,{}
+中西合璧,Concept,Concept,,,,{}
+乐寿堂,Building,Building,,慈禧太后寝宫,颐和园宫廷史料,"{""category"": ""堂"", ""rebuilt_year"": ""1887"", ""area"": ""宫廷与生活区"", ""source"": ""颐和园宫廷史料"", ""color"": ""灰瓦朱红廊柱"", ""built_year"": ""1750"", ""function"": ""慈禧太后寝宫""}"
+乐寿堂古玉兰,Plant,Plant,,高洁富贵，玉堂富贵,北京市古树文化智慧化平台,"{""bloom_period"": ""3月下旬-4月上旬"", ""category"": ""古树名木"", ""species"": ""白玉兰"", ""source"": ""北京市古树文化智慧化平台"", ""color"": ""洁白花瓣基部带红晕"", ""location"": ""乐寿堂邀月门"", ""cultural_meaning"": ""高洁富贵，玉堂富贵"", ""tree_age"": ""约180年""}"
+乐寿堂桂花,Plant,Plant,,玉堂富贵之桂，寓意富贵,颐和园植物志,"{""bloom_period"": ""9月下旬-10月中旬"", ""category"": ""花卉"", ""species"": ""桂花"", ""source"": ""颐和园植物志"", ""color"": ""金黄银白小花浓香"", ""location"": ""乐寿堂仁寿殿盆栽"", ""cultural_meaning"": ""玉堂富贵之桂，寓意富贵""}"
+乐寿堂西府海棠,Plant,Plant,,玉堂富贵之堂，象征富贵,颐和园植物志,"{""bloom_period"": ""4月上旬-4月下旬"", ""category"": ""花卉"", ""species"": ""西府海棠"", ""source"": ""颐和园植物志"", ""color"": ""粉白渐变花瓣"", ""location"": ""乐寿堂玉澜堂院内"", ""cultural_meaning"": ""玉堂富贵之堂，象征富贵""}"
+乐寿堂院内,Area,Area,,,,{}
+乾隆皇帝,Person,Person,,清漪园营建者,《清实录》《颐和园志》,"{""source"": ""《清实录》《颐和园志》"", ""role"": ""清漪园营建者"", ""dynasty"": ""清中期""}"
+乾隆皇帝生母,Concept,Concept,,,,{}
+乾隆首次南巡,Event,Event,,考察江南园林，将造园艺术引入清漪园,《乾隆南巡记》,"{""source"": ""《乾隆南巡记》"", ""description"": ""考察江南园林，将造园艺术引入清漪园"", ""year"": ""1751"", ""type"": ""文化事件""}"
+京剧名家,Concept,Concept,,,,{}
+仁寿殿,Building,Building,勤政殿,帝后理政、接见使臣,颐和园官网,"{""category"": ""殿"", ""rebuilt_year"": ""1886"", ""area"": ""宫廷与生活区"", ""source"": ""颐和园官网"", ""color"": ""朱红立柱、明黄瓦顶"", ""built_year"": ""1750"", ""function"": ""帝后理政、接见使臣""}"
+仁寿殿牡丹,Plant,Plant,,花中之王，富贵吉祥,颐和园花卉档案,"{""bloom_period"": ""4月中旬-5月上旬"", ""category"": ""花卉"", ""species"": ""牡丹"", ""source"": ""颐和园花卉档案"", ""color"": ""红粉白黄紫多色"", ""location"": ""仁寿殿北院排云殿周边"", ""cultural_meaning"": ""花中之王，富贵吉祥""}"
+仁寿门,Building,Building,,,,{}
+仁寿门龙凤松,Plant,Plant,,龙凤呈祥，皇家吉祥,北京日报古树专题报道,"{""bloom_period"": ""四季常青"", ""category"": ""古树名木"", ""species"": ""油松"", ""source"": ""北京日报古树专题报道"", ""color"": ""深墨绿松针"", ""location"": ""仁寿门内外"", ""cultural_meaning"": ""龙凤呈祥，皇家吉祥"", ""tree_age"": ""约300年""}"
+介寿堂,Building,Building,,,,{}
+介寿堂介字柏,Plant,Plant,,介寿祝寿，祈求长寿,北京市古树平台,"{""bloom_period"": ""四季常青"", ""category"": ""古树名木"", ""species"": ""桧柏"", ""source"": ""北京市古树平台"", ""color"": ""暗绿枝叶"", ""location"": ""介寿堂院落"", ""cultural_meaning"": ""介寿祝寿，祈求长寿"", ""tree_age"": ""约350年""}"
+佛教建筑,Concept,Concept,,,,{}
+佛香阁,Building,Building,,万寿山前山标志性建筑，高41米，八面三层四重檐，全园体量最大，内供接引佛。,《颐和园志》,"{""category"": ""阁"", ""rebuilt_year"": ""1891"", ""area"": ""万寿山前山"", ""source"": ""《颐和园志》"", ""color"": ""黄琉璃瓦绿剪边"", ""built_year"": ""1750"", ""function"": ""礼佛、全园制高点观景"", ""height"": ""41米""}"
+修蝀凌波,Couplet,Couplet,,把桥比作彩虹横跨碧波，月夜桥影倒映湖面,颐和园石刻辑录,"{""content"": ""匾额：修蝀凌波；楹联：虹卧石梁岸引长风吹不断，波回兰浆影翻明月照还望"", ""source"": ""颐和园石刻辑录"", ""location"": ""十七孔桥南端"", ""meaning"": ""把桥比作彩虹横跨碧波，月夜桥影倒映湖面"", ""type"": ""匾额+柱联"", ""calligrapher"": ""乾隆""}"
+借景,Concept,Concept,,,,{}
+光绪慈禧相继去世,Event,Event,,清朝灭亡前夕，颐和园逐渐荒废,《清史稿》,"{""source"": ""《清史稿》"", ""description"": ""清朝灭亡前夕，颐和园逐渐荒废"", ""year"": ""1908"", ""type"": ""历史事件""}"
+光绪皇帝,Person,Person,,清代帝王，被软禁玉澜堂,《光绪朝东华录》,"{""source"": ""《光绪朝东华录》"", ""role"": ""清代帝王，被软禁玉澜堂"", ""dynasty"": ""晚清""}"
+光绪皇帝皇后,Concept,Concept,,,,{}
+光绪被软禁,Event,Event,,,,{}
+八国联军,Organization,Organization,,,,{}
+八国联军劫掠颐和园,Event,Event,,园内文物遭到劫掠损毁,义和团运动史料,"{""source"": ""义和团运动史料"", ""description"": ""园内文物遭到劫掠损毁"", ""year"": ""1900"", ""type"": ""破坏事件""}"
+八角攒尖顶,Concept,Concept,,,,{}
+养云轩,Building,Building,,,,{}
+冬季,Time,Time,,,,{}
+北宫门,Building,Building,,后山入口,颐和园宫门建筑史料,"{""category"": ""门"", ""rebuilt_year"": ""1886"", ""area"": ""万寿山后山"", ""source"": ""颐和园宫门建筑史料"", ""color"": ""藏式红台门"", ""built_year"": ""1750"", ""function"": ""后山入口""}"
+十七孔桥,Building,Building,,通行、冬至金光穿洞景观,颐和园石桥建筑史料,"{""category"": ""桥"", ""area"": ""昆明湖水域景区"", ""source"": ""颐和园石桥建筑史料"", ""color"": ""青灰花岗岩石"", ""built_year"": ""1750"", ""function"": ""通行、冬至金光穿洞景观""}"
+南湖岛,Area,Area,,,,{}
+古建研学线,Route,Route,,颐和园古建研学手册,颐和园古建研学手册,"{""duration"": ""4-5小时"", ""best_season"": ""春秋季"", ""suitable_for"": ""建筑专业研学团队"", ""end_point"": ""十七孔桥"", ""start_point"": ""东宫门"", ""source"": ""颐和园古建研学手册"", ""route_type"": ""研学教育"", ""features"": ""系统学习清代不同类型古建形制，适合建筑专业学生"", ""spots_sequence"": ""东宫门→仁寿殿宫殿建筑→德和园戏楼建筑→长廊廊建筑加彩绘→佛香阁楼阁建筑→四大部洲藏式建筑→苏州街民居建筑→十七孔桥桥梁建筑""}"
+后山丁香,Plant,Plant,,清幽芬芳,颐和园植物志,"{""bloom_period"": ""4月中旬-5月上旬"", ""category"": ""花卉"", ""species"": ""丁香"", ""source"": ""颐和园植物志"", ""color"": ""紫白小花浓香"", ""location"": ""后山各院落"", ""cultural_meaning"": ""清幽芬芳""}"
+后山元宝枫,Plant,Plant,,秋色叶树种,颐和园植物志,"{""bloom_period"": ""10月中旬-11月中旬"", ""category"": ""秋色叶"", ""species"": ""元宝枫"", ""source"": ""颐和园植物志"", ""color"": ""秋季红橙黄渐变叶片"", ""location"": ""万寿山各坡地"", ""cultural_meaning"": ""秋色叶树种""}"
+后山入口,Concept,Concept,,,,{}
+后山探秘线,Route,Route,,颐和园后山园林考证,颐和园后山园林考证,"{""duration"": ""3-4小时"", ""best_season"": ""四季皆宜"", ""suitable_for"": ""文化爱好者二次游览"", ""end_point"": ""东宫门"", ""start_point"": ""北宫门"", ""source"": ""颐和园后山园林考证"", ""route_type"": ""深度文化"", ""features"": ""后山藏式寺庙群加园中园，人少清幽，文化底蕴深厚"", ""spots_sequence"": ""北宫门→苏州街→四大部洲→须弥灵境→香岩宗印之阁→谐趣园→霁清轩→东宫门""}"
+后山银杏群,Plant,Plant,,金秋金色，长寿古树,北京园林古树普查,"{""bloom_period"": ""10月下旬-11月中旬金黄"", ""category"": ""古树名木"", ""species"": ""银杏"", ""source"": ""北京园林古树普查"", ""color"": ""秋季金黄叶片灰褐色树皮"", ""location"": ""万寿山后山北宫门沿线"", ""cultural_meaning"": ""金秋金色，长寿古树"", ""tree_age"": ""300-400年""}"
+后山黄栌,Plant,Plant,,红叶秋色,颐和园植物志,"{""bloom_period"": ""10月中旬-11月上旬鲜红"", ""category"": ""秋色叶"", ""species"": ""黄栌"", ""source"": ""颐和园植物志"", ""color"": ""秋季鲜红叶片"", ""location"": ""万寿山后山西山坡"", ""cultural_meaning"": ""红叶秋色""}"
+听鹂馆,Building,Building,,宫廷戏曲演出、餐饮,颐和园宫廷史料,"{""category"": ""馆"", ""rebuilt_year"": ""1892"", ""area"": ""万寿山前山"", ""source"": ""颐和园宫廷史料"", ""color"": ""灰瓦朱柱"", ""built_year"": ""1750"", ""function"": ""宫廷戏曲演出、餐饮""}"
+周恩来,Person,Person,,中共领导人，益寿堂开会,颐和园红色研学档案,"{""source"": ""颐和园红色研学档案"", ""role"": ""中共领导人，益寿堂开会"", ""dynasty"": ""近代""}"
+四大部洲,Building,Building,,藏传佛教礼佛场所,三山五园藏式建筑考证,"{""category"": ""寺庙"", ""rebuilt_year"": ""1980"", ""area"": ""万寿山后山"", ""source"": ""三山五园藏式建筑考证"", ""color"": ""红白藏式墙体"", ""built_year"": ""1755"", ""function"": ""藏传佛教礼佛场所""}"
+园中园,Concept,Concept,,,,{}
+国家5A级旅游景区,Concept,Concept,,,,{}
+夏季,Time,Time,,,,{}
+多宝琉璃塔,Artifact,Artifact,多宝塔,七层八角琉璃塔，色彩斑斓，供奉佛像,颐和园建筑志,"{""category"": ""琉璃塔"", ""historical_value"": ""清代琉璃塔艺术珍品"", ""source"": ""颐和园建筑志"", ""location"": ""万寿山后山花承阁遗址"", ""description"": ""七层八角琉璃塔，色彩斑斓，供奉佛像"", ""year"": ""1750年代"", ""material"": ""琉璃砖"", ""size"": ""高约16米""}"
+如在画中,Concept,Concept,,,,{}
+孝圣宪皇后,Person,Person,,乾隆生母，建园缘起人物,清代后妃宫廷史料,"{""source"": ""清代后妃宫廷史料"", ""role"": ""乾隆生母，建园缘起人物"", ""dynasty"": ""清中期""}"
+宜芸馆,Building,Building,,隆裕皇后居所,颐和园宫廷史料,"{""category"": ""堂"", ""rebuilt_year"": ""1892"", ""area"": ""宫廷与生活区"", ""source"": ""颐和园宫廷史料"", ""color"": ""灰瓦素墙"", ""built_year"": ""1750"", ""function"": ""隆裕皇后居所""}"
+宝云阁,Artifact|Building,Building,铜亭,全部青铜仿木构形制铸造，歇山顶，四面菱花隔扇门,颐和园文物保护档案,"{""category"": ""铜铸建筑"", ""historical_value"": ""中国现存最大铜铸建筑，铸造工艺精湛"", ""source"": ""颐和园文物保护档案"", ""location"": ""万寿山前山佛香阁西侧"", ""description"": ""全部青铜仿木构形制铸造，歇山顶，四面菱花隔扇门"", ""year"": ""1755年"", ""material"": ""青铜"", ""size"": ""高7.55米重207吨"", ""area"": ""万寿山前山"", ""color"": ""古铜青褐色"", ""built_year"": ""1755"", ""function"": ""皇家礼佛，青铜古建""}"
+宫廷戏曲演出,Concept,Concept,,,,{}
+寄澜亭,Couplet,Couplet,,寄情湖面波澜，对应夏日湖水浩渺,京报网颐和园数字密码,"{""content"": ""寄澜亭"", ""source"": ""京报网颐和园数字密码"", ""location"": ""长廊中段偏东"", ""meaning"": ""寄情湖面波澜，对应夏日湖水浩渺"", ""type"": ""匾额"", ""calligrapher"": ""乾隆""}"
+小小斗拱工匠,Concept,Concept,,,,{}
+岳阳楼,Building,Building,,,,{}
+川泳云飞,Couplet,Couplet,,写庭院云雾缭绕，云水交融的清幽意境,故宫博物院养云轩考证,"{""content"": ""匾额：川泳云飞；楹联：天外是银河烟波宛转，云中开翠幄香雨霏微"", ""source"": ""故宫博物院养云轩考证"", ""location"": ""长廊北侧养云轩院门"", ""meaning"": ""写庭院云雾缭绕，云水交融的清幽意境"", ""type"": ""匾额+楹联"", ""calligrapher"": ""乾隆""}"
+康有为,Person,Person,,维新派代表，戊戌变法,戊戌变法史料,"{""source"": ""戊戌变法史料"", ""role"": ""维新派代表，戊戌变法"", ""dynasty"": ""晚清""}"
+廓如亭,Building,Building,,桥头休憩观景,颐和园石桥建筑史料,"{""category"": ""亭"", ""area"": ""昆明湖东堤"", ""source"": ""颐和园石桥建筑史料"", ""color"": ""灰瓦红柱"", ""built_year"": ""1750"", ""function"": ""桥头休憩观景""}"
+彩绘故事线,Route,Route,,颐和园彩绘艺术专著,颐和园彩绘艺术专著,"{""duration"": ""2-3小时"", ""best_season"": ""四季皆宜长廊有顶雨天可行"", ""suitable_for"": ""文化爱好者亲子家庭"", ""end_point"": ""石舫"", ""start_point"": ""东宫门"", ""source"": ""颐和园彩绘艺术专著"", ""route_type"": ""文化讲解"", ""features"": ""专注长廊14000余幅彩绘，逐段讲解经典故事"", ""spots_sequence"": ""东宫门→长廊入口→留佳亭→寄澜亭→秋水亭→清遥亭→石舫→返回""}"
+德和园,Building,Building,,,,{}
+德和园大戏楼,Building,Building,,宫廷看戏演出场所,晚清宫廷戏曲史料,"{""category"": ""戏楼"", ""rebuilt_year"": ""1895"", ""area"": ""宫廷与生活区"", ""source"": ""晚清宫廷戏曲史料"", ""color"": ""绿琉璃瓦黄剪边"", ""built_year"": ""1891"", ""function"": ""宫廷看戏演出场所""}"
+德和园颐乐殿,Building,Building,,,,{}
+慈禧六十大寿万寿庆典,Event,Event,,排云殿举办祝寿大典,清宫庆典档案,"{""source"": ""清宫庆典档案"", ""description"": ""排云殿举办祝寿大典"", ""year"": ""1894"", ""type"": ""庆典事件""}"
+慈禧太后,Person,Person,,晚清实际统治者，重修颐和园,清宫档案,"{""source"": ""清宫档案"", ""role"": ""晚清实际统治者，重修颐和园"", ""dynasty"": ""晚清""}"
+慈禧赏月观雨场所,Concept,Concept,,,,{}
+戊戌变法,Event,Event,,维新变法失败，光绪软禁玉澜堂,《戊戌变法档案史料》,"{""source"": ""《戊戌变法档案史料》"", ""description"": ""维新变法失败，光绪软禁玉澜堂"", ""year"": ""1898"", ""type"": ""政治事件""}"
+戏曲文化线,Route,Route,,晚清宫廷戏曲史料,晚清宫廷戏曲史料,"{""duration"": ""2-3小时"", ""best_season"": ""四季皆宜"", ""suitable_for"": ""戏曲爱好者文化游客"", ""end_point"": ""听鹂馆"", ""start_point"": ""东宫门"", ""source"": ""晚清宫廷戏曲史料"", ""route_type"": ""文化体验"", ""features"": ""了解清代宫廷戏曲，京剧发展，德和园演出历史"", ""spots_sequence"": ""东宫门→仁寿殿→德和园大戏楼→颐乐殿→听鹂馆→返回""}"
+戴日腾愉,Couplet,Couplet,,松柏环绕如画卷，大戏楼如同仙境，帝后看戏颐养之乐,颐和园楹联镌刻浅释,"{""content"": ""匾额：戴日腾愉；楹联：松柏霭长春画图集庆，蓬莱依胜境杰构灵光"", ""source"": ""颐和园楹联镌刻浅释"", ""location"": ""德和园颐乐殿廊柱"", ""meaning"": ""松柏环绕如画卷，大戏楼如同仙境，帝后看戏颐养之乐"", ""type"": ""匾额+楹联"", ""calligrapher"": ""光绪朝御制""}"
+排云殿,Building,Building,,万寿山前山中轴线上的重要殿宇，原址为大报恩延寿寺，慈禧重建后改为排云殿，用作祝寿受贺场所。,颐和园官方档案,"{""category"": ""殿"", ""rebuilt_year"": ""1891"", ""area"": ""万寿山前山"", ""source"": ""颐和园官方档案"", ""color"": ""明黄琉璃瓦、朱红宫墙"", ""built_year"": ""1750"", ""function"": ""慈禧祝寿受贺场所""}"
+新建宫门,Building,Building,,东堤入口,颐和园宫门建筑史料,"{""category"": ""门"", ""area"": ""昆明湖东岸"", ""source"": ""颐和园宫门建筑史料"", ""color"": ""朱红宫门"", ""built_year"": ""1750"", ""function"": ""东堤入口""}"
+无梁殿,Concept,Concept,,,,{}
+昆明湖,Area,Area,西湖|瓮山泊,清代皇家园林中最大的湖泊，原名西湖、瓮山泊，湖中有南湖岛、藻鉴堂岛、治镜阁岛。,,{}
+昆明湖东堤,Area,Area,,,,{}
+昆明湖出水口,Concept,Concept,,,,{}
+昆明湖南端,Area,Area,,,,{}
+昆明湖水上游,Route,Route,,颐和园水上游览指南,颐和园水上游览指南,"{""duration"": ""2-3小时"", ""best_season"": ""夏季"", ""suitable_for"": ""家庭游客夏季避暑"", ""end_point"": ""新建宫门"", ""start_point"": ""东宫门"", ""source"": ""颐和园水上游览指南"", ""route_type"": ""水上游览"", ""features"": ""水路结合，从水上观赏万寿山全景，体验昆明湖浩渺"", ""spots_sequence"": ""东宫门→仁寿殿→乐寿堂→长廊→石舫→乘船游湖→南湖岛→十七孔桥→铜牛→东堤→新建宫门""}"
+昆明湖荷花,Plant,Plant,,出淤泥而不染，君子象征,颐和园花卉档案,"{""bloom_period"": ""7月上旬-8月下旬"", ""category"": ""花卉"", ""species"": ""荷花"", ""source"": ""颐和园花卉档案"", ""color"": ""粉红白色花朵碧绿荷叶"", ""location"": ""昆明湖谐趣园藻鉴堂"", ""cultural_meaning"": ""出淤泥而不染，君子象征""}"
+春季,Time,Time,,,,{}
+春日观景,Concept,Concept,,,,{}
+景明楼,Artifact,Artifact,,仿岳阳楼形制，三层楼阁，登楼可观湖景,颐和园西堤风物史料,"{""category"": ""建筑"", ""historical_value"": ""江南名楼仿建，西堤观景建筑"", ""source"": ""颐和园西堤风物史料"", ""location"": ""西堤南段"", ""description"": ""仿岳阳楼形制，三层楼阁，登楼可观湖景"", ""year"": ""1750年建1992年复建"", ""material"": ""木构""}"
+景福阁,Building,Building,,慈禧赏月观雨场所,颐和园建筑志,"{""category"": ""阁"", ""rebuilt_year"": ""1892"", ""area"": ""万寿山山前东部"", ""source"": ""颐和园建筑志"", ""color"": ""灰瓦歇山顶"", ""built_year"": ""1750"", ""function"": ""慈禧赏月观雨场所""}"
+智慧海,Building,Building,无量殿,佛教礼佛建筑,颐和园石刻档案,"{""category"": ""无梁殿"", ""area"": ""万寿山山顶"", ""source"": ""颐和园石刻档案"", ""color"": ""琉璃五彩外壁"", ""built_year"": ""1750"", ""function"": ""佛教礼佛建筑""}"
+曼陀罗格局,Concept,Concept,,,,{}
+李鸿章,Person,Person,,洋务大臣，海军经费关联,晚清政治史料,"{""source"": ""晚清政治史料"", ""role"": ""洋务大臣，海军经费关联"", ""dynasty"": ""晚清""}"
+杭州宋代法云寺藏经阁,Building,Building,,,,{}
+柳桥,Building,Building,,,,{}
+桑蚕农耕研学,Concept,Concept,,,,{}
+桥头休憩,Concept,Concept,,,,{}
+桧柏,Species,Species,,,,{}
+梁启超,Person,Person,,维新派代表，戊戌变法,戊戌变法史料,"{""source"": ""戊戌变法史料"", ""role"": ""维新派代表，戊戌变法"", ""dynasty"": ""晚清""}"
+毛泽东,Person,Person,,中共领导人，益寿堂开会,颐和园红色研学档案,"{""source"": ""颐和园红色研学档案"", ""role"": ""中共领导人，益寿堂开会"", ""dynasty"": ""近代""}"
+水利科普线,Route,Route,,北京水利史料汇编,北京水利史料汇编,"{""duration"": ""3-4小时"", ""best_season"": ""春秋季"", ""suitable_for"": ""学生团体科普爱好者"", ""end_point"": ""绣漪桥"", ""start_point"": ""东宫门"", ""source"": ""北京水利史料汇编"", ""route_type"": ""科普教育"", ""features"": ""了解昆明湖水利工程，调蓄供水灌溉防洪，清代水利智慧"", ""spots_sequence"": ""东宫门→铜牛→东堤→十七孔桥→南湖岛→西堤→玉带桥→绣漪桥→长河入口""}"
+汉白玉,Concept,Concept,,,,{}
+河清海晏,Concept,Concept,,,,{}
+油松,Species,Species,,,,{}
+清晏舫,Artifact|Building,Building,石舫,石质船体上建西洋巴洛克式舱楼，两侧石质轮机,颐和园官网,"{""category"": ""石刻建筑"", ""historical_value"": ""园内唯一中西合璧园林建筑，河清海晏寓意"", ""source"": ""颐和园官网"", ""location"": ""长廊西段北岸"", ""description"": ""石质船体上建西洋巴洛克式舱楼，两侧石质轮机"", ""year"": ""1755年始建1893年改建"", ""material"": ""花岗岩船体西洋舱楼"", ""size"": ""长36米"", ""rebuilt_year"": ""1893"", ""area"": ""长廊西段北岸"", ""color"": ""花岗岩船体，西洋彩绘"", ""built_year"": ""1755"", ""function"": ""水上游憩，寓意河清海晏""}"
+清漪园,Area,Area,,颐和园前身，始建于乾隆十五年（1750年），1860年遭英法联军焚毁，1888年重建后改名颐和园。,,{}
+清漪园开工营建,Event,Event,,乾隆为孝圣宪皇后修建清漪园，拓挖昆明湖,《清实录》,"{""source"": ""《清实录》"", ""description"": ""乾隆为孝圣宪皇后修建清漪园，拓挖昆明湖"", ""year"": ""1750"", ""type"": ""营建事件""}"
+清遥亭,Couplet,Couplet,,遥望清波浩渺，冬日湖面辽阔,京报网颐和园数字密码,"{""content"": ""清遥亭"", ""source"": ""京报网颐和园数字密码"", ""location"": ""长廊西段"", ""meaning"": ""遥望清波浩渺，冬日湖面辽阔"", ""type"": ""匾额"", ""calligrapher"": ""乾隆""}"
+玉带桥,Building,Building,,通航、西堤标志性桥梁,《颐和园西堤风物史料》,"{""category"": ""桥"", ""area"": ""西堤"", ""source"": ""《颐和园西堤风物史料》"", ""color"": ""汉白玉石"", ""built_year"": ""1750"", ""function"": ""通航、西堤标志性桥梁""}"
+玉泉山,Area,Area,,,,{}
+玉泉山泉水,Concept,Concept,,,,{}
+玉澜堂,Building,Building,,光绪寝宫、软禁场所,《光绪朝东华录》,"{""category"": ""堂"", ""rebuilt_year"": ""1892"", ""area"": ""宫廷与生活区"", ""source"": ""《光绪朝东华录》"", ""color"": ""朱红门窗，青灰瓦顶"", ""built_year"": ""1750"", ""function"": ""光绪寝宫、软禁场所""}"
+琉璃无量寿佛,Artifact,Artifact,,,,{}
+甲午战争爆发,Event,Event,,海军经费被挪用修园引发争议,《甲午战争史》,"{""source"": ""《甲午战争史》"", ""description"": ""海军经费被挪用修园引发争议"", ""year"": ""1894"", ""type"": ""政治事件""}"
+画中游,Building,Building,,登高观景，如在画中,颐和园建筑志,"{""category"": ""楼"", ""rebuilt_year"": ""1892"", ""area"": ""万寿山前山西侧"", ""source"": ""颐和园建筑志"", ""color"": ""黄琉璃瓦"", ""built_year"": ""1750"", ""function"": ""登高观景，如在画中""}"
+界湖桥,Building,Building,,,,{}
+留佳亭,Couplet,Couplet,,留佳即美景常驻，对应春天万物繁盛,京报网颐和园数字密码,"{""content"": ""留佳亭"", ""source"": ""京报网颐和园数字密码"", ""location"": ""长廊东段"", ""meaning"": ""留佳即美景常驻，对应春天万物繁盛"", ""type"": ""匾额"", ""calligrapher"": ""乾隆""}"
+登高观景,Concept,Concept,,,,{}
+白玉兰,Species,Species,,,,{}
+皇家水上御道,Concept,Concept,,,,{}
+益寿堂,Building,Building,,红色历史纪念地,颐和园红色研学档案,"{""category"": ""堂"", ""rebuilt_year"": ""1892"", ""area"": ""万寿山后山"", ""source"": ""颐和园红色研学档案"", ""color"": ""灰瓦素墙"", ""built_year"": ""1750"", ""function"": ""红色历史纪念地""}"
+知春亭,Building,Building,,春日观景打卡点,颐和园四季景观史料,"{""category"": ""亭"", ""area"": ""昆明湖东岸"", ""source"": ""颐和园四季景观史料"", ""color"": ""朱红亭柱灰瓦顶"", ""built_year"": ""1750"", ""function"": ""春日观景打卡点""}"
+福禄寿三台,Concept,Concept,,,,{}
+秋季,Time,Time,,,,{}
+秋水亭,Couplet,Couplet,,秋水澄澈，对应秋天湖光,京报网颐和园数字密码,"{""content"": ""秋水亭"", ""source"": ""京报网颐和园数字密码"", ""location"": ""长廊中段偏西"", ""meaning"": ""秋水澄澈，对应秋天湖光"", ""type"": ""匾额"", ""calligrapher"": ""乾隆""}"
+米万钟,Person,Person,,明代书画家，青芝岫原采者,明代园林史料,"{""source"": ""明代园林史料"", ""role"": ""明代书画家，青芝岫原采者"", ""dynasty"": ""明代""}"
+红色历史纪念地,Concept,Concept,,,,{}
+红色研学线,Route,Route,,颐和园红色研学档案,颐和园红色研学档案,"{""duration"": ""2-3小时"", ""best_season"": ""四季皆宜"", ""suitable_for"": ""党员研学学生团体"", ""end_point"": ""东宫门"", ""start_point"": ""北宫门"", ""source"": ""颐和园红色研学档案"", ""route_type"": ""红色教育"", ""features"": ""学习1949年中共中央进京赶考历史，红色教育"", ""spots_sequence"": ""北宫门→益寿堂→进京赶考会议旧址→仁寿殿→东宫门""}"
+约180年,Quantity,Quantity,,,,{}
+约2.5公里,Quantity,Quantity,,,,{}
+约200万立方米,Quantity,Quantity,,,,{}
+练桥,Building,Building,,,,{}
+绣漪桥,Building,Building,,,,{}
+耕织图景区,Building,Building,,桑蚕农耕研学,颐和园农耕文化史料,"{""category"": ""景区"", ""area"": ""昆明湖西北岸"", ""source"": ""颐和园农耕文化史料"", ""color"": ""田园风格"", ""built_year"": ""1750"", ""function"": ""桑蚕农耕研学""}"
+花承阁遗址,Artifact,Artifact,,原建筑群1860年焚毁，仅存遗址和多宝琉璃塔,颐和园建筑志,"{""category"": ""遗址"", ""historical_value"": ""历史见证，遗址保护"", ""source"": ""颐和园建筑志"", ""location"": ""万寿山后山"", ""description"": ""原建筑群1860年焚毁，仅存遗址和多宝琉璃塔"", ""year"": ""1750年建1860年毁"", ""material"": ""残垣""}"
+苏州街,Building,Building,买卖街,清代宫廷买卖街,颐和园后山园林考证,"{""category"": ""商业街"", ""rebuilt_year"": ""1990"", ""area"": ""万寿山后山后溪河"", ""source"": ""颐和园后山园林考证"", ""color"": ""白墙灰瓦"", ""built_year"": ""1761"", ""function"": ""清代宫廷买卖街""}"
+苏式彩绘,Concept,Concept,,,,{}
+英法联军,Organization,Organization,,,,{}
+英法联军焚毁清漪园,Event,Event,,木构建筑大量焚毁，山石水系框架保存,近代史史料汇编,"{""source"": ""近代史史料汇编"", ""description"": ""木构建筑大量焚毁，山石水系框架保存"", ""year"": ""1860"", ""type"": ""破坏事件""}"
+藏传佛教,Concept,Concept,,,,{}
+藏经,Concept,Concept,,,,{}
+藏经阁,Concept,Concept,,,,{}
+西堤,Area,Area,,,,{}
+西堤六桥,Area,Area,,,,{}
+西堤古旱柳群,Plant,Plant,,复刻苏堤春晓，江南意象,《颐和园西堤风物史料》,"{""bloom_period"": ""春季嫩黄绿秋冬枯黄"", ""category"": ""古树名木"", ""species"": ""旱柳"", ""source"": ""《颐和园西堤风物史料》"", ""color"": ""嫩黄绿春芽灰褐色枝干"", ""location"": ""西堤沿线"", ""cultural_meaning"": ""复刻苏堤春晓，江南意象"", ""tree_age"": ""约270年""}"
+西堤山桃,Plant,Plant,,西堤春晓，报春使者,颐和园植物志,"{""bloom_period"": ""3月中旬-4月上旬"", ""category"": ""花卉"", ""species"": ""山桃"", ""source"": ""颐和园植物志"", ""color"": ""粉红白色花朵"", ""location"": ""西堤万寿山山坡"", ""cultural_meaning"": ""西堤春晓，报春使者""}"
+西堤碧桃,Plant,Plant,,春色烂漫,颐和园植物志,"{""bloom_period"": ""4月上旬-4月下旬"", ""category"": ""花卉"", ""species"": ""碧桃"", ""source"": ""颐和园植物志"", ""color"": ""红粉白洒金多色"", ""location"": ""西堤乐寿堂周边"", ""cultural_meaning"": ""春色烂漫""}"
+西堤赏花线,Route,Route,,《颐和园西堤风物史料》,《颐和园西堤风物史料》,"{""duration"": ""2-3小时"", ""best_season"": ""春季3-4月秋季10-11月"", ""suitable_for"": ""摄影爱好者赏花游客"", ""end_point"": ""新建宫门"", ""start_point"": ""北如意门"", ""source"": ""《颐和园西堤风物史料》"", ""route_type"": ""赏花漫步"", ""features"": ""仿杭州苏堤，六桥各异，春季桃花柳绿秋季芦苇金黄"", ""spots_sequence"": ""北如意门→西堤北端→界湖桥→豳风桥→玉带桥→镜桥→练桥→柳桥→西堤南端→绣漪桥→新建宫门""}"
+西山,Area,Area,,,,{}
+谐趣园,Building,Building,惠山园,休憩赏景，江南风格园林,《颐和园志》,"{""category"": ""园中园"", ""rebuilt_year"": ""1811"", ""area"": ""万寿山东麓"", ""source"": ""《颐和园志》"", ""color"": ""青灰瓦原木构架"", ""built_year"": ""1751"", ""function"": ""休憩赏景，江南风格园林""}"
+谐趣园箬竹,Plant,Plant,,竹报平安，君子象征,颐和园植物志,"{""bloom_period"": ""四季常青"", ""category"": ""竹类"", ""species"": ""箬竹"", ""source"": ""颐和园植物志"", ""color"": ""翠绿叶片"", ""location"": ""谐趣园后山"", ""cultural_meaning"": ""竹报平安，君子象征""}"
+谐趣园连理柏,Plant,Plant,,连理同心，吉祥圆满,颐和园古树普查档案,"{""bloom_period"": ""四季常青"", ""category"": ""古树名木"", ""species"": ""侧柏"", ""source"": ""颐和园古树普查档案"", ""color"": ""深绿枝叶连体主干"", ""location"": ""谐趣园知鱼桥旁"", ""cultural_meaning"": ""连理同心，吉祥圆满"", ""tree_age"": ""约280年""}"
+谭鑫培,Person,Person,,京剧名伶，德和园演出,晚清宫廷戏曲史料,"{""source"": ""晚清宫廷戏曲史料"", ""role"": ""京剧名伶，德和园演出"", ""dynasty"": ""晚清""}"
+豳风桥,Building,Building,,,,{}
+转轮藏,Artifact|Building,Building,,仿杭州宋代法云寺藏经阁形制，中间正殿两侧配亭，亭内设木塔可转动藏经,颐和园建筑志,"{""category"": ""木构建筑"", ""historical_value"": ""清代转轮藏建筑孤例，佛教文化与建筑艺术结合"", ""source"": ""颐和园建筑志"", ""location"": ""万寿山前山佛香阁东侧"", ""description"": ""仿杭州宋代法云寺藏经阁形制，中间正殿两侧配亭，亭内设木塔可转动藏经"", ""year"": ""1750年代"", ""material"": ""木构琉璃"", ""size"": ""占地约500平方米"", ""area"": ""万寿山前山佛香阁东侧"", ""color"": ""木构琉璃"", ""built_year"": ""1750"", ""function"": ""藏经建筑""}"
+轴线对称,Concept,Concept,,,,{}
+进京赶考会议,Event,Event,,中共领导人益寿堂商议建国筹备,颐和园红色研学档案,"{""source"": ""颐和园红色研学档案"", ""description"": ""中共领导人益寿堂商议建国筹备"", ""year"": ""1949"", ""type"": ""红色历史事件""}"
+连体生长,Concept,Concept,,,,{}
+郭璞神仙排云出诗句,Work,Work,,,,{}
+郭璞诗句,Work,Work,,,,{}
+重檐歇山顶,Concept,Concept,,,,{}
+金光穿洞,Concept,Concept,,,,{}
+铜牛,Artifact|Building,Artifact,,青铜铸造卧牛，背上铸乾隆御笔铜牛铭，造型生动,颐和园文物档案,"{""category"": ""青铜器"", ""historical_value"": ""中国现存最大古代铜牛，镇水文化实物"", ""source"": ""颐和园文物档案"", ""location"": ""昆明湖东堤"", ""description"": ""青铜铸造卧牛，背上铸乾隆御笔铜牛铭，造型生动"", ""year"": ""1755年"", ""material"": ""青铜"", ""size"": ""长1.75米高1.14米"", ""area"": ""昆明湖东堤"", ""color"": ""古铜青褐色"", ""built_year"": ""1755"", ""function"": ""镇水雕塑""}"
+铜牛铭,Artifact|Couplet,Artifact,,乾隆御笔铭文，记述镇水之意，书法精湛,颐和园文物档案,"{""category"": ""铭文"", ""historical_value"": ""乾隆御笔书法价值，水利史文献"", ""source"": ""颐和园文物档案"", ""location"": ""昆明湖东堤铜牛"", ""description"": ""乾隆御笔铭文，记述镇水之意，书法精湛"", ""year"": ""1755年"", ""material"": ""青铜铭文"", ""size"": ""铸于铜牛背上"", ""content"": ""铜牛铭（全文铸于牛背）"", ""meaning"": ""记述镇水之意，告诫水患"", ""type"": ""铭文"", ""calligrapher"": ""乾隆""}"
+镇水,Concept,Concept,,,,{}
+镜桥,Building,Building,,,,{}
+长廊,Building,Building,,通行观景，彩绘画廊,颐和园长廊建筑档案,"{""category"": ""廊"", ""rebuilt_year"": ""1886"", ""area"": ""万寿山山脚昆明湖北岸"", ""source"": ""颐和园长廊建筑档案"", ""color"": ""红柱绿枋"", ""built_year"": ""1750"", ""function"": ""通行观景，彩绘画廊""}"
+长廊故事寻踪,Concept,Concept,,,,{}
+长廊紫藤,Plant,Plant,,紫气东来，高贵,颐和园植物志,"{""bloom_period"": ""4月下旬-5月中旬"", ""category"": ""花卉"", ""species"": ""紫藤"", ""source"": ""颐和园植物志"", ""color"": ""紫色花序下垂"", ""location"": ""长廊入口谐趣园"", ""cultural_meaning"": ""紫气东来，高贵""}"
+长廊西段北岸,Area,Area,,,,{}
+长河,Area,Area,,,,{}
+隆裕皇后,Person,Person,,光绪皇后，居宜芸馆,晚清宫廷生活回忆录,"{""source"": ""晚清宫廷生活回忆录"", ""role"": ""光绪皇后，居宜芸馆"", ""dynasty"": ""晚清""}"
+青芝岫,Artifact,Artifact,败家石,天然奇石形似灵芝色青而润，明代米万钟采于房山,颐和园名石档案,"{""category"": ""奇石"", ""historical_value"": ""名石败家石典故，园林置石艺术代表"", ""source"": ""颐和园名石档案"", ""location"": ""乐寿堂院内"", ""description"": ""天然奇石形似灵芝色青而润，明代米万钟采于房山"", ""year"": ""明代采选乾隆移入"", ""material"": ""石灰岩"", ""size"": ""长8米宽2米高4米""}"
+青铜,Concept,Concept,,,,{}
+须弥灵境石牌坊,Artifact,Artifact,,汉白玉石牌坊，三间四柱七楼形制，雕刻精美,颐和园建筑志,"{""category"": ""石刻建筑"", ""historical_value"": ""藏传佛教建筑群入口标识，汉藏建筑艺术结合"", ""source"": ""颐和园建筑志"", ""location"": ""万寿山后山四大部洲前"", ""description"": ""汉白玉石牌坊，三间四柱七楼形制，雕刻精美"", ""year"": ""1750年代"", ""material"": ""汉白玉"", ""size"": ""高约8米""}"
+颐和园,Area,Area,,清代皇家园林，前身为清漪园，位于北京西北郊，1998年列入世界文化遗产。,,{}
+颐和园正门,Concept,Concept,,,,{}
+颐和园菊花,Plant,Plant,,高洁长寿，重阳节赏菊,颐和园花卉档案,"{""bloom_period"": ""10月上旬-11月上旬"", ""category"": ""花卉"", ""species"": ""菊花"", ""source"": ""颐和园花卉档案"", ""color"": ""黄白紫红多色"", ""location"": ""仁寿殿排云殿展室"", ""cultural_meaning"": ""高洁长寿，重阳节赏菊""}"
+颐和园重修更名,Event,Event,,慈禧主持重修，正式定名颐和园,清宫档案,"{""source"": ""清宫档案"", ""description"": ""慈禧主持重修，正式定名颐和园"", ""year"": ""1888"", ""type"": ""重建事件""}"
+高拱石拱桥,Concept,Concept,,,,{}
+龙凤呈祥,Concept,Concept,,,,{}
+宫廷生活区,Area,Area,宫廷区,颐和园宫廷区，以仁寿殿为核心，包括乐寿堂、玉澜堂、宜芸馆、德和园等建筑。,颐和园名胜古迹.txt,"{""description"": ""颐和园宫廷区，以仁寿殿为核心，包括乐寿堂、玉澜堂、宜芸馆、德和园等建筑。""}"
+风景游览区,Area,Area,苑林区,颐和园苑林区，主体为万寿山与昆明湖。,颐和园名胜古迹.txt,"{""description"": ""颐和园苑林区，主体为万寿山与昆明湖。""}"
+北京西北郊,Area,Area,,颐和园所在区域，西山余脉环抱，玉泉山、万寿山分布其间。,颐和园的历史.txt,"{""description"": ""颐和园所在区域，西山余脉环抱，玉泉山、万寿山分布其间。""}"
+万寿山山顶,Area,Area,,万寿山顶部，智慧海所在地。,颐和园名胜古迹.txt,"{""description"": ""万寿山顶部，智慧海所在地。""}"
+后溪河,Area,Area,后湖,万寿山北麓河道，苏州街位于其两岸。,颐和园名胜古迹.txt,"{""description"": ""万寿山北麓河道，苏州街位于其两岸。""}"
+藻鉴堂岛,Area,Area,,昆明湖湖心三岛之一。,颐和园的历史.txt,"{""description"": ""昆明湖湖心三岛之一。""}"
+治镜阁岛,Area,Area,,昆明湖湖心三岛之一。,颐和园的历史.txt,"{""description"": ""昆明湖湖心三岛之一。""}"
+浙江海宁,Area,Area,,王国维的籍贯。,名人踪迹.txt,"{""description"": ""王国维的籍贯。""}"
+燕山余脉,Concept,Concept,,万寿山所属山脉。,颐和园名胜古迹.txt,"{""description"": ""万寿山所属山脉。""}"
+北京,Area,Area,,颐和园所在城市。,颐和园的历史.txt,"{""description"": ""颐和园所在城市。""}"
+41米,Quantity,Quantity,,佛香阁建筑高度，约41米。,颐和园名胜古迹.txt,"{""description"": ""佛香阁建筑高度，约41米。""}"
+58.59米,Quantity,Quantity,,万寿山高度。,颐和园名胜古迹.txt,"{""description"": ""万寿山高度。""}"
+273间,Quantity,Quantity,,长廊的间数。,颐和园名胜古迹.txt,"{""description"": ""长廊的间数。""}"
+1927年6月2日,Time,Time,,王国维在颐和园昆明湖投湖自尽的日期。,名人踪迹.txt,"{""description"": ""王国维在颐和园昆明湖投湖自尽的日期。""}"
+1190年,Time,Time,,耶律楚材出生年份。,名人踪迹.txt,"{""description"": ""耶律楚材出生年份。""}"
+1886年,Time,Time,,长廊重建年份，即光绪十二年。,颐和园名胜古迹.txt,"{""description"": ""长廊重建年份，即光绪十二年。""}"
+1948年12月13日,Time,Time,,人民解放军进驻颐和园日期。,保护措施.txt,"{""description"": ""人民解放军进驻颐和园日期。""}"
+鱼藻轩,Building,Building,,昆明湖畔临水建筑，位于排云殿西侧，1927年王国维在此投湖。,名人踪迹.txt,"{""description"": ""昆明湖畔临水建筑，位于排云殿西侧，1927年王国维在此投湖。""}"
+排云门,Building,Building,,排云殿建筑群的前导门。,颐和园名胜古迹.txt,"{""description"": ""排云殿建筑群的前导门。""}"
+二宫门,Building,Building,,排云殿建筑群的第二道门。,颐和园名胜古迹.txt,"{""description"": ""排云殿建筑群的第二道门。""}"
+德辉殿,Building,Building,,万寿山前山中轴线建筑。,颐和园名胜古迹.txt,"{""description"": ""万寿山前山中轴线建筑。""}"
+云辉玉宇牌楼,Building,Building,,万寿山前山中轴线起点的牌楼。,颐和园名胜古迹.txt,"{""description"": ""万寿山前山中轴线起点的牌楼。""}"
+五方阁,Building,Building,,万寿山西侧建筑，宝云阁位于其院落。,颐和园名胜古迹.txt,"{""description"": ""万寿山西侧建筑，宝云阁位于其院落。""}"
+写秋轩,Building,Building,,万寿山后山建筑。,颐和园名胜古迹.txt,"{""description"": ""万寿山后山建筑。""}"
+对鸥舫,Building,Building,,长廊连接的临水建筑，帝后游览昆明湖的登船码头。,颐和园名胜古迹.txt,"{""description"": ""长廊连接的临水建筑，帝后游览昆明湖的登船码头。""}"
+石丈亭,Building,Building,,长廊西端建筑。,颐和园名胜古迹.txt,"{""description"": ""长廊西端建筑。""}"
+邀月门,Building,Building,,长廊东端门。,颐和园名胜古迹.txt,"{""description"": ""长廊东端门。""}"
+文昌阁,Building,Building,,昆明湖东堤北端的城关建筑。,颐和园名胜古迹.txt,"{""description"": ""昆明湖东堤北端的城关建筑。""}"
+夕佳楼,Building,Building,,昆明湖东岸二层小楼，南接玉澜堂，北接宜芸馆。,颐和园名胜古迹.txt,"{""description"": ""昆明湖东岸二层小楼，南接玉澜堂，北接宜芸馆。""}"
+澹宁堂,Building,Building,,万寿山后山东部建筑，1996年复建。,保护措施.txt,"{""description"": ""万寿山后山东部建筑，1996年复建。""}"
+大报恩延寿寺,Building,Building,,排云殿原址寺院。,颐和园名胜古迹.txt,"{""description"": ""排云殿原址寺院。""}"
+玉峰塔,Building,Building,,玉泉山上的塔，颐和园借景对象。,颐和园名胜古迹.txt,"{""description"": ""玉泉山上的塔，颐和园借景对象。""}"
+接引佛,Artifact,Artifact,,佛香阁内供奉的佛像。,颐和园名胜古迹.txt,"{""description"": ""佛香阁内供奉的佛像。""}"
+清华大学,Organization,Organization,,王国维曾任教的大学。,名人踪迹.txt,"{""description"": ""王国维曾任教的大学。""}"
+联合国教科文组织,Organization,Organization,,1998年认定颐和园为世界文化遗产。,保护措施.txt,"{""description"": ""1998年认定颐和园为世界文化遗产。""}"
+人民解放军,Organization,Organization,,1948年进驻颐和园。,保护措施.txt,"{""description"": ""1948年进驻颐和园。""}"
+王国维,Person,Person,,浙江海宁人，近代学者，曾任清华大学教授，与梁启超、陈寅恪、赵元任并称清华四大导师。1927年6月2日在颐和园昆明湖投湖自尽。,名人踪迹.txt,"{""description"": ""浙江海宁人，近代学者，曾任清华大学教授，与梁启超、陈寅恪、赵元任并称清华四大导师。1927年6月2日在颐和园昆明湖投湖自尽。""}"
+耶律楚材,Person,Person,,契丹皇族后代，元代政治家，官至中书令，葬于瓮山（今万寿山）脚下。,名人踪迹.txt,"{""description"": ""契丹皇族后代，元代政治家，官至中书令，葬于瓮山（今万寿山）脚下。""}"
+郭守敬,Person,Person,,元代水利专家，开辟上游水源，导引山泉汇入瓮山泊。,颐和园的历史.txt,"{""description"": ""元代水利专家，开辟上游水源，导引山泉汇入瓮山泊。""}"
+傅作义,Person,Person,,1948年与解放军代表在景福阁谈判，达成和平解放北平协议。,保护措施.txt,"{""description"": ""1948年与解放军代表在景福阁谈判，达成和平解放北平协议。""}"
+成吉思汗,Person,Person,,耶律楚材于1218年跟随其从军参政。,名人踪迹.txt,"{""description"": ""耶律楚材于1218年跟随其从军参政。""}"
+陈寅恪,Person,Person,,与王国维等并称清华四大导师。,名人踪迹.txt,"{""description"": ""与王国维等并称清华四大导师。""}"
+赵元任,Person,Person,,与王国维等并称清华四大导师。,名人踪迹.txt,"{""description"": ""与王国维等并称清华四大导师。""}"
+静安文集,Work,Work,,王国维的著作。,名人踪迹.txt,"{""description"": ""王国维的著作。""}"
+清华四大导师,Concept,Concept,,梁启超、王国维、陈寅恪、赵元任的并称。,名人踪迹.txt,"{""description"": ""梁启超、王国维、陈寅恪、赵元任的并称。""}"
+和平解放北平谈判,Event,Event,,1948年解放军代表与傅作义代表在景福阁谈判，达成和平解放北平协议。,保护措施.txt,"{""description"": ""1948年解放军代表与傅作义代表在景福阁谈判，达成和平解放北平协议。""}"
+近代学者,Concept,Concept,,王国维的身份。,名人踪迹.txt,"{""description"": ""王国维的身份。""}"
+元代政治家,Concept,Concept,,耶律楚材的身份。,名人踪迹.txt,"{""description"": ""耶律楚材的身份。""}"
+元代水利专家,Concept,Concept,,郭守敬的身份。,颐和园的历史.txt,"{""description"": ""郭守敬的身份。""}"
+契丹,Concept,Concept,,耶律楚材的民族。,名人踪迹.txt,"{""description"": ""耶律楚材的民族。""}"
+中书令,Concept,Concept,,耶律楚材担任的官职。,名人踪迹.txt,"{""description"": ""耶律楚材担任的官职。""}"
+清代皇家最大湖泊,Concept,Concept,,昆明湖是清代皇家最大湖泊。,颐和园名胜古迹.txt,"{""description"": ""昆明湖是清代皇家最大湖泊。""}"
+国内最长游廊,Concept,Concept,,长廊是国内最长游廊。,颐和园名胜古迹.txt,"{""description"": ""长廊是国内最长游廊。""}"
+帝后登船码头,Concept,Concept,,对鸥舫是帝后游览昆明湖的登船码头。,颐和园名胜古迹.txt,"{""description"": ""对鸥舫是帝后游览昆明湖的登船码头。""}"

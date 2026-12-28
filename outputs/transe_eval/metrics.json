@@ -1,0 +1,19 @@
+{
+  "count": 28,
+  "mrr": 0.30012633250171,
+  "hits@1": 0.21428571428571427,
+  "hits@3": 0.35714285714285715,
+  "hits@10": 0.4642857142857143,
+  "mean_rank": 59.285714285714285,
+  "model": "TransE",
+  "dim": 64,
+  "epochs": 1000,
+  "margin": 1.0,
+  "learning_rate": 0.01,
+  "seed": 42,
+  "entity_count": 263,
+  "relation_count": 109,
+  "triple_count": 287,
+  "train_count": 273,
+  "test_count": 14
+}

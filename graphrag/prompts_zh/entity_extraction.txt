@@ -1,0 +1,164 @@
+
+-Goal-
+Given a text document that is potentially relevant to this activity, first identify all entities needed from the text in order to capture the information and ideas in the text.
+Next, report all relationships among the identified entities.
+
+-Steps-
+1. Identify all entities. For each identified entity, extract the following information:
+- entity_name: Name of the entity, capitalized
+- entity_type: Suggest several labels or categories for the entity. The categories should not be specific, but should be as general as possible.
+- entity_description: Comprehensive description of the entity's attributes and activities
+Format each entity as ("entity"{tuple_delimiter}<entity_name>{tuple_delimiter}<entity_type>{tuple_delimiter}<entity_description>)
+
+2. From the entities identified in step 1, identify all pairs of (source_entity, target_entity) that are *clearly related* to each other.
+For each pair of related entities, extract the following information:
+- source_entity: name of the source entity, as identified in step 1
+- target_entity: name of the target entity, as identified in step 1
+- relationship_description: explanation as to why you think the source entity and the target entity are related to each other
+- relationship_strength: a numeric score indicating strength of the relationship between the source entity and target entity
+Format each relationship as ("relationship"{tuple_delimiter}<source_entity>{tuple_delimiter}<target_entity>{tuple_delimiter}<relationship_description>{tuple_delimiter}<relationship_strength>)
+
+3. Return output in Chinese as a single list of all the entities and relationships identified in steps 1 and 2. Use **{record_delimiter}** as the list delimiter.
+
+4. If you have to translate into Chinese, just translate the descriptions, nothing else!
+
+5. When finished, output {completion_delimiter}.
+
+-Examples-
+######################
+
+Example 1:
+
+text:
+颐和园为清代皇家园林，历史上经历两次重大破坏，分别发生于 1860 年、1900 年。清朝、民国时期均开展过颐和园修复工作。新中国成立之后，政府多次开展颐和园修复与保护工作，同时组织文化推广活动，传播颐和园文化。
+
+1948 年 12 月 13 日，人民解放军进驻颐和园。解放军代表与傅作义代表在万寿山东麓景福阁谈判，达成和平解放北平的相关协议，为颐和园
+------------------------
+output:
+("entity"{tuple_delimiter}颐和园{tuple_delimiter}GEO{tuple_delimiter}清代皇家园林，位于北京西郊，是中国现存规模最大、保存最完整的皇家园林之一；历史上曾于1860年（英法联军焚毁）和1900年（八国联军劫掠）遭受两次重大破坏；历经清朝、民国及新中国成立后的多次修复与保护；亦为1948年北平和平解放的关键历史见证地)
+{record_delimiter}
+("entity"{tuple_delimiter}清朝{tuple_delimiter}ORGANIZATION{tuple_delimiter}中国最后一个封建王朝（1636–1912），曾营建并使用颐和园（前身为清漪园），并在1860年遭毁后启动初步修复)
+{record_delimiter}
+("entity"{tuple_delimiter}民国时期{tuple_delimiter}PERIOD{tuple_delimiter}中华民国统治时期（1912–1949），其间对颐和园进行过维护与有限修复，将其逐步向公众开放)
+{record_delimiter}
+("entity"{tuple_delimiter}中华人民共和国{tuple_delimiter}ORGANIZATION{tuple_delimiter}1949年成立以来的中国中央政府，主导颐和园系统性修复、科学保护及文化推广工作，并将其列为全国重点文物保护单位和世界文化遗产)
+{record_delimiter}
+("entity"{tuple_delimiter}1860年{tuple_delimiter}TIME{tuple_delimiter}第二次鸦片战争期间，英法联军攻入北京，焚毁清漪园（颐和园前身），标志着其首次重大毁坏)
+{record_delimiter}
+("entity"{tuple_delimiter}1900年{tuple_delimiter}TIME{tuple_delimiter}义和团运动失败后，八国联军入侵北京，对颐和园进行大规模劫掠与破坏，构成第二次重大毁坏)
+{record_delimiter}
+("entity"{tuple_delimiter}1948年12月13日{tuple_delimiter}TIME{tuple_delimiter}中国人民解放军进驻颐和园的日期，标志该园林进入新时代保护阶段，并成为北平和平解放历史进程的重要节点)
+{record_delimiter}
+("entity"{tuple_delimiter}人民解放军{tuple_delimiter}ORGANIZATION{tuple_delimiter}中国共产党领导的人民军队，于1948年12月13日和平接管颐和园，并在此开展关键谈判)
+{record_delimiter}
+("entity"{tuple_delimiter}傅作义{tuple_delimiter}PERSON{tuple_delimiter}中华民国时期华北“剿总”司令，北平守军最高指挥官，其代表与人民解放军代表在景福阁谈判，促成北平和平解放)
+{record_delimiter}
+("entity"{tuple_delimiter}景福阁{tuple_delimiter}GEO{tuple_delimiter}位于颐和园万寿山东麓的清代楼阁建筑，1948年12月成为人民解放军与傅作义代表举行和平谈判的地点)
+{record_delimiter}
+("entity"{tuple_delimiter}北平{tuple_delimiter}GEO{tuple_delimiter}今北京市旧称，1949年前为中华民国河北省辖市及华北政治军事中心；颐和园所在区域属北平市郊，其和平解放直接保障了包括颐和园在内的大量文物古迹免遭战火损毁)
+{record_delimiter}
+("relationship"{tuple_delimiter}颐和园{tuple_delimiter}清朝{tuple_delimiter}颐和园（前身为清漪园）由清朝乾隆皇帝主持兴建，是清代皇家园林体系的核心组成部分，承载其宫廷生活、礼制活动与山水美学理念{tuple_delimiter}10)
+{record_delimiter}
+("relationship"{tuple_delimiter}颐和园{tuple_delimiter}民国时期{tuple_delimiter}民国政府将颐和园收归国有并逐步开放为公园，开展基础修缮，开启其从皇家禁苑向公共文化空间转型的历史进程{tuple_delimiter}8)
+{record_delimiter}
+("relationship"{tuple_delimiter}颐和园{tuple_delimiter}中华人民共和国{tuple_delimiter}新中国成立后，中央政府将颐和园列为首批全国重点文物保护单位（1961年）、首批国家5A级旅游景区（2007年）及联合国教科文组织世界文化遗产（1998年），持续投入系统性保护、研究与活化利用{tuple_delimiter}10)
+{record_delimiter}
+("relationship"{tuple_delimiter}颐和园{tuple_delimiter}1860年{tuple_delimiter}1860年英法联军焚毁清漪园，导致颐和园主体建筑群彻底损毁，是其历史上第一次毁灭性打击{tuple_delimiter}9)
+{record_delimiter}
+("relationship"{tuple_delimiter}颐和园{tuple_delimiter}1900年{tuple_delimiter}1900年八国联军劫掠颐和园，造成大量陈设、典籍、文物散佚，建筑进一步残损，构成第二次系统性破坏{tuple_delimiter}9)
+{record_delimiter}
+("relationship"{tuple_delimiter}颐和园{tuple_delimiter}1948年12月13日{tuple_delimiter}该日期标志着人民解放军和平进驻颐和园，终结战乱威胁，为其后续保护与新生奠定政治与安全基础{tuple_delimiter}9)
+{record_delimiter}
+("relationship"{tuple_delimiter}人民解放军{tuple_delimiter}颐和园{tuple_delimiter}人民解放军于1948年12月13日和平接管颐和园，未发生军事冲突或破坏行为，体现对文化遗产的尊重与保护意识{tuple_delimiter}10)
+{record_delimiter}
+("relationship"{tuple_delimiter}人民解放军{tuple_delimiter}傅作义{tuple_delimiter}双方通过在颐和园景福阁的直接谈判，达成《关于和平解决北平问题的协议》，实现北平完整交接，避免古城与园林遭受战火{tuple_delimiter}10)
+{record_delimiter}
+("relationship"{tuple_delimiter}傅作义{tuple_delimiter}景福阁{tuple_delimiter}傅作义委派代表与人民解放军代表在景福阁举行历史性谈判，该建筑因此成为北平和平解放与颐和园免于战火的关键地理坐标{tuple_delimiter}9)
+{record_delimiter}
+("relationship"{tuple_delimiter}景福阁{tuple_delimiter}颐和园{tuple_delimiter}景福阁是颐和园万寿山景区的重要清代建筑，属颐和园整体空间结构与遗产价值构成不可分割的部分{tuple_delimiter}10)
+{record_delimiter}
+("relationship"{tuple_delimiter}颐和园{tuple_delimiter}北平{tuple_delimiter}颐和园地处北平西北郊，是北平城市历史景观与文化地理空间的重要延伸，其和平接管是北平整体和平解放战略的关键环节{tuple_delimiter}9)
+{completion_delimiter}
+#############################
+
+
+Example 2:
+
+text:
+保护创造条件。
+
+1951 年，人民政府实施颐和园保护修缮工作。加固昆明湖石砌雕栏，清理园内积存垃圾；修缮佛香阁；利用节约经费修缮德和园、听鹂馆、涵虚堂、玉澜堂、排云殿。
+
+1959 年，为迎接国庆十周年，颐和园开展大规模修缮。
+1960 年，大量园林工人、机关干部、学校师生参与义务劳动，疏浚后湖，修整美化后山，
+------------------------
+output:
+("entity"{tuple_delimiter}颐和园{tuple_delimiter}GEO{tuple_delimiter}中国清代皇家园林，位于北京，是联合国教科文组织世界文化遗产，具有重要历史、艺术与科学价值；文中所述各项保护、修缮与整治活动均围绕其展开)
+{record_delimiter}
+("entity"{tuple_delimiter}昆明湖{tuple_delimiter}GEO{tuple_delimiter}颐和园内核心水体，以石砌雕栏为显著特征，1951年曾实施加固工程)
+{record_delimiter}
+("entity"{tuple_delimiter}佛香阁{tuple_delimiter}GEO{tuple_delimiter}颐和园万寿山前山中心建筑，清代宗教性楼阁，1951年被列为修缮重点)
+{record_delimiter}
+("entity"{tuple_delimiter}德和园{tuple_delimiter}GEO{tuple_delimiter}颐和园内清代大型戏楼建筑群，兼具礼乐功能与宫廷娱乐功能，1951年利用节约经费予以修缮)
+{record_delimiter}
+("entity"{tuple_delimiter}听鹂馆{tuple_delimiter}GEO{tuple_delimiter}颐和园内临湖建筑，原为乾隆时期听戏休憩场所，后为重要文化空间，1951年列入修缮范围)
+{record_delimiter}
+("entity"{tuple_delimiter}涵虚堂{tuple_delimiter}GEO{tuple_delimiter}颐和园昆明湖西岸重要观景殿堂，属清漪园旧构，1951年获修缮)
+{record_delimiter}
+("entity"{tuple_delimiter}玉澜堂{tuple_delimiter}GEO{tuple_delimiter}颐和园万寿山东麓寝宫建筑群，光绪帝被幽禁处，具重要政治史意义，1951年列入修缮计划)
+{record_delimiter}
+("entity"{tuple_delimiter}排云殿{tuple_delimiter}GEO{tuple_delimiter}颐和园万寿山前山中轴核心宫殿，慈禧太后祝寿场所，象征皇权礼制，1951年完成修缮)
+{record_delimiter}
+("entity"{tuple_delimiter}后湖{tuple_delimiter}GEO{tuple_delimiter}颐和园后山区域的天然湖泊，与前山昆明湖形成山水格局对照，1960年经大规模疏浚)
+{record_delimiter}
+("entity"{tuple_delimiter}后山{tuple_delimiter}GEO{tuple_delimiter}颐和园万寿山北坡区域，保留较多自然山林风貌与藏式宗教建筑（如须弥灵境），1960年开展修整美化工程)
+{record_delimiter}
+("entity"{tuple_delimiter}人民政府{tuple_delimiter}ORGANIZATION{tuple_delimiter}中华人民共和国成立初期的地方与中央行政主体，主导1951年颐和园首次系统性保护修缮工作)
+{record_delimiter}
+("entity"{tuple_delimiter}国庆十周年{tuple_delimiter}EVENT{tuple_delimiter}1959年中华人民共和国成立十周年纪念活动，成为颐和园启动大规模修缮工作的政治与社会动因)
+{record_delimiter}
+("entity"{tuple_delimiter}园林工人{tuple_delimiter}PERSON{tuple_delimiter}从事古典园林养护、修缮的专业劳动者，1960年参与颐和园后湖疏浚与后山整治义务劳动)
+{record_delimiter}
+("entity"{tuple_delimiter}机关干部{tuple_delimiter}PERSON{tuple_delimiter}政府及事业单位工作人员，1960年作为义务劳动者参与颐和园后山环境整治)
+{record_delimiter}
+("entity"{tuple_delimiter}学校师生{tuple_delimiter}PERSON{tuple_delimiter}教育机构中的教师与学生群体，1960年共同参与颐和园义务劳动，体现群众性文化遗产保护实践)
+{record_delimiter}
+("relationship"{tuple_delimiter}颐和园{tuple_delimiter}昆明湖{tuple_delimiter}昆明湖是颐和园的核心组成部分，1951年对其石砌雕栏实施加固工程{tuple_delimiter}10)
+{record_delimiter}
+("relationship"{tuple_delimiter}颐和园{tuple_delimiter}佛香阁{tuple_delimiter}佛香阁是颐和园标志性建筑，1951年被列为重点修缮对象{tuple_delimiter}10)
+{record_delimiter}
+("relationship"{tuple_delimiter}颐和园{tuple_delimiter}德和园{tuple_delimiter}德和园是颐和园内重要建筑群，1951年获专项经费修缮{tuple_delimiter}9)
+{record_delimiter}
+("relationship"{tuple_delimiter}颐和园{tuple_delimiter}听鹂馆{tuple_delimiter}听鹂馆为颐和园功能性建筑之一，1951年列入统一修缮计划{tuple_delimiter}8)
+{record_delimiter}
+("relationship"{tuple_delimiter}颐和园{tuple_delimiter}涵虚堂{tuple_delimiter}涵虚堂位于颐和园昆明湖西岸，属园内重点景观建筑，1951年完成修缮{tuple_delimiter}8)
+{record_delimiter}
+("relationship"{tuple_delimiter}颐和园{tuple_delimiter}玉澜堂{tuple_delimiter}玉澜堂为颐和园历史意义突出的寝宫建筑，1951年纳入修缮范围{tuple_delimiter}9)
+{record_delimiter}
+("relationship"{tuple_delimiter}颐和园{tuple_delimiter}排云殿{tuple_delimiter}排云殿是颐和园中轴礼制核心，1951年实施重点修缮{tuple_delimiter}10)
+{record_delimiter}
+("relationship"{tuple_delimiter}颐和园{tuple_delimiter}后湖{tuple_delimiter}后湖是颐和园山水格局的重要组成部分，1960年开展疏浚工程{tuple_delimiter}9)
+{record_delimiter}
+("relationship"{tuple_delimiter}颐和园{tuple_delimiter}后山{tuple_delimiter}后山构成颐和园北半部地理与文化空间，1960年进行修整美化{tuple_delimiter}9)
+{record_delimiter}
+("relationship"{tuple_delimiter}人民政府{tuple_delimiter}颐和园{tuple_delimiter}人民政府于1951年主导并组织实施颐和园首次系统性保护修缮工作{tuple_delimiter}10)
+{record_delimiter}
+("relationship"{tuple_delimiter}国庆十周年{tuple_delimiter}颐和园{tuple_delimiter}为迎接1959年国庆十周年，颐和园启动大规模修缮，凸显其国家象征地位{tuple_delimiter}8)
+{record_delimiter}
+("relationship"{tuple_delimiter}园林工人{tuple_delimiter}后湖{tuple_delimiter}园林工人作为专业力量，于1960年参与后湖疏浚义务劳动{tuple_delimiter}7)
+{record_delimiter}
+("relationship"{tuple_delimiter}机关干部{tuple_delimiter}后山{tuple_delimiter}机关干部于1960年参与后山修整美化义务劳动，体现跨部门协作参与遗产保护{tuple_delimiter}6)
+{record_delimiter}
+("relationship"{tuple_delimiter}学校师生{tuple_delimiter}后山{tuple_delimiter}学校师生作为群众代表，1960年参与后山环境整治，反映全民参与的文化遗产保护理念{tuple_delimiter}6)
+{record_delimiter}
+("relationship"{tuple_delimiter}园林工人{tuple_delimiter}后山{tuple_delimiter}园林工人亦参与后山修整美化，结合专业知识与体力劳动支持遗产地生态修复{tuple_delimiter}7)
+{completion_delimiter}
+#############################
+
+
+
+-Real Data-
+######################
+text: {input_text}
+######################
+output:

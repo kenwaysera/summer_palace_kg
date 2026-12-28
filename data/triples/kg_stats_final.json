@@ -1,0 +1,26 @@
+{
+  "entity_count": 263,
+  "triple_count": 287,
+  "relation_count": 109,
+  "entity_type_counts": {
+    "Concept": 58,
+    "Building": 55,
+    "Area": 27,
+    "Person": 19,
+    "Time": 18,
+    "Quantity": 18,
+    "Plant": 18,
+    "Event": 12,
+    "Artifact": 10,
+    "Route": 9,
+    "Couplet": 7,
+    "Organization": 5,
+    "Work": 4,
+    "Species": 3
+  },
+  "added_triples": 94,
+  "removed_triples": 1,
+  "new_entities": 54,
+  "entity_updates": 12,
+  "missing_endpoints": []
+}

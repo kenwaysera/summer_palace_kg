@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>颐和园轻量化知识图谱伴游系统</title>
+  <link rel="stylesheet" href="/static/vendor/vis-network.min.css" />
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand">
+        <div class="seal">颐</div>
+        <div>
+          <h1>颐和园轻量化知识图谱伴游系统</h1>
+          <p>GraphRAG × Neo4j × TransE · 内容可控生成原型</p>
+        </div>
+      </div>
+      <div class="header-badge">毕业设计 · Demo</div>
+    </div>
+  </header>
+
+  <main class="page">
+    <div class="flow-strip">
+      <span>文本语料</span><i></i><span>GraphRAG 知识抽取</span><i></i><span>Neo4j 图谱</span><i></i><span>TransE 语义检索</span><i></i><span>双路讲解对比</span>
+    </div>
+
+    <nav class="tabs" role="tablist" aria-label="功能导航">
+      <button class="tab active" data-tab="guide" role="tab">伴游讲解对比</button>
+      <button class="tab" data-tab="similar" role="tab">语义检索</button>
+      <button class="tab" data-tab="graph" role="tab">知识图谱</button>
+      <button class="tab" data-tab="system" role="tab">系统信息</button>
+    </nav>
+
+    <section id="tab-guide" class="tab-panel active">
+      <div class="panel-card intro-card">
+        <div class="panel-head">
+          <div>
+            <h2>向颐和园提问</h2>
+            <p>先用 GraphRAG 生成一版讲解，再用 TransE 补充语义相关的知识，对比两版讲解的史实完整度。</p>
+          </div>
+          <div class="input-actions">
+            <button id="btn-compare" class="btn primary">生成对比</button>
+            <button id="btn-baseline" class="btn">仅 GraphRAG</button>
+            <button id="btn-enhanced" class="btn">仅增强</button>
+          </div>
+        </div>
+        <div class="input-row">
+          <input id="query-input" type="text" placeholder="例如：介绍一下佛香阁" maxlength="500" autocomplete="off" />
+          <button id="btn-send" class="btn primary">发送</button>
+        </div>
+        <div class="chips" id="sample-questions"></div>
+        <div id="guide-status" class="status-line"></div>
+      </div>
+
+      <div class="answer-grid">
+        <article class="answer-card baseline">
+          <div class="answer-head">
+            <span class="dot"></span>
+            <h3>GraphRAG 基线讲解</h3>
+            <span class="tag">基线</span>
+          </div>
+          <div id="baseline-answer" class="answer-body empty">等待提问...</div>
+        </article>
+        <article class="answer-card enhanced">
+          <div class="answer-head">
+            <span class="dot"></span>
+            <h3>GraphRAG + TransE 增强讲解</h3>
+            <span class="tag">增强</span>
+          </div>
+          <div id="enhanced-answer" class="answer-body empty">等待提问...</div>
+        </article>
+      </div>
+
+      <div class="knowledge-grid" id="knowledge-section">
+        <div class="panel-card">
+          <h3>语义相近实体</h3>
+          <div id="similar-list" class="entity-list empty">增强模式下会显示 TransE 检索结果</div>
+        </div>
+        <div class="panel-card">
+          <h3>实体简介</h3>
+          <div id="profile-list" class="entity-list empty">增强模式下会显示实体资料</div>
+        </div>
+        <div class="panel-card wide">
+          <h3>知识三元组</h3>
+          <div id="triple-list" class="triple-list empty">增强模式下会显示补充的三元组</div>
+        </div>
+      </div>
+
+      <div class="panel-card graph-card" id="guide-graph-card" style="display:none">
+        <div class="panel-head">
+          <div>
+            <h3>本次讲解的知识子图</h3>
+            <p>鼠标悬停节点可查看实体类型与简介。</p>
+          </div>
+        </div>
+        <div id="graph2d" class="graph2d"></div>
+      </div>
+    </section>
+
+    <section id="tab-similar" class="tab-panel">
+      <div class="panel-card">
+        <div class="panel-head">
+          <div>
+            <h2>TransE 语义相似实体检索</h2>
+            <p>输入一个景点、建筑或人物，在 TransE 向量空间中找出语义相近的实体。</p>
+          </div>
+        </div>
+        <div class="input-row similar-row">
+          <input id="similar-input" type="text" placeholder="例如：佛香阁" maxlength="100" autocomplete="off" />
+          <label class="topk-label">Top K
+            <input id="similar-topk" type="number" min="1" max="20" value="8" />
+          </label>
+          <button id="btn-similar" class="btn primary">检索</button>
+        </div>
+        <div id="similar-status" class="status-line"></div>
+      </div>
+
+      <div class="panel-card">
+        <h3>相似实体</h3>
+        <div id="similar-results" class="similar-results empty">等待检索...</div>
+      </div>
+      <div class="panel-card">
+        <h3>该实体的图谱关系</h3>
+        <div id="similar-triples" class="triple-list empty">等待检索...</div>
+      </div>
+    </section>
+
+    <section id="tab-graph" class="tab-panel">
+      <div class="panel-card dark-card">
+        <div class="panel-head">
+          <div>
+            <h2>3D 知识图谱</h2>
+            <p>用 WebGL 查看 Neo4j 中的实体和关系；可加载全图或某个实体的邻域子图。</p>
+          </div>
+        </div>
+        <div class="input-row graph-controls">
+          <input id="graph-input" type="text" placeholder="输入实体，例如：佛香阁" maxlength="100" autocomplete="off" />
+          <button id="btn-graph-entity" class="btn">加载子图</button>
+          <button id="btn-graph-all" class="btn">加载全图</button>
+        </div>
+        <div id="graph3d" class="graph3d"></div>
+        <div class="graph-tools">
+          <span id="graph3d-status">等待加载图谱</span>
+          <a href="http://localhost:7474" target="_blank" rel="noreferrer">打开 Neo4j Browser</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="tab-system" class="tab-panel">
+      <div class="panel-card">
+        <div class="panel-head">
+          <div>
+            <h2>系统信息</h2>
+            <p>实验环境、数据规模、模型与检索指标。</p>
+          </div>
+          <button id="btn-health" class="btn">刷新状态</button>
+        </div>
+        <div id="health-list" class="health-list"></div>
+        <div class="llm-check">
+          <button id="btn-check-llm" class="btn">检测大模型连接</button>
+          <span id="llm-check-status"></span>
+        </div>
+      </div>
+
+      <div class="stats-grid" id="stats-grid"></div>
+
+      <div class="panel-card">
+        <h3>TransE 链接预测指标</h3>
+        <div id="metrics-table" class="metrics-table empty">等待加载...</div>
+      </div>
+
+      <div class="panel-card note-card">
+        <h3>数据与流程说明</h3>
+        <p>结构化知识图谱由前期整理的颐和园图谱底稿清洗而来，并结合 8 篇颐和园公开资料校对了关键事实；GraphRAG 在相同 8 篇语料上独立建立索引，作为基线讲解的知识来源。两套知识来源在保留来源标注的前提下协同工作。</p>
+        <p>讲解由大模型生成，仅基于给定资料，不保证覆盖全部史实；正式使用请以景区官方资料和权威史志为准。</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>颐和园轻量化知识图谱伴游讲解系统 · 毕业设计原型</span>
+    <span>王乐源 · 202311023001</span>
+  </footer>
+
+  <script src="/static/vendor/vis-network.min.js"></script>
+  <script src="/static/vendor/3d-force-graph.min.js"></script>
+  <script src="/static/app.js"></script>
+</body>
+</html>

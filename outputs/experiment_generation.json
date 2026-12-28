@@ -1,0 +1,5047 @@
+[
+  {
+    "id": "Q01",
+    "question": "介绍一下佛香阁",
+    "baseline": "佛香阁是颐和园万寿山前山中轴线上的核心建筑，巍然矗立于21米高的巨型方形石台之上，高41米，为八面三层四重檐楼阁式结构，是全园体量最大、气势最雄伟的建筑[Data: Sources (9), Relationships (247)]。其前身可追溯至清漪园时期的大报恩延寿寺佛殿，咸丰十年（1860年）遭英法联军焚毁；光绪十七年（1891年）在原址重建，成为慈禧太后礼佛与俯瞰昆明湖山色的重要场所[Data: Reports (2), Sources (9)]。阁内立有八根珍贵的铁梨木巨柱，支撑起恢宏空间，原供奉接引佛，体现皇家对佛教信仰的尊崇与融合。建筑布局严循中轴，北倚万寿山、南瞰昆明湖，与下方排云殿、金水桥、排云门等共同构成纵深庄严的礼制序列[Data: Relationships (245, 242, 244)]。阁外琉璃瓦色绚丽，登临远眺，“湖光山色共一楼”之景尽收眼底。作为世界文化遗产颐和园的标志性建筑，佛香阁不仅承载着清代皇家园林的营建智慧与宗教意涵，更是晚清历史风云的沉默见证者[Data: Reports (0), Relationships (54, 55)]。",
+    "enhanced": "佛香阁是颐和园万寿山前山的标志性建筑，高41米，为八面三层、四重檐、八角攒尖顶的楼阁式建筑，是全园体量最大、气势最雄伟的建筑。它位于万寿山前山中轴线上，北倚万寿山，南瞰昆明湖，与下方的排云殿、排云门、金水桥等共同构成庄严的礼制序列。\n\n佛香阁的前身可追溯至清漪园时期的大报恩延寿寺佛殿。咸丰十年（1860年），英法联军焚毁清漪园，佛香阁与排云殿、乐寿堂等一并被毁。光绪年间，慈禧太后主持重修颐和园，并于光绪十七年（1891年）在原址重建佛香阁，作为其礼佛场所；阁内供奉接引佛。\n\n需特别说明的是，排云殿亦建于大报恩延寿寺原址，慈禧重建后用作祝寿受贺之所；而佛香阁则在其正北上方，由排云殿沿中轴线拾级而上可达。长廊亦通往佛香阁，起点为邀月门，终点为石丈亭，横贯万寿山前山与昆明湖之间。\n\n作为世界文化遗产颐和园的核心建筑之一，佛香阁不仅体现清代皇家园林的营建技艺，也承载着晚清历史的重要记忆。",
+    "knowledge": {
+      "seed_entities": [
+        "佛香阁"
+      ],
+      "similar_entities": [
+        {
+          "name": "排云殿",
+          "seed": "佛香阁",
+          "score": 0.8931,
+          "type": "Building",
+          "summary": "万寿山前山中轴线上的重要殿宇，原址为大报恩延寿寺，慈禧重建后改为排云殿，用作祝寿受贺场所。"
+        },
+        {
+          "name": "长廊",
+          "seed": "佛香阁",
+          "score": 0.8283,
+          "type": "Building",
+          "summary": "通行观景，彩绘画廊"
+        },
+        {
+          "name": "乐寿堂",
+          "seed": "佛香阁",
+          "score": 0.8062,
+          "type": "Building",
+          "summary": "慈禧太后寝宫"
+        }
+      ],
+      "mentioned_entities": [
+        "万寿山前山",
+        "41米",
+        "大报恩延寿寺",
+        "1860年",
+        "英法联军",
+        "慈禧太后",
+        "接引佛",
+        "万寿山"
+      ],
+      "profiles": [
+        {
+          "name": "佛香阁",
+          "type": "Building",
+          "summary": "万寿山前山标志性建筑，高41米，八面三层四重檐，全园体量最大，内供接引佛。",
+          "aliases": "",
+          "properties": {
+            "type": "Building",
+            "built_year": "1750",
+            "rebuilt_year": "1891",
+            "function": "礼佛、全园制高点观景",
+            "area": "万寿山前山",
+            "category": "阁"
+          }
+        },
+        {
+          "name": "排云殿",
+          "type": "Building",
+          "summary": "万寿山前山中轴线上的重要殿宇，原址为大报恩延寿寺，慈禧重建后改为排云殿，用作祝寿受贺场所。",
+          "aliases": "",
+          "properties": {
+            "type": "Building",
+            "built_year": "1750",
+            "rebuilt_year": "1891",
+            "function": "慈禧祝寿受贺场所",
+            "area": "万寿山前山",
+            "category": "殿"
+          }
+        },
+        {
+          "name": "长廊",
+          "type": "Building",
+          "summary": "通行观景，彩绘画廊",
+          "aliases": "",
+          "properties": {
+            "type": "Building",
+            "built_year": "1750",
+            "rebuilt_year": "1886",
+            "function": "通行观景，彩绘画廊",
+            "area": "万寿山山脚昆明湖北岸",
+            "category": "廊"
+          }
+        },
+        {
+          "name": "乐寿堂",
+          "type": "Building",
+          "summary": "慈禧太后寝宫",
+          "aliases": "",
+          "properties": {
+            "type": "Building",
+            "built_year": "1750",
+            "rebuilt_year": "1887",
+            "function": "慈禧太后寝宫",
+            "area": "宫廷与生活区",
+            "category": "堂"
+          }
+        },
+        {
+          "name": "万寿山前山",
+          "type": "Area",
+          "summary": "",
+          "aliases": "前山",
+          "properties": {
+            "type": "Area"
+          }
+        },
+        {
+          "name": "41米",
+          "type": "Quantity",
+          "summary": "佛香阁建筑高度，约41米。",
+          "aliases": "",
+          "properties": {
+            "type": "Quantity",
+            "description": "佛香阁建筑高度，约41米。"
+          }
+        },
+        {
+          "name": "大报恩延寿寺",
+          "type": "Building",
+          "summary": "排云殿原址寺院。",
+          "aliases": "",
+          "properties": {
+            "type": "Building",
+            "description": "排云殿原址寺院。"
+          }
+        },
+        {
+          "name": "1860年",
+          "type": "Time",
+          "summary": "",
+          "aliases": "",
+          "properties": {
+            "type": "Time"
+          }
+        },
+        {
+          "name": "英法联军",
+          "type": "Organization",
+          "summary": "",
+          "aliases": "",
+          "properties": {
+            "type": "Organization"
+          }
+        },
+        {
+          "name": "慈禧太后",
+          "type": "Person",
+          "summary": "晚清实际统治者，重修颐和园",
+          "aliases": "",
+          "properties": {
+            "type": "Person",
+            "dynasty": "晚清",
+            "role": "晚清实际统治者，重修颐和园"
+          }
+        },
+        {
+          "name": "接引佛",
+          "type": "Artifact",
+          "summary": "佛香阁内供奉的佛像。",
+          "aliases": "",
+          "properties": {
+            "type": "Artifact",
+            "description": "佛香阁内供奉的佛像。"
+          }
+        },
+        {
+          "name": "万寿山",
+          "type": "Area",
+          "summary": "燕山余脉，高58.59米，颐和园主山；前山为宫廷建筑与佛香阁所在，后山分布四大部洲等建筑。",
+          "aliases": "瓮山",
+          "properties": {
+            "type": "Area"
+          }
+        }
+      ],
+      "triples": [
+        {
+          "head": "佛香阁",
+          "relation": "供奉",
+          "tail": "接引佛",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "长廊",
+          "relation": "通往",
+          "tail": "佛香阁",
+          "source": "颐和园长廊建筑档案",
+          "rel_year": 1750.0
+        },
+        {
+          "head": "佛香阁",
+          "relation": "高度",
+          "tail": "41米",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "佛香阁",
+          "relation": "位于",
+          "tail": "万寿山前山",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "英法联军焚毁清漪园",
+          "relation": "焚毁",
+          "tail": "佛香阁",
+          "source": "近代史史料汇编",
+          "rel_year": 1860.0
+        },
+        {
+          "head": "排云殿",
+          "relation": "通往",
+          "tail": "佛香阁",
+          "source": "颐和园官方档案",
+          "rel_year": 1750.0
+        },
+        {
+          "head": "佛香阁",
+          "relation": "屋顶形制",
+          "tail": "八角攒尖顶",
+          "source": "",
+          "rel_year": ""
+        },
+        {
+          "head": "佛香阁",
+          "relation": "层数",
+          "tail": "3层",
+          "source": "",
+          "rel_year": ""
+        },
+        {
+          "head": "东宫门经典中线",
+          "relation": "途经",
+          "tail": "佛香阁",
+          "source": "",
+          "rel_year": ""
+        },
+        {
+          "head": "排云殿",
+          "relation": "位于",
+          "tail": "万寿山前山",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "二宫门",
+          "relation": "通往",
+          "tail": "排云殿",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "排云殿",
+          "relation": "原址为",
+          "tail": "大报恩延寿寺",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "排云门",
+          "relation": "通往",
+          "tail": "排云殿",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "鱼藻轩",
+          "relation": "邻近",
+          "tail": "排云殿",
+          "source": "名人踪迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "英法联军焚毁清漪园",
+          "relation": "焚毁",
+          "tail": "排云殿",
+          "source": "近代史史料汇编",
+          "rel_year": 1860.0
+        },
+        {
+          "head": "长廊",
+          "relation": "终点",
+          "tail": "石丈亭",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "长廊",
+          "relation": "重建年份",
+          "tail": "1886年",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "长廊",
+          "relation": "位于",
+          "tail": "昆明湖",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "长廊",
+          "relation": "是",
+          "tail": "国内最长游廊",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "长廊",
+          "relation": "连接",
+          "tail": "鱼藻轩",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "长廊",
+          "relation": "起点",
+          "tail": "邀月门",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "乐寿堂",
+          "relation": "位于",
+          "tail": "宫廷生活区",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "宫廷生活区",
+          "relation": "包含",
+          "tail": "乐寿堂",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "英法联军焚毁清漪园",
+          "relation": "焚毁",
+          "tail": "乐寿堂",
+          "source": "近代史史料汇编",
+          "rel_year": 1860.0
+        },
+        {
+          "head": "八国联军劫掠颐和园",
+          "relation": "焚毁",
+          "tail": "乐寿堂",
+          "source": "义和团运动史料",
+          "rel_year": 1900.0
+        },
+        {
+          "head": "慈禧太后",
+          "relation": "居住于",
+          "tail": "乐寿堂",
+          "source": "颐和园宫廷史料",
+          "rel_year": 1887.0
+        },
+        {
+          "head": "乐寿堂西府海棠",
+          "relation": "生长于",
+          "tail": "乐寿堂",
+          "source": "",
+          "rel_year": ""
+        },
+        {
+          "head": "长廊",
+          "relation": "位于",
+          "tail": "万寿山前山",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "邀月门",
+          "relation": "位于",
+          "tail": "万寿山前山",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "二宫门",
+          "relation": "位于",
+          "tail": "万寿山前山",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "德辉殿",
+          "relation": "位于",
+          "tail": "万寿山前山",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "排云门",
+          "relation": "位于",
+          "tail": "万寿山前山",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "清漪园",
+          "relation": "损毁时间",
+          "tail": "1860年",
+          "source": "",
+          "rel_year": ""
+        },
+        {
+          "head": "英法联军",
+          "relation": "焚毁",
+          "tail": "清漪园",
+          "source": "",
+          "rel_year": ""
+        },
+        {
+          "head": "清漪园",
+          "relation": "毁于",
+          "tail": "英法联军",
+          "source": "",
+          "rel_year": ""
+        },
+        {
+          "head": "颐和园",
+          "relation": "重修主持者",
+          "tail": "慈禧太后",
+          "source": "",
+          "rel_year": ""
+        },
+        {
+          "head": "慈禧太后",
+          "relation": "参与",
+          "tail": "光绪慈禧相继去世",
+          "source": "《清史稿》",
+          "rel_year": 1908.0
+        },
+        {
+          "head": "慈禧太后",
+          "relation": "看戏场所",
+          "tail": "德和园大戏楼",
+          "source": "",
+          "rel_year": ""
+        },
+        {
+          "head": "慈禧太后",
+          "relation": "主持修建",
+          "tail": "颐和园重修更名",
+          "source": "清宫档案",
+          "rel_year": 1888.0
+        },
+        {
+          "head": "慈禧太后",
+          "relation": "祝寿场所",
+          "tail": "排云殿",
+          "source": "",
+          "rel_year": ""
+        },
+        {
+          "head": "慈禧太后",
+          "relation": "主持修建",
+          "tail": "慈禧六十大寿万寿庆典",
+          "source": "清宫庆典档案",
+          "rel_year": 1894.0
+        },
+        {
+          "head": "风景游览区",
+          "relation": "包含",
+          "tail": "万寿山",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "万寿山",
+          "relation": "包含",
+          "tail": "万寿山山顶",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "颐和园",
+          "relation": "包含",
+          "tail": "万寿山",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "耶律楚材",
+          "relation": "葬于",
+          "tail": "万寿山",
+          "source": "名人踪迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "万寿山",
+          "relation": "包含",
+          "tail": "万寿山前山",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "万寿山",
+          "relation": "包含",
+          "tail": "万寿山后山",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        }
+      ]
+    },
+    "elapsed_seconds": 21.94,
+    "model": "qwen-plus"
+  },
+  {
+    "id": "Q02",
+    "question": "长廊有什么特点？",
+    "baseline": "颐和园长廊是世界上最长的园林游廊，东起邀月门、西至石丈亭，全长728米，共273间，依昆明湖北岸蜿蜒而建，随湖岸曲线与山势起伏，非笔直僵硬，而是柔美灵动，尽显“步移景异”的造园智慧[Data: Sources (0, 9)]。其最大亮点在于横梁与枋木上绘制的一万四千余幅苏式彩画，题材分为三类：山水花鸟（如梅花、兰花，寓意高洁富贵）、西湖风景（临摹杭州十景，实现江南意趣北移）、古典文学人物故事——《三国演义》中的桃园三结义与三顾茅庐、《西游记》中的三打白骨精、《洛神赋》《红楼梦》等皆跃然廊间，堪称“行走的彩绘文学长卷”[Data: Reports (5), Entities (35, 17, 18), Relationships (29, 30, 41, 42)]。彩画不仅具审美价值，底层还施有传统地仗工艺，兼具防腐防潮功能，体现装饰性与实用性统一。长廊中段设留佳、寄澜、秋水、清遥四座八角重檐亭，分别象征四季；两端延伸出对鸥舫与鱼藻轩两座临水建筑，前者为帝后登舟码头，后者则因1927年王国维先生在此投湖殉节而承载厚重人文记忆[Data: Sources (0, 9), Reports (6)]。",
+    "enhanced": "颐和园长廊是目前国内最长的园林游廊，东起邀月门、西至石丈亭，全长728米，共273间，依昆明湖北岸蜿蜒而建，位于万寿山前山，是通行与观景兼具的彩绘画廊。它随湖岸曲线与山势起伏，不拘一格，体现传统造园“步移景异”的匠心。\n\n长廊最显著的特点是梁枋上满布苏式彩绘，题材丰富，涵盖山水花鸟、西湖风景及古典文学人物故事，如《三国演义》《西游记》《洛神赋》《红楼梦》等，构成一幅流动的彩绘长卷。彩画不仅具审美价值，底层还施有传统地仗工艺，兼顾防腐防潮功能。\n\n长廊中段设有留佳、寄澜、秋水、清遥四座八角重檐亭，象征四季；东端连接对鸥舫——帝后登船游览昆明湖的码头；西端连接鱼藻轩，该建筑临昆明湖而建，邻近排云殿，1927年王国维先生在此投湖逝世。\n\n长廊于1886年重建，是清漪园被英法联军焚毁后，在原址上恢复的重要景观之一。",
+    "knowledge": {
+      "seed_entities": [
+        "长廊"
+      ],
+      "similar_entities": [
+        {
+          "name": "排云殿",
+          "seed": "长廊",
+          "score": 0.9003,
+          "type": "Building",
+          "summary": "万寿山前山中轴线上的重要殿宇，原址为大报恩延寿寺，慈禧重建后改为排云殿，用作祝寿受贺场所。"
+        },
+        {
+          "name": "佛香阁",
+          "seed": "长廊",
+          "score": 0.8283,
+          "type": "Building",
+          "summary": "万寿山前山标志性建筑，高41米，八面三层四重檐，全园体量最大，内供接引佛。"
+        },
+        {
+          "name": "排云门",
+          "seed": "长廊",
+          "score": 0.8221,
+          "type": "Building",
+          "summary": "排云殿建筑群的前导门。"
+        }
+      ],
+      "mentioned_entities": [
+        "颐和园",
+        "邀月门",
+        "石丈亭",
+        "728米",
+        "273间",
+        "昆明湖",
+        "对鸥舫",
+        "鱼藻轩"
+      ],
+      "profiles": [
+        {
+          "name": "长廊",
+          "type": "Building",
+          "summary": "通行观景，彩绘画廊",
+          "aliases": "",
+          "properties": {
+            "type": "Building",
+            "built_year": "1750",
+            "rebuilt_year": "1886",
+            "function": "通行观景，彩绘画廊",
+            "area": "万寿山山脚昆明湖北岸",
+            "category": "廊"
+          }
+        },
+        {
+          "name": "排云殿",
+          "type": "Building",
+          "summary": "万寿山前山中轴线上的重要殿宇，原址为大报恩延寿寺，慈禧重建后改为排云殿，用作祝寿受贺场所。",
+          "aliases": "",
+          "properties": {
+            "type": "Building",
+            "built_year": "1750",
+            "rebuilt_year": "1891",
+            "function": "慈禧祝寿受贺场所",
+            "area": "万寿山前山",
+            "category": "殿"
+          }
+        },
+        {
+          "name": "佛香阁",
+          "type": "Building",
+          "summary": "万寿山前山标志性建筑，高41米，八面三层四重檐，全园体量最大，内供接引佛。",
+          "aliases": "",
+          "properties": {
+            "type": "Building",
+            "built_year": "1750",
+            "rebuilt_year": "1891",
+            "function": "礼佛、全园制高点观景",
+            "area": "万寿山前山",
+            "category": "阁"
+          }
+        },
+        {
+          "name": "排云门",
+          "type": "Building",
+          "summary": "排云殿建筑群的前导门。",
+          "aliases": "",
+          "properties": {
+            "type": "Building",
+            "description": "排云殿建筑群的前导门。"
+          }
+        },
+        {
+          "name": "颐和园",
+          "type": "Area",
+          "summary": "清代皇家园林，前身为清漪园，位于北京西北郊，1998年列入世界文化遗产。",
+          "aliases": "",
+          "properties": {
+            "type": "Area"
+          }
+        },
+        {
+          "name": "邀月门",
+          "type": "Building",
+          "summary": "长廊东端门。",
+          "aliases": "",
+          "properties": {
+            "type": "Building",
+            "description": "长廊东端门。"
+          }
+        },
+        {
+          "name": "石丈亭",
+          "type": "Building",
+          "summary": "长廊西端建筑。",
+          "aliases": "",
+          "properties": {
+            "type": "Building",
+            "description": "长廊西端建筑。"
+          }
+        },
+        {
+          "name": "728米",
+          "type": "Quantity",
+          "summary": "",
+          "aliases": "",
+          "properties": {
+            "type": "Quantity"
+          }
+        },
+        {
+          "name": "273间",
+          "type": "Quantity",
+          "summary": "长廊的间数。",
+          "aliases": "",
+          "properties": {
+            "type": "Quantity",
+            "description": "长廊的间数。"
+          }
+        },
+        {
+          "name": "昆明湖",
+          "type": "Area",
+          "summary": "清代皇家园林中最大的湖泊，原名西湖、瓮山泊，湖中有南湖岛、藻鉴堂岛、治镜阁岛。",
+          "aliases": "西湖|瓮山泊",
+          "properties": {
+            "type": "Area"
+          }
+        },
+        {
+          "name": "对鸥舫",
+          "type": "Building",
+          "summary": "长廊连接的临水建筑，帝后游览昆明湖的登船码头。",
+          "aliases": "",
+          "properties": {
+            "type": "Building",
+            "description": "长廊连接的临水建筑，帝后游览昆明湖的登船码头。"
+          }
+        },
+        {
+          "name": "鱼藻轩",
+          "type": "Building",
+          "summary": "昆明湖畔临水建筑，位于排云殿西侧，1927年王国维在此投湖。",
+          "aliases": "",
+          "properties": {
+            "type": "Building",
+            "description": "昆明湖畔临水建筑，位于排云殿西侧，1927年王国维在此投湖。"
+          }
+        }
+      ],
+      "triples": [
+        {
+          "head": "长廊",
+          "relation": "终点",
+          "tail": "石丈亭",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "长廊",
+          "relation": "重建年份",
+          "tail": "1886年",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "长廊",
+          "relation": "位于",
+          "tail": "昆明湖",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "长廊",
+          "relation": "是",
+          "tail": "国内最长游廊",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "长廊",
+          "relation": "连接",
+          "tail": "鱼藻轩",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "长廊",
+          "relation": "起点",
+          "tail": "邀月门",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "长廊",
+          "relation": "位于",
+          "tail": "万寿山前山",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "长廊",
+          "relation": "间数",
+          "tail": "273间",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "听鹂馆",
+          "relation": "属于",
+          "tail": "长廊",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "长廊",
+          "relation": "连接",
+          "tail": "对鸥舫",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "长廊",
+          "relation": "拥有",
+          "tail": "苏式彩绘",
+          "source": "",
+          "rel_year": ""
+        },
+        {
+          "head": "长廊",
+          "relation": "通往",
+          "tail": "佛香阁",
+          "source": "颐和园长廊建筑档案",
+          "rel_year": 1750.0
+        },
+        {
+          "head": "排云殿",
+          "relation": "位于",
+          "tail": "万寿山前山",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "二宫门",
+          "relation": "通往",
+          "tail": "排云殿",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "排云殿",
+          "relation": "原址为",
+          "tail": "大报恩延寿寺",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "排云门",
+          "relation": "通往",
+          "tail": "排云殿",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "鱼藻轩",
+          "relation": "邻近",
+          "tail": "排云殿",
+          "source": "名人踪迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "英法联军焚毁清漪园",
+          "relation": "焚毁",
+          "tail": "排云殿",
+          "source": "近代史史料汇编",
+          "rel_year": 1860.0
+        },
+        {
+          "head": "佛香阁",
+          "relation": "供奉",
+          "tail": "接引佛",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "佛香阁",
+          "relation": "高度",
+          "tail": "41米",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "佛香阁",
+          "relation": "位于",
+          "tail": "万寿山前山",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "英法联军焚毁清漪园",
+          "relation": "焚毁",
+          "tail": "佛香阁",
+          "source": "近代史史料汇编",
+          "rel_year": 1860.0
+        },
+        {
+          "head": "排云殿",
+          "relation": "通往",
+          "tail": "佛香阁",
+          "source": "颐和园官方档案",
+          "rel_year": 1750.0
+        },
+        {
+          "head": "排云门",
+          "relation": "位于",
+          "tail": "万寿山前山",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "人民解放军",
+          "relation": "进驻",
+          "tail": "颐和园",
+          "source": "保护措施.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "颐和园",
+          "relation": "位于",
+          "tail": "北京西北郊",
+          "source": "颐和园的历史.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "颐和园",
+          "relation": "包含",
+          "tail": "昆明湖",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "联合国教科文组织",
+          "relation": "认定",
+          "tail": "颐和园",
+          "source": "保护措施.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "颐和园",
+          "relation": "包含",
+          "tail": "万寿山",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "颐和园",
+          "relation": "包含",
+          "tail": "宫廷生活区",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "邀月门",
+          "relation": "位于",
+          "tail": "万寿山前山",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "石丈亭",
+          "relation": "位于",
+          "tail": "昆明湖",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "长廊",
+          "relation": "全长",
+          "tail": "728米",
+          "source": "",
+          "rel_year": ""
+        },
+        {
+          "head": "昆明湖",
+          "relation": "包含",
+          "tail": "藻鉴堂岛",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "王国维",
+          "relation": "逝世于",
+          "tail": "昆明湖",
+          "source": "名人踪迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "夕佳楼",
+          "relation": "位于",
+          "tail": "昆明湖",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "对鸥舫",
+          "relation": "功能是",
+          "tail": "帝后登船码头",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "对鸥舫",
+          "relation": "位于",
+          "tail": "昆明湖",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "王国维",
+          "relation": "投湖地点",
+          "tail": "鱼藻轩",
+          "source": "名人踪迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "鱼藻轩",
+          "relation": "位于",
+          "tail": "昆明湖",
+          "source": "名人踪迹.txt",
+          "rel_year": ""
+        }
+      ]
+    },
+    "elapsed_seconds": 15.81,
+    "model": "qwen-plus"
+  },
+  {
+    "id": "Q03",
+    "question": "排云殿是做什么用的？",
+    "baseline": "排云殿位于万寿山前山中轴线上，是颐和园宫廷区的核心建筑之一，始建于清漪园时期，原址为大报恩延寿寺。慈禧太后于光绪年间主持重建后，将其命名为“排云殿”，取自郭璞《游仙诗》“神仙排云出，但见金银台”，寓意尊贵非凡、直上云霄[Data: Reports (2), Relationships (245), Sources (9)]。它并非日常起居之所，而是专用于举行重大礼仪活动的场所——最核心的功能是慈禧太后在此接受王公大臣、外国使节及地方大员的朝贺，尤其作为其六旬、七旬万寿庆典的主场地[Data: Reports (0), Sources (9)]。整组建筑依山就势建于高台之上，由排云门、二宫门、排云殿、德辉殿、佛香阁等构成纵向礼制序列，金水桥、铜缸、牌楼等元素共同强化了庄严秩序感；殿前平台陈设四口大铜缸，既具防火功能，亦象征皇权稳固[Data: Reports (2), Sources (9)]。值得注意的是，排云殿虽属宗教渊源深厚的区域（毗邻佛香阁、智慧海），但其功能已完全世俗化、政治化，成为晚清实际权力运作的重要空间载体[Data: Reports (0), Relationships (329)]。",
+    "enhanced": "排云殿位于万寿山前山中轴线上，原址为清漪园时期的大报恩延寿寺。1860年英法联军焚毁清漪园时，此处建筑亦被毁。光绪十四年（1888年），慈禧太后主持颐和园重修工程，在原址重建殿宇，并命名为“排云殿”，取意郭璞《游仙诗》中“神仙排云出，但见金银台”之句，象征尊崇与祥瑞。\n\n它并非日常起居之所，而是专用于重大礼仪活动的场所。光绪二十年（1894年），慈禧太后六十寿辰的万寿庆典即在此举行，王公大臣、外国使节及地方大员均在此向其行礼朝贺。因此，排云殿是晚清实际政治生活中重要的礼制空间。\n\n整组建筑依山就势，自南向北依次为排云门、二宫门、排云殿、德辉殿，再上达佛香阁，构成一条庄严的纵向礼制序列。排云殿为重檐歇山顶，殿前设平台，陈设铜缸，既具实用功能，亦强化皇权秩序感。",
+    "knowledge": {
+      "seed_entities": [
+        "排云殿"
+      ],
+      "similar_entities": [
+        {
+          "name": "长廊",
+          "seed": "排云殿",
+          "score": 0.9003,
+          "type": "Building",
+          "summary": "通行观景，彩绘画廊"
+        },
+        {
+          "name": "佛香阁",
+          "seed": "排云殿",
+          "score": 0.8931,
+          "type": "Building",
+          "summary": "万寿山前山标志性建筑，高41米，八面三层四重檐，全园体量最大，内供接引佛。"
+        },
+        {
+          "name": "排云门",
+          "seed": "排云殿",
+          "score": 0.8924,
+          "type": "Building",
+          "summary": "排云殿建筑群的前导门。"
+        }
+      ],
+      "mentioned_entities": [
+        "万寿山前山",
+        "宫廷生活区",
+        "大报恩延寿寺",
+        "慈禧太后",
+        "二宫门",
+        "德辉殿"
+      ],
+      "profiles": [
+        {
+          "name": "排云殿",
+          "type": "Building",
+          "summary": "万寿山前山中轴线上的重要殿宇，原址为大报恩延寿寺，慈禧重建后改为排云殿，用作祝寿受贺场所。",
+          "aliases": "",
+          "properties": {
+            "type": "Building",
+            "built_year": "1750",
+            "rebuilt_year": "1891",
+            "function": "慈禧祝寿受贺场所",
+            "area": "万寿山前山",
+            "category": "殿"
+          }
+        },
+        {
+          "name": "长廊",
+          "type": "Building",
+          "summary": "通行观景，彩绘画廊",
+          "aliases": "",
+          "properties": {
+            "type": "Building",
+            "built_year": "1750",
+            "rebuilt_year": "1886",
+            "function": "通行观景，彩绘画廊",
+            "area": "万寿山山脚昆明湖北岸",
+            "category": "廊"
+          }
+        },
+        {
+          "name": "佛香阁",
+          "type": "Building",
+          "summary": "万寿山前山标志性建筑，高41米，八面三层四重檐，全园体量最大，内供接引佛。",
+          "aliases": "",
+          "properties": {
+            "type": "Building",
+            "built_year": "1750",
+            "rebuilt_year": "1891",
+            "function": "礼佛、全园制高点观景",
+            "area": "万寿山前山",
+            "category": "阁"
+          }
+        },
+        {
+          "name": "排云门",
+          "type": "Building",
+          "summary": "排云殿建筑群的前导门。",
+          "aliases": "",
+          "properties": {
+            "type": "Building",
+            "description": "排云殿建筑群的前导门。"
+          }
+        },
+        {
+          "name": "万寿山前山",
+          "type": "Area",
+          "summary": "",
+          "aliases": "前山",
+          "properties": {
+            "type": "Area"
+          }
+        },
+        {
+          "name": "宫廷生活区",
+          "type": "Area",
+          "summary": "颐和园宫廷区，以仁寿殿为核心，包括乐寿堂、玉澜堂、宜芸馆、德和园等建筑。",
+          "aliases": "宫廷区",
+          "properties": {
+            "type": "Area",
+            "description": "颐和园宫廷区，以仁寿殿为核心，包括乐寿堂、玉澜堂、宜芸馆、德和园等建筑。"
+          }
+        },
+        {
+          "name": "大报恩延寿寺",
+          "type": "Building",
+          "summary": "排云殿原址寺院。",
+          "aliases": "",
+          "properties": {
+            "type": "Building",
+            "description": "排云殿原址寺院。"
+          }
+        },
+        {
+          "name": "慈禧太后",
+          "type": "Person",
+          "summary": "晚清实际统治者，重修颐和园",
+          "aliases": "",
+          "properties": {
+            "type": "Person",
+            "dynasty": "晚清",
+            "role": "晚清实际统治者，重修颐和园"
+          }
+        },
+        {
+          "name": "二宫门",
+          "type": "Building",
+          "summary": "排云殿建筑群的第二道门。",
+          "aliases": "",
+          "properties": {
+            "type": "Building",
+            "description": "排云殿建筑群的第二道门。"
+          }
+        },
+        {
+          "name": "德辉殿",
+          "type": "Building",
+          "summary": "万寿山前山中轴线建筑。",
+          "aliases": "",
+          "properties": {
+            "type": "Building",
+            "description": "万寿山前山中轴线建筑。"
+          }
+        }
+      ],
+      "triples": [
+        {
+          "head": "排云殿",
+          "relation": "位于",
+          "tail": "万寿山前山",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "二宫门",
+          "relation": "通往",
+          "tail": "排云殿",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "排云殿",
+          "relation": "原址为",
+          "tail": "大报恩延寿寺",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "排云门",
+          "relation": "通往",
+          "tail": "排云殿",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "鱼藻轩",
+          "relation": "邻近",
+          "tail": "排云殿",
+          "source": "名人踪迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "英法联军焚毁清漪园",
+          "relation": "焚毁",
+          "tail": "排云殿",
+          "source": "近代史史料汇编",
+          "rel_year": 1860.0
+        },
+        {
+          "head": "排云殿",
+          "relation": "举办",
+          "tail": "慈禧六十大寿万寿庆典",
+          "source": "清宫庆典档案",
+          "rel_year": 1894.0
+        },
+        {
+          "head": "排云殿",
+          "relation": "通往",
+          "tail": "佛香阁",
+          "source": "颐和园官方档案",
+          "rel_year": 1750.0
+        },
+        {
+          "head": "慈禧太后",
+          "relation": "祝寿场所",
+          "tail": "排云殿",
+          "source": "",
+          "rel_year": ""
+        },
+        {
+          "head": "排云殿",
+          "relation": "屋顶形制",
+          "tail": "重檐歇山顶",
+          "source": "",
+          "rel_year": ""
+        },
+        {
+          "head": "排云殿",
+          "relation": "名字出处",
+          "tail": "郭璞诗句",
+          "source": "",
+          "rel_year": ""
+        },
+        {
+          "head": "排云殿",
+          "relation": "名字出处",
+          "tail": "郭璞神仙排云出诗句",
+          "source": "",
+          "rel_year": ""
+        },
+        {
+          "head": "长廊",
+          "relation": "终点",
+          "tail": "石丈亭",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "长廊",
+          "relation": "重建年份",
+          "tail": "1886年",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "长廊",
+          "relation": "位于",
+          "tail": "昆明湖",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "长廊",
+          "relation": "是",
+          "tail": "国内最长游廊",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "长廊",
+          "relation": "连接",
+          "tail": "鱼藻轩",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "长廊",
+          "relation": "起点",
+          "tail": "邀月门",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "佛香阁",
+          "relation": "供奉",
+          "tail": "接引佛",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "长廊",
+          "relation": "通往",
+          "tail": "佛香阁",
+          "source": "颐和园长廊建筑档案",
+          "rel_year": 1750.0
+        },
+        {
+          "head": "佛香阁",
+          "relation": "高度",
+          "tail": "41米",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "佛香阁",
+          "relation": "位于",
+          "tail": "万寿山前山",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "英法联军焚毁清漪园",
+          "relation": "焚毁",
+          "tail": "佛香阁",
+          "source": "近代史史料汇编",
+          "rel_year": 1860.0
+        },
+        {
+          "head": "排云门",
+          "relation": "位于",
+          "tail": "万寿山前山",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "长廊",
+          "relation": "位于",
+          "tail": "万寿山前山",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "邀月门",
+          "relation": "位于",
+          "tail": "万寿山前山",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "二宫门",
+          "relation": "位于",
+          "tail": "万寿山前山",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "德辉殿",
+          "relation": "位于",
+          "tail": "万寿山前山",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "德和园",
+          "relation": "位于",
+          "tail": "宫廷生活区",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "宫廷生活区",
+          "relation": "包含",
+          "tail": "宜芸馆",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "仁寿殿",
+          "relation": "位于",
+          "tail": "宫廷生活区",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "乐寿堂",
+          "relation": "位于",
+          "tail": "宫廷生活区",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "宜芸馆",
+          "relation": "位于",
+          "tail": "宫廷生活区",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "颐和园",
+          "relation": "包含",
+          "tail": "宫廷生活区",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "颐和园",
+          "relation": "重修主持者",
+          "tail": "慈禧太后",
+          "source": "",
+          "rel_year": ""
+        },
+        {
+          "head": "慈禧太后",
+          "relation": "参与",
+          "tail": "光绪慈禧相继去世",
+          "source": "《清史稿》",
+          "rel_year": 1908.0
+        },
+        {
+          "head": "慈禧太后",
+          "relation": "看戏场所",
+          "tail": "德和园大戏楼",
+          "source": "",
+          "rel_year": ""
+        },
+        {
+          "head": "慈禧太后",
+          "relation": "主持修建",
+          "tail": "颐和园重修更名",
+          "source": "清宫档案",
+          "rel_year": 1888.0
+        },
+        {
+          "head": "慈禧太后",
+          "relation": "主持修建",
+          "tail": "慈禧六十大寿万寿庆典",
+          "source": "清宫庆典档案",
+          "rel_year": 1894.0
+        }
+      ]
+    },
+    "elapsed_seconds": 14.94,
+    "model": "qwen-plus"
+  },
+  {
+    "id": "Q04",
+    "question": "仁寿殿在颐和园历史上有什么作用？",
+    "baseline": "仁寿殿是颐和园宫廷区的核心政治建筑，自光绪十四年（1888年）重建完成后，便取代紫禁城成为晚清实际上的理政中枢。慈禧太后常年驻跸颐和园，每年夏秋多在此处理军国大事：召见王公大臣、批阅奏章、接见外国使节，甚至主持重要典礼；光绪皇帝虽名义亲政，实则需每日赴仁寿殿“请安听训”，戊戌变法期间的重大决策亦多在此酝酿与受挫。殿前铜铸麒麟、铜龙铜凤等陈设，象征皇权威仪；其空间布局严格遵循礼制，与仁寿门、南北配殿共同构成庄重肃穆的政务序列。值得注意的是，仁寿殿所在的宫廷区与风景游览区明确分治，凸显颐和园“前朝后寝、政景分离”的双重功能属性——它不仅是园林，更是帝国晚期权力运行的真实舞台[Data: Reports (0), Entities (131), Relationships (329)]。",
+    "enhanced": "仁寿殿是颐和园宫廷生活区的核心建筑，始建于清乾隆年间清漪园时期，1860年遭英法联军焚毁。光绪十四年（1888年），慈禧太后主持重修颐和园并更名，仁寿殿随之重建，成为帝后理政、接见外国使臣的正式场所。\n\n作为宫廷生活区的中枢，仁寿殿与仁寿门、南北配殿共同构成政务空间序列；东宫门经典中线亦途经此处。慈禧太后虽居乐寿堂，但日常政务多在仁寿殿处理；光绪皇帝名义亲政后，仍需每日赴此“请安听训”。戊戌变法（1898年）期间，相关奏对与决策活动亦在此展开，变法失败后光绪被软禁于同属宫廷生活区的玉澜堂。\n\n仁寿殿还曾举办颐和园菊花展，殿前牡丹亦为旧时景致。其所在宫廷生活区，与以万寿山、昆明湖为主体的风景游览区明确分治，体现颐和园“政景分离”的功能格局。",
+    "knowledge": {
+      "seed_entities": [
+        "仁寿殿",
+        "颐和园"
+      ],
+      "similar_entities": [
+        {
+          "name": "玉澜堂",
+          "seed": "仁寿殿",
+          "score": 0.9698,
+          "type": "Building",
+          "summary": "光绪寝宫、软禁场所"
+        },
+        {
+          "name": "德和园",
+          "seed": "仁寿殿",
+          "score": 0.9515,
+          "type": "Building",
+          "summary": ""
+        },
+        {
+          "name": "乐寿堂",
+          "seed": "仁寿殿",
+          "score": 0.9379,
+          "type": "Building",
+          "summary": "慈禧太后寝宫"
+        },
+        {
+          "name": "风景游览区",
+          "seed": "颐和园",
+          "score": 0.9591,
+          "type": "Area",
+          "summary": "颐和园苑林区，主体为万寿山与昆明湖。"
+        },
+        {
+          "name": "北京西北郊",
+          "seed": "颐和园",
+          "score": 0.9446,
+          "type": "Area",
+          "summary": "颐和园所在区域，西山余脉环抱，玉泉山、万寿山分布其间。"
+        },
+        {
+          "name": "北京",
+          "seed": "颐和园",
+          "score": 0.9433,
+          "type": "Area",
+          "summary": "颐和园所在城市。"
+        }
+      ],
+      "mentioned_entities": [
+        "宫廷生活区",
+        "1888年",
+        "慈禧太后",
+        "光绪皇帝",
+        "戊戌变法",
+        "仁寿门"
+      ],
+      "profiles": [
+        {
+          "name": "仁寿殿",
+          "type": "Building",
+          "summary": "帝后理政、接见使臣",
+          "aliases": "勤政殿",
+          "properties": {
+            "type": "Building",
+            "built_year": "1750",
+            "rebuilt_year": "1886",
+            "function": "帝后理政、接见使臣",
+            "area": "宫廷与生活区",
+            "category": "殿"
+          }
+        },
+        {
+          "name": "颐和园",
+          "type": "Area",
+          "summary": "清代皇家园林，前身为清漪园，位于北京西北郊，1998年列入世界文化遗产。",
+          "aliases": "",
+          "properties": {
+            "type": "Area"
+          }
+        },
+        {
+          "name": "玉澜堂",
+          "type": "Building",
+          "summary": "光绪寝宫、软禁场所",
+          "aliases": "",
+          "properties": {
+            "type": "Building",
+            "built_year": "1750",
+            "rebuilt_year": "1892",
+            "function": "光绪寝宫、软禁场所",
+            "area": "宫廷与生活区",
+            "category": "堂"
+          }
+        },
+        {
+          "name": "德和园",
+          "type": "Building",
+          "summary": "",
+          "aliases": "",
+          "properties": {
+            "type": "Building"
+          }
+        },
+        {
+          "name": "乐寿堂",
+          "type": "Building",
+          "summary": "慈禧太后寝宫",
+          "aliases": "",
+          "properties": {
+            "type": "Building",
+            "built_year": "1750",
+            "rebuilt_year": "1887",
+            "function": "慈禧太后寝宫",
+            "area": "宫廷与生活区",
+            "category": "堂"
+          }
+        },
+        {
+          "name": "风景游览区",
+          "type": "Area",
+          "summary": "颐和园苑林区，主体为万寿山与昆明湖。",
+          "aliases": "苑林区",
+          "properties": {
+            "type": "Area",
+            "description": "颐和园苑林区，主体为万寿山与昆明湖。"
+          }
+        },
+        {
+          "name": "北京西北郊",
+          "type": "Area",
+          "summary": "颐和园所在区域，西山余脉环抱，玉泉山、万寿山分布其间。",
+          "aliases": "",
+          "properties": {
+            "type": "Area",
+            "description": "颐和园所在区域，西山余脉环抱，玉泉山、万寿山分布其间。"
+          }
+        },
+        {
+          "name": "北京",
+          "type": "Area",
+          "summary": "颐和园所在城市。",
+          "aliases": "",
+          "properties": {
+            "type": "Area",
+            "description": "颐和园所在城市。"
+          }
+        },
+        {
+          "name": "宫廷生活区",
+          "type": "Area",
+          "summary": "颐和园宫廷区，以仁寿殿为核心，包括乐寿堂、玉澜堂、宜芸馆、德和园等建筑。",
+          "aliases": "宫廷区",
+          "properties": {
+            "type": "Area",
+            "description": "颐和园宫廷区，以仁寿殿为核心，包括乐寿堂、玉澜堂、宜芸馆、德和园等建筑。"
+          }
+        },
+        {
+          "name": "1888年",
+          "type": "Time",
+          "summary": "",
+          "aliases": "",
+          "properties": {
+            "type": "Time"
+          }
+        },
+        {
+          "name": "慈禧太后",
+          "type": "Person",
+          "summary": "晚清实际统治者，重修颐和园",
+          "aliases": "",
+          "properties": {
+            "type": "Person",
+            "dynasty": "晚清",
+            "role": "晚清实际统治者，重修颐和园"
+          }
+        },
+        {
+          "name": "光绪皇帝",
+          "type": "Person",
+          "summary": "清代帝王，被软禁玉澜堂",
+          "aliases": "",
+          "properties": {
+            "type": "Person",
+            "dynasty": "晚清",
+            "role": "清代帝王，被软禁玉澜堂"
+          }
+        },
+        {
+          "name": "戊戌变法",
+          "type": "Event",
+          "summary": "维新变法失败，光绪软禁玉澜堂",
+          "aliases": "",
+          "properties": {
+            "type": "Event",
+            "year": "1898",
+            "description": "维新变法失败，光绪软禁玉澜堂"
+          }
+        },
+        {
+          "name": "仁寿门",
+          "type": "Building",
+          "summary": "",
+          "aliases": "",
+          "properties": {
+            "type": "Building"
+          }
+        }
+      ],
+      "triples": [
+        {
+          "head": "仁寿殿",
+          "relation": "位于",
+          "tail": "宫廷生活区",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "宫廷生活区",
+          "relation": "包含",
+          "tail": "仁寿殿",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "颐和园菊花",
+          "relation": "展览于",
+          "tail": "仁寿殿",
+          "source": "",
+          "rel_year": ""
+        },
+        {
+          "head": "英法联军焚毁清漪园",
+          "relation": "焚毁",
+          "tail": "仁寿殿",
+          "source": "近代史史料汇编",
+          "rel_year": 1860.0
+        },
+        {
+          "head": "德和园大戏楼",
+          "relation": "邻近",
+          "tail": "仁寿殿",
+          "source": "晚清宫廷戏曲史料",
+          "rel_year": 1891.0
+        },
+        {
+          "head": "仁寿殿牡丹",
+          "relation": "生长于",
+          "tail": "仁寿殿",
+          "source": "",
+          "rel_year": ""
+        },
+        {
+          "head": "东宫门经典中线",
+          "relation": "途经",
+          "tail": "仁寿殿",
+          "source": "",
+          "rel_year": ""
+        },
+        {
+          "head": "东宫门",
+          "relation": "通往",
+          "tail": "仁寿殿",
+          "source": "颐和园宫门建筑史料",
+          "rel_year": 1750.0
+        },
+        {
+          "head": "人民解放军",
+          "relation": "进驻",
+          "tail": "颐和园",
+          "source": "保护措施.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "颐和园",
+          "relation": "位于",
+          "tail": "北京西北郊",
+          "source": "颐和园的历史.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "颐和园",
+          "relation": "包含",
+          "tail": "昆明湖",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "联合国教科文组织",
+          "relation": "认定",
+          "tail": "颐和园",
+          "source": "保护措施.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "颐和园",
+          "relation": "包含",
+          "tail": "万寿山",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "颐和园",
+          "relation": "包含",
+          "tail": "宫廷生活区",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "颐和园",
+          "relation": "位于",
+          "tail": "北京",
+          "source": "颐和园的历史.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "颐和园",
+          "relation": "借入园内",
+          "tail": "玉峰塔",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "颐和园",
+          "relation": "包含",
+          "tail": "风景游览区",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "颐和园",
+          "relation": "造园手法",
+          "tail": "借景",
+          "source": "",
+          "rel_year": ""
+        },
+        {
+          "head": "颐和园",
+          "relation": "借入园内",
+          "tail": "西山",
+          "source": "",
+          "rel_year": ""
+        },
+        {
+          "head": "颐和园",
+          "relation": "前身是",
+          "tail": "清漪园",
+          "source": "",
+          "rel_year": ""
+        },
+        {
+          "head": "光绪被软禁",
+          "relation": "发生在",
+          "tail": "玉澜堂",
+          "source": "颐和园的历史.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "夕佳楼",
+          "relation": "南接",
+          "tail": "玉澜堂",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "玉澜堂",
+          "relation": "位于",
+          "tail": "宫廷生活区",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "宫廷生活区",
+          "relation": "包含",
+          "tail": "玉澜堂",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "英法联军焚毁清漪园",
+          "relation": "焚毁",
+          "tail": "玉澜堂",
+          "source": "近代史史料汇编",
+          "rel_year": 1860.0
+        },
+        {
+          "head": "光绪皇帝",
+          "relation": "被软禁于",
+          "tail": "玉澜堂",
+          "source": "《光绪朝东华录》",
+          "rel_year": 1892.0
+        },
+        {
+          "head": "德和园",
+          "relation": "位于",
+          "tail": "宫廷生活区",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "宫廷生活区",
+          "relation": "包含",
+          "tail": "德和园",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "东宫门经典中线",
+          "relation": "途经",
+          "tail": "德和园",
+          "source": "",
+          "rel_year": ""
+        },
+        {
+          "head": "乐寿堂",
+          "relation": "位于",
+          "tail": "宫廷生活区",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "宫廷生活区",
+          "relation": "包含",
+          "tail": "乐寿堂",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "英法联军焚毁清漪园",
+          "relation": "焚毁",
+          "tail": "乐寿堂",
+          "source": "近代史史料汇编",
+          "rel_year": 1860.0
+        },
+        {
+          "head": "八国联军劫掠颐和园",
+          "relation": "焚毁",
+          "tail": "乐寿堂",
+          "source": "义和团运动史料",
+          "rel_year": 1900.0
+        },
+        {
+          "head": "慈禧太后",
+          "relation": "居住于",
+          "tail": "乐寿堂",
+          "source": "颐和园宫廷史料",
+          "rel_year": 1887.0
+        },
+        {
+          "head": "乐寿堂西府海棠",
+          "relation": "生长于",
+          "tail": "乐寿堂",
+          "source": "",
+          "rel_year": ""
+        },
+        {
+          "head": "风景游览区",
+          "relation": "包含",
+          "tail": "万寿山",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "风景游览区",
+          "relation": "包含",
+          "tail": "昆明湖",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "宫廷生活区",
+          "relation": "包含",
+          "tail": "宜芸馆",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "宜芸馆",
+          "relation": "位于",
+          "tail": "宫廷生活区",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "颐和园",
+          "relation": "重修更名年份",
+          "tail": "1888年",
+          "source": "",
+          "rel_year": ""
+        },
+        {
+          "head": "颐和园",
+          "relation": "重修主持者",
+          "tail": "慈禧太后",
+          "source": "",
+          "rel_year": ""
+        },
+        {
+          "head": "慈禧太后",
+          "relation": "参与",
+          "tail": "光绪慈禧相继去世",
+          "source": "《清史稿》",
+          "rel_year": 1908.0
+        },
+        {
+          "head": "慈禧太后",
+          "relation": "看戏场所",
+          "tail": "德和园大戏楼",
+          "source": "",
+          "rel_year": ""
+        },
+        {
+          "head": "慈禧太后",
+          "relation": "主持修建",
+          "tail": "颐和园重修更名",
+          "source": "清宫档案",
+          "rel_year": 1888.0
+        },
+        {
+          "head": "慈禧太后",
+          "relation": "祝寿场所",
+          "tail": "排云殿",
+          "source": "",
+          "rel_year": ""
+        },
+        {
+          "head": "慈禧太后",
+          "relation": "主持修建",
+          "tail": "慈禧六十大寿万寿庆典",
+          "source": "清宫庆典档案",
+          "rel_year": 1894.0
+        },
+        {
+          "head": "光绪皇帝",
+          "relation": "参与",
+          "tail": "光绪慈禧相继去世",
+          "source": "《清史稿》",
+          "rel_year": 1908.0
+        },
+        {
+          "head": "光绪皇帝",
+          "relation": "参与",
+          "tail": "戊戌变法",
+          "source": "《戊戌变法档案史料》",
+          "rel_year": 1898.0
+        },
+        {
+          "head": "梁启超",
+          "relation": "参与",
+          "tail": "戊戌变法",
+          "source": "戊戌变法史料",
+          "rel_year": 1898.0
+        },
+        {
+          "head": "康有为",
+          "relation": "参与",
+          "tail": "戊戌变法",
+          "source": "戊戌变法史料",
+          "rel_year": 1898.0
+        },
+        {
+          "head": "戊戌变法",
+          "relation": "结果",
+          "tail": "光绪被软禁",
+          "source": "",
+          "rel_year": ""
+        },
+        {
+          "head": "仁寿门龙凤松",
+          "relation": "生长于",
+          "tail": "仁寿门",
+          "source": "",
+          "rel_year": ""
+        }
+      ]
+    },
+    "elapsed_seconds": 12.75,
+    "model": "qwen-plus"
+  },
+  {
+    "id": "Q05",
+    "question": "慈禧太后和颐和园有什么关系？",
+    "baseline": "慈禧太后与颐和园的关系极为密切——她不仅是颐和园晚清重建的主导者，更将其转变为清朝实际上的政治中枢。1860年清漪园（颐和园前身）遭英法联军焚毁后，慈禧在光绪十四年（1888年）力主重建，并将园名定为“颐和园”，寓意“颐养冲和”。重建经费中部分挪自海军衙门经费，这一举措与甲午战败后海防虚弱形成历史张力[Data: Reports (0), Sources (6)]。工程以仁寿殿为核心构建宫廷区，慈禧常年驻园理政，在排云殿接受百官朝贺、举办万寿庆典；水木自亲殿成为她乘船入园门户，也是中国首条皇家电话专线起点，直通西苑，实现跨园政务调度[Data: Reports (1), Relationships (127, 137)]。她还在德和园大戏楼观演、于乐寿堂起居，使园林兼具政治、礼仪与生活功能。1900年八国联军占领颐和园时，沙俄军队曾驻扎其中，造成严重破坏[Data: Reports (0), Relationships (348)]。慈禧晚年对颐和园的长期经营，使其超越一般园林，成为晚清权力空间的物质化身，也为其1998年列入世界文化遗产奠定了深厚的历史层积[Data: Reports (0), Entities (80), Relationships (54, 55)]。",
+    "enhanced": "慈禧太后是颐和园晚清重建的主持者。颐和园前身是乾隆年间修建的清漪园，1860年遭英法联军焚毁。光绪十四年（1888年），慈禧太后主持重修，并将园名正式定为“颐和园”。她长期居住于乐寿堂，以仁寿殿为核心理政接使，排云殿为其祝寿受贺场所，德和园大戏楼则是她观演戏曲的主要地点。这些建筑均属颐和园宫廷生活区，集中体现了园林的政治与生活双重功能。慈禧六十大寿（1894年）的万寿庆典即在园内隆重举行。颐和园位于北京西北郊，前临昆明湖、背倚万寿山，1998年被联合国教科文组织列入世界文化遗产。",
+    "knowledge": {
+      "seed_entities": [
+        "慈禧太后",
+        "颐和园"
+      ],
+      "similar_entities": [
+        {
+          "name": "隆裕皇后",
+          "seed": "慈禧太后",
+          "score": 0.8707,
+          "type": "Person",
+          "summary": "光绪皇后，居宜芸馆"
+        },
+        {
+          "name": "光绪皇帝",
+          "seed": "慈禧太后",
+          "score": 0.8642,
+          "type": "Person",
+          "summary": "清代帝王，被软禁玉澜堂"
+        },
+        {
+          "name": "康有为",
+          "seed": "慈禧太后",
+          "score": 0.6443,
+          "type": "Person",
+          "summary": "维新派代表，戊戌变法"
+        },
+        {
+          "name": "风景游览区",
+          "seed": "颐和园",
+          "score": 0.9591,
+          "type": "Area",
+          "summary": "颐和园苑林区，主体为万寿山与昆明湖。"
+        },
+        {
+          "name": "北京西北郊",
+          "seed": "颐和园",
+          "score": 0.9446,
+          "type": "Area",
+          "summary": "颐和园所在区域，西山余脉环抱，玉泉山、万寿山分布其间。"
+        },
+        {
+          "name": "北京",
+          "seed": "颐和园",
+          "score": 0.9433,
+          "type": "Area",
+          "summary": "颐和园所在城市。"
+        }
+      ],
+      "mentioned_entities": [
+        "1860年",
+        "清漪园",
+        "英法联军",
+        "1888年",
+        "仁寿殿",
+        "宫廷生活区",
+        "排云殿",
+        "德和园大戏楼"
+      ],
+      "profiles": [
+        {
+          "name": "慈禧太后",
+          "type": "Person",
+          "summary": "晚清实际统治者，重修颐和园",
+          "aliases": "",
+          "properties": {
+            "type": "Person",
+            "dynasty": "晚清",
+            "role": "晚清实际统治者，重修颐和园"
+          }
+        },
+        {
+          "name": "颐和园",
+          "type": "Area",
+          "summary": "清代皇家园林，前身为清漪园，位于北京西北郊，1998年列入世界文化遗产。",
+          "aliases": "",
+          "properties": {
+            "type": "Area"
+          }
+        },
+        {
+          "name": "隆裕皇后",
+          "type": "Person",
+          "summary": "光绪皇后，居宜芸馆",
+          "aliases": "",
+          "properties": {
+            "type": "Person",
+            "dynasty": "晚清",
+            "role": "光绪皇后，居宜芸馆"
+          }
+        },
+        {
+          "name": "光绪皇帝",
+          "type": "Person",
+          "summary": "清代帝王，被软禁玉澜堂",
+          "aliases": "",
+          "properties": {
+            "type": "Person",
+            "dynasty": "晚清",
+            "role": "清代帝王，被软禁玉澜堂"
+          }
+        },
+        {
+          "name": "康有为",
+          "type": "Person",
+          "summary": "维新派代表，戊戌变法",
+          "aliases": "",
+          "properties": {
+            "type": "Person",
+            "dynasty": "晚清",
+            "role": "维新派代表，戊戌变法"
+          }
+        },
+        {
+          "name": "风景游览区",
+          "type": "Area",
+          "summary": "颐和园苑林区，主体为万寿山与昆明湖。",
+          "aliases": "苑林区",
+          "properties": {
+            "type": "Area",
+            "description": "颐和园苑林区，主体为万寿山与昆明湖。"
+          }
+        },
+        {
+          "name": "北京西北郊",
+          "type": "Area",
+          "summary": "颐和园所在区域，西山余脉环抱，玉泉山、万寿山分布其间。",
+          "aliases": "",
+          "properties": {
+            "type": "Area",
+            "description": "颐和园所在区域，西山余脉环抱，玉泉山、万寿山分布其间。"
+          }
+        },
+        {
+          "name": "北京",
+          "type": "Area",
+          "summary": "颐和园所在城市。",
+          "aliases": "",
+          "properties": {
+            "type": "Area",
+            "description": "颐和园所在城市。"
+          }
+        },
+        {
+          "name": "1860年",
+          "type": "Time",
+          "summary": "",
+          "aliases": "",
+          "properties": {
+            "type": "Time"
+          }
+        },
+        {
+          "name": "清漪园",
+          "type": "Area",
+          "summary": "颐和园前身，始建于乾隆十五年（1750年），1860年遭英法联军焚毁，1888年重建后改名颐和园。",
+          "aliases": "",
+          "properties": {
+            "type": "Area"
+          }
+        },
+        {
+          "name": "英法联军",
+          "type": "Organization",
+          "summary": "",
+          "aliases": "",
+          "properties": {
+            "type": "Organization"
+          }
+        },
+        {
+          "name": "1888年",
+          "type": "Time",
+          "summary": "",
+          "aliases": "",
+          "properties": {
+            "type": "Time"
+          }
+        },
+        {
+          "name": "仁寿殿",
+          "type": "Building",
+          "summary": "帝后理政、接见使臣",
+          "aliases": "勤政殿",
+          "properties": {
+            "type": "Building",
+            "built_year": "1750",
+            "rebuilt_year": "1886",
+            "function": "帝后理政、接见使臣",
+            "area": "宫廷与生活区",
+            "category": "殿"
+          }
+        },
+        {
+          "name": "宫廷生活区",
+          "type": "Area",
+          "summary": "颐和园宫廷区，以仁寿殿为核心，包括乐寿堂、玉澜堂、宜芸馆、德和园等建筑。",
+          "aliases": "宫廷区",
+          "properties": {
+            "type": "Area",
+            "description": "颐和园宫廷区，以仁寿殿为核心，包括乐寿堂、玉澜堂、宜芸馆、德和园等建筑。"
+          }
+        },
+        {
+          "name": "排云殿",
+          "type": "Building",
+          "summary": "万寿山前山中轴线上的重要殿宇，原址为大报恩延寿寺，慈禧重建后改为排云殿，用作祝寿受贺场所。",
+          "aliases": "",
+          "properties": {
+            "type": "Building",
+            "built_year": "1750",
+            "rebuilt_year": "1891",
+            "function": "慈禧祝寿受贺场所",
+            "area": "万寿山前山",
+            "category": "殿"
+          }
+        },
+        {
+          "name": "德和园大戏楼",
+          "type": "Building",
+          "summary": "宫廷看戏演出场所",
+          "aliases": "",
+          "properties": {
+            "type": "Building",
+            "built_year": "1891",
+            "rebuilt_year": "1895",
+            "function": "宫廷看戏演出场所",
+            "area": "宫廷与生活区",
+            "category": "戏楼"
+          }
+        }
+      ],
+      "triples": [
+        {
+          "head": "颐和园",
+          "relation": "重修主持者",
+          "tail": "慈禧太后",
+          "source": "",
+          "rel_year": ""
+        },
+        {
+          "head": "慈禧太后",
+          "relation": "参与",
+          "tail": "光绪慈禧相继去世",
+          "source": "《清史稿》",
+          "rel_year": 1908.0
+        },
+        {
+          "head": "慈禧太后",
+          "relation": "看戏场所",
+          "tail": "德和园大戏楼",
+          "source": "",
+          "rel_year": ""
+        },
+        {
+          "head": "慈禧太后",
+          "relation": "主持修建",
+          "tail": "颐和园重修更名",
+          "source": "清宫档案",
+          "rel_year": 1888.0
+        },
+        {
+          "head": "慈禧太后",
+          "relation": "祝寿场所",
+          "tail": "排云殿",
+          "source": "",
+          "rel_year": ""
+        },
+        {
+          "head": "慈禧太后",
+          "relation": "主持修建",
+          "tail": "慈禧六十大寿万寿庆典",
+          "source": "清宫庆典档案",
+          "rel_year": 1894.0
+        },
+        {
+          "head": "慈禧太后",
+          "relation": "居住于",
+          "tail": "乐寿堂",
+          "source": "颐和园宫廷史料",
+          "rel_year": 1887.0
+        },
+        {
+          "head": "人民解放军",
+          "relation": "进驻",
+          "tail": "颐和园",
+          "source": "保护措施.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "颐和园",
+          "relation": "位于",
+          "tail": "北京西北郊",
+          "source": "颐和园的历史.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "颐和园",
+          "relation": "包含",
+          "tail": "昆明湖",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "联合国教科文组织",
+          "relation": "认定",
+          "tail": "颐和园",
+          "source": "保护措施.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "颐和园",
+          "relation": "包含",
+          "tail": "万寿山",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "颐和园",
+          "relation": "包含",
+          "tail": "宫廷生活区",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "颐和园",
+          "relation": "位于",
+          "tail": "北京",
+          "source": "颐和园的历史.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "颐和园",
+          "relation": "借入园内",
+          "tail": "玉峰塔",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "颐和园",
+          "relation": "包含",
+          "tail": "风景游览区",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "颐和园",
+          "relation": "造园手法",
+          "tail": "借景",
+          "source": "",
+          "rel_year": ""
+        },
+        {
+          "head": "颐和园",
+          "relation": "借入园内",
+          "tail": "西山",
+          "source": "",
+          "rel_year": ""
+        },
+        {
+          "head": "颐和园",
+          "relation": "前身是",
+          "tail": "清漪园",
+          "source": "",
+          "rel_year": ""
+        },
+        {
+          "head": "隆裕皇后",
+          "relation": "居住于",
+          "tail": "宜芸馆",
+          "source": "颐和园宫廷史料",
+          "rel_year": 1892.0
+        },
+        {
+          "head": "隆裕皇后",
+          "relation": "是",
+          "tail": "光绪皇帝皇后",
+          "source": "",
+          "rel_year": ""
+        },
+        {
+          "head": "光绪皇帝",
+          "relation": "被软禁于",
+          "tail": "玉澜堂",
+          "source": "《光绪朝东华录》",
+          "rel_year": 1892.0
+        },
+        {
+          "head": "光绪皇帝",
+          "relation": "参与",
+          "tail": "光绪慈禧相继去世",
+          "source": "《清史稿》",
+          "rel_year": 1908.0
+        },
+        {
+          "head": "光绪皇帝",
+          "relation": "参与",
+          "tail": "戊戌变法",
+          "source": "《戊戌变法档案史料》",
+          "rel_year": 1898.0
+        },
+        {
+          "head": "康有为",
+          "relation": "参与",
+          "tail": "戊戌变法",
+          "source": "戊戌变法史料",
+          "rel_year": 1898.0
+        },
+        {
+          "head": "风景游览区",
+          "relation": "包含",
+          "tail": "万寿山",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "风景游览区",
+          "relation": "包含",
+          "tail": "昆明湖",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "清漪园",
+          "relation": "损毁时间",
+          "tail": "1860年",
+          "source": "",
+          "rel_year": ""
+        },
+        {
+          "head": "英法联军",
+          "relation": "焚毁",
+          "tail": "清漪园",
+          "source": "",
+          "rel_year": ""
+        },
+        {
+          "head": "清漪园",
+          "relation": "毁于",
+          "tail": "英法联军",
+          "source": "",
+          "rel_year": ""
+        },
+        {
+          "head": "颐和园",
+          "relation": "重修更名年份",
+          "tail": "1888年",
+          "source": "",
+          "rel_year": ""
+        },
+        {
+          "head": "仁寿殿",
+          "relation": "位于",
+          "tail": "宫廷生活区",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "宫廷生活区",
+          "relation": "包含",
+          "tail": "仁寿殿",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "颐和园菊花",
+          "relation": "展览于",
+          "tail": "仁寿殿",
+          "source": "",
+          "rel_year": ""
+        },
+        {
+          "head": "英法联军焚毁清漪园",
+          "relation": "焚毁",
+          "tail": "仁寿殿",
+          "source": "近代史史料汇编",
+          "rel_year": 1860.0
+        },
+        {
+          "head": "德和园大戏楼",
+          "relation": "邻近",
+          "tail": "仁寿殿",
+          "source": "晚清宫廷戏曲史料",
+          "rel_year": 1891.0
+        },
+        {
+          "head": "仁寿殿牡丹",
+          "relation": "生长于",
+          "tail": "仁寿殿",
+          "source": "",
+          "rel_year": ""
+        },
+        {
+          "head": "德和园",
+          "relation": "位于",
+          "tail": "宫廷生活区",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "宫廷生活区",
+          "relation": "包含",
+          "tail": "宜芸馆",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "乐寿堂",
+          "relation": "位于",
+          "tail": "宫廷生活区",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "宜芸馆",
+          "relation": "位于",
+          "tail": "宫廷生活区",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "排云殿",
+          "relation": "位于",
+          "tail": "万寿山前山",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "二宫门",
+          "relation": "通往",
+          "tail": "排云殿",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "排云殿",
+          "relation": "原址为",
+          "tail": "大报恩延寿寺",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "排云门",
+          "relation": "通往",
+          "tail": "排云殿",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "鱼藻轩",
+          "relation": "邻近",
+          "tail": "排云殿",
+          "source": "名人踪迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "英法联军焚毁清漪园",
+          "relation": "焚毁",
+          "tail": "排云殿",
+          "source": "近代史史料汇编",
+          "rel_year": 1860.0
+        },
+        {
+          "head": "谭鑫培",
+          "relation": "演出于",
+          "tail": "德和园大戏楼",
+          "source": "晚清宫廷戏曲史料",
+          "rel_year": ""
+        },
+        {
+          "head": "戏曲文化线",
+          "relation": "途经",
+          "tail": "德和园大戏楼",
+          "source": "",
+          "rel_year": ""
+        },
+        {
+          "head": "德和园大戏楼",
+          "relation": "拥有",
+          "tail": "三层戏台",
+          "source": "",
+          "rel_year": ""
+        },
+        {
+          "head": "德和园大戏楼",
+          "relation": "是",
+          "tail": "中国现存最大古戏楼",
+          "source": "",
+          "rel_year": ""
+        },
+        {
+          "head": "德和园大戏楼",
+          "relation": "三层名称",
+          "tail": "福禄寿三台",
+          "source": "",
+          "rel_year": ""
+        }
+      ]
+    },
+    "elapsed_seconds": 13.5,
+    "model": "qwen-plus"
+  },
+  {
+    "id": "Q06",
+    "question": "光绪皇帝与颐和园有什么关系？",
+    "baseline": "光绪皇帝与颐和园的关系深刻而复杂，既是重建工程的名义主持者，也是晚清权力结构中的关键角色。1886年，光绪帝以“颐养冲和”为由下诏重建被英法联军焚毁的清漪园，工程由海军衙门主导，实际经费中挪用了部分海军经费[Data: Reports (0)]。尽管慈禧太后是真正的决策者与长期居停者，但光绪作为在位皇帝，其诏令、署名及制度性参与赋予了重建以合法性。长廊、文昌阁现存城楼、排云殿建筑群等核心景观均于光绪年间（1886–1895）陆续建成[Data: Sources (0, 9), Entities (32), Relationships (14, 294)]。他亦曾在此推行新政：1898年百日维新期间，光绪多次于颐和园仁寿殿召见维新派大臣，试图推进变法；然而戊戌政变后，他即遭慈禧幽禁于玉澜堂，形同软禁，直至1908年离世[Data: Reports (0, 1), Entities (32, 194), Relationships (127, 137)]。此外，水木自亲殿至西苑的中国首条皇家电话专线，正是供慈禧与光绪调度军政事务所用，见证了二人共治又暗藏张力的政治现实[Data: Reports (1), Relationships (127, 137)]。",
+    "enhanced": "光绪皇帝与颐和园的关系，集中体现于重建、理政与幽禁三个历史阶段。  \n1886年（光绪十二年），清漪园在1860年遭英法联军焚毁后启动重建，工程由慈禧太后主持，光绪皇帝以在位君主身份下诏，赋予重建合法性。长廊即于该年重建，排云殿、文昌阁、仁寿殿等核心建筑亦于光绪年间陆续落成。1888年，重建完成的园林正式更名为“颐和园”。  \n\n作为清代皇家理政场所之一，仁寿殿是光绪帝召见臣工、处理政务之地；1898年戊戌变法期间，他多次在此接见康有为、梁启超等维新派人士。然而政变后，光绪帝自1892年起被软禁于玉澜堂，直至1908年与慈禧太后相继去世。玉澜堂位于颐和园宫廷生活区，原为光绪寝宫，焚毁后重建，今仍可见其被封闭的门窗遗迹。  \n\n颐和园前身为清漪园，位于北京西北郊，1998年被联合国教科文组织列入世界文化遗产。",
+    "knowledge": {
+      "seed_entities": [
+        "光绪皇帝",
+        "颐和园"
+      ],
+      "similar_entities": [
+        {
+          "name": "康有为",
+          "seed": "光绪皇帝",
+          "score": 0.9044,
+          "type": "Person",
+          "summary": "维新派代表，戊戌变法"
+        },
+        {
+          "name": "慈禧太后",
+          "seed": "光绪皇帝",
+          "score": 0.8642,
+          "type": "Person",
+          "summary": "晚清实际统治者，重修颐和园"
+        },
+        {
+          "name": "梁启超",
+          "seed": "光绪皇帝",
+          "score": 0.7479,
+          "type": "Person",
+          "summary": "维新派代表，戊戌变法"
+        },
+        {
+          "name": "风景游览区",
+          "seed": "颐和园",
+          "score": 0.9591,
+          "type": "Area",
+          "summary": "颐和园苑林区，主体为万寿山与昆明湖。"
+        },
+        {
+          "name": "北京西北郊",
+          "seed": "颐和园",
+          "score": 0.9446,
+          "type": "Area",
+          "summary": "颐和园所在区域，西山余脉环抱，玉泉山、万寿山分布其间。"
+        },
+        {
+          "name": "北京",
+          "seed": "颐和园",
+          "score": 0.9433,
+          "type": "Area",
+          "summary": "颐和园所在城市。"
+        }
+      ],
+      "mentioned_entities": [
+        "1886年",
+        "英法联军",
+        "清漪园",
+        "长廊",
+        "文昌阁",
+        "排云殿",
+        "仁寿殿",
+        "玉澜堂"
+      ],
+      "profiles": [
+        {
+          "name": "光绪皇帝",
+          "type": "Person",
+          "summary": "清代帝王，被软禁玉澜堂",
+          "aliases": "",
+          "properties": {
+            "type": "Person",
+            "dynasty": "晚清",
+            "role": "清代帝王，被软禁玉澜堂"
+          }
+        },
+        {
+          "name": "颐和园",
+          "type": "Area",
+          "summary": "清代皇家园林，前身为清漪园，位于北京西北郊，1998年列入世界文化遗产。",
+          "aliases": "",
+          "properties": {
+            "type": "Area"
+          }
+        },
+        {
+          "name": "康有为",
+          "type": "Person",
+          "summary": "维新派代表，戊戌变法",
+          "aliases": "",
+          "properties": {
+            "type": "Person",
+            "dynasty": "晚清",
+            "role": "维新派代表，戊戌变法"
+          }
+        },
+        {
+          "name": "慈禧太后",
+          "type": "Person",
+          "summary": "晚清实际统治者，重修颐和园",
+          "aliases": "",
+          "properties": {
+            "type": "Person",
+            "dynasty": "晚清",
+            "role": "晚清实际统治者，重修颐和园"
+          }
+        },
+        {
+          "name": "梁启超",
+          "type": "Person",
+          "summary": "维新派代表，戊戌变法",
+          "aliases": "",
+          "properties": {
+            "type": "Person",
+            "dynasty": "晚清",
+            "role": "维新派代表，戊戌变法"
+          }
+        },
+        {
+          "name": "风景游览区",
+          "type": "Area",
+          "summary": "颐和园苑林区，主体为万寿山与昆明湖。",
+          "aliases": "苑林区",
+          "properties": {
+            "type": "Area",
+            "description": "颐和园苑林区，主体为万寿山与昆明湖。"
+          }
+        },
+        {
+          "name": "北京西北郊",
+          "type": "Area",
+          "summary": "颐和园所在区域，西山余脉环抱，玉泉山、万寿山分布其间。",
+          "aliases": "",
+          "properties": {
+            "type": "Area",
+            "description": "颐和园所在区域，西山余脉环抱，玉泉山、万寿山分布其间。"
+          }
+        },
+        {
+          "name": "北京",
+          "type": "Area",
+          "summary": "颐和园所在城市。",
+          "aliases": "",
+          "properties": {
+            "type": "Area",
+            "description": "颐和园所在城市。"
+          }
+        },
+        {
+          "name": "1886年",
+          "type": "Time",
+          "summary": "长廊重建年份，即光绪十二年。",
+          "aliases": "",
+          "properties": {
+            "type": "Time",
+            "description": "长廊重建年份，即光绪十二年。"
+          }
+        },
+        {
+          "name": "英法联军",
+          "type": "Organization",
+          "summary": "",
+          "aliases": "",
+          "properties": {
+            "type": "Organization"
+          }
+        },
+        {
+          "name": "清漪园",
+          "type": "Area",
+          "summary": "颐和园前身，始建于乾隆十五年（1750年），1860年遭英法联军焚毁，1888年重建后改名颐和园。",
+          "aliases": "",
+          "properties": {
+            "type": "Area"
+          }
+        },
+        {
+          "name": "长廊",
+          "type": "Building",
+          "summary": "通行观景，彩绘画廊",
+          "aliases": "",
+          "properties": {
+            "type": "Building",
+            "built_year": "1750",
+            "rebuilt_year": "1886",
+            "function": "通行观景，彩绘画廊",
+            "area": "万寿山山脚昆明湖北岸",
+            "category": "廊"
+          }
+        },
+        {
+          "name": "文昌阁",
+          "type": "Building",
+          "summary": "昆明湖东堤北端的城关建筑。",
+          "aliases": "",
+          "properties": {
+            "type": "Building",
+            "description": "昆明湖东堤北端的城关建筑。"
+          }
+        },
+        {
+          "name": "排云殿",
+          "type": "Building",
+          "summary": "万寿山前山中轴线上的重要殿宇，原址为大报恩延寿寺，慈禧重建后改为排云殿，用作祝寿受贺场所。",
+          "aliases": "",
+          "properties": {
+            "type": "Building",
+            "built_year": "1750",
+            "rebuilt_year": "1891",
+            "function": "慈禧祝寿受贺场所",
+            "area": "万寿山前山",
+            "category": "殿"
+          }
+        },
+        {
+          "name": "仁寿殿",
+          "type": "Building",
+          "summary": "帝后理政、接见使臣",
+          "aliases": "勤政殿",
+          "properties": {
+            "type": "Building",
+            "built_year": "1750",
+            "rebuilt_year": "1886",
+            "function": "帝后理政、接见使臣",
+            "area": "宫廷与生活区",
+            "category": "殿"
+          }
+        },
+        {
+          "name": "玉澜堂",
+          "type": "Building",
+          "summary": "光绪寝宫、软禁场所",
+          "aliases": "",
+          "properties": {
+            "type": "Building",
+            "built_year": "1750",
+            "rebuilt_year": "1892",
+            "function": "光绪寝宫、软禁场所",
+            "area": "宫廷与生活区",
+            "category": "堂"
+          }
+        }
+      ],
+      "triples": [
+        {
+          "head": "光绪皇帝",
+          "relation": "被软禁于",
+          "tail": "玉澜堂",
+          "source": "《光绪朝东华录》",
+          "rel_year": 1892.0
+        },
+        {
+          "head": "光绪皇帝",
+          "relation": "参与",
+          "tail": "光绪慈禧相继去世",
+          "source": "《清史稿》",
+          "rel_year": 1908.0
+        },
+        {
+          "head": "光绪皇帝",
+          "relation": "参与",
+          "tail": "戊戌变法",
+          "source": "《戊戌变法档案史料》",
+          "rel_year": 1898.0
+        },
+        {
+          "head": "人民解放军",
+          "relation": "进驻",
+          "tail": "颐和园",
+          "source": "保护措施.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "颐和园",
+          "relation": "位于",
+          "tail": "北京西北郊",
+          "source": "颐和园的历史.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "颐和园",
+          "relation": "包含",
+          "tail": "昆明湖",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "联合国教科文组织",
+          "relation": "认定",
+          "tail": "颐和园",
+          "source": "保护措施.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "颐和园",
+          "relation": "包含",
+          "tail": "万寿山",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "颐和园",
+          "relation": "包含",
+          "tail": "宫廷生活区",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "颐和园",
+          "relation": "位于",
+          "tail": "北京",
+          "source": "颐和园的历史.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "颐和园",
+          "relation": "借入园内",
+          "tail": "玉峰塔",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "颐和园",
+          "relation": "包含",
+          "tail": "风景游览区",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "颐和园",
+          "relation": "造园手法",
+          "tail": "借景",
+          "source": "",
+          "rel_year": ""
+        },
+        {
+          "head": "颐和园",
+          "relation": "借入园内",
+          "tail": "西山",
+          "source": "",
+          "rel_year": ""
+        },
+        {
+          "head": "颐和园",
+          "relation": "前身是",
+          "tail": "清漪园",
+          "source": "",
+          "rel_year": ""
+        },
+        {
+          "head": "康有为",
+          "relation": "参与",
+          "tail": "戊戌变法",
+          "source": "戊戌变法史料",
+          "rel_year": 1898.0
+        },
+        {
+          "head": "颐和园",
+          "relation": "重修主持者",
+          "tail": "慈禧太后",
+          "source": "",
+          "rel_year": ""
+        },
+        {
+          "head": "慈禧太后",
+          "relation": "参与",
+          "tail": "光绪慈禧相继去世",
+          "source": "《清史稿》",
+          "rel_year": 1908.0
+        },
+        {
+          "head": "慈禧太后",
+          "relation": "看戏场所",
+          "tail": "德和园大戏楼",
+          "source": "",
+          "rel_year": ""
+        },
+        {
+          "head": "慈禧太后",
+          "relation": "主持修建",
+          "tail": "颐和园重修更名",
+          "source": "清宫档案",
+          "rel_year": 1888.0
+        },
+        {
+          "head": "慈禧太后",
+          "relation": "祝寿场所",
+          "tail": "排云殿",
+          "source": "",
+          "rel_year": ""
+        },
+        {
+          "head": "慈禧太后",
+          "relation": "主持修建",
+          "tail": "慈禧六十大寿万寿庆典",
+          "source": "清宫庆典档案",
+          "rel_year": 1894.0
+        },
+        {
+          "head": "梁启超",
+          "relation": "属于",
+          "tail": "清华四大导师",
+          "source": "名人踪迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "梁启超",
+          "relation": "参与",
+          "tail": "戊戌变法",
+          "source": "戊戌变法史料",
+          "rel_year": 1898.0
+        },
+        {
+          "head": "风景游览区",
+          "relation": "包含",
+          "tail": "万寿山",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "风景游览区",
+          "relation": "包含",
+          "tail": "昆明湖",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "长廊",
+          "relation": "重建年份",
+          "tail": "1886年",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "英法联军",
+          "relation": "焚毁",
+          "tail": "清漪园",
+          "source": "",
+          "rel_year": ""
+        },
+        {
+          "head": "清漪园",
+          "relation": "毁于",
+          "tail": "英法联军",
+          "source": "",
+          "rel_year": ""
+        },
+        {
+          "head": "清漪园",
+          "relation": "损毁时间",
+          "tail": "1860年",
+          "source": "",
+          "rel_year": ""
+        },
+        {
+          "head": "长廊",
+          "relation": "终点",
+          "tail": "石丈亭",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "长廊",
+          "relation": "位于",
+          "tail": "昆明湖",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "长廊",
+          "relation": "是",
+          "tail": "国内最长游廊",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "长廊",
+          "relation": "连接",
+          "tail": "鱼藻轩",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "长廊",
+          "relation": "起点",
+          "tail": "邀月门",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "文昌阁",
+          "relation": "位于",
+          "tail": "昆明湖东堤",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "排云殿",
+          "relation": "位于",
+          "tail": "万寿山前山",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "二宫门",
+          "relation": "通往",
+          "tail": "排云殿",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "排云殿",
+          "relation": "原址为",
+          "tail": "大报恩延寿寺",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "排云门",
+          "relation": "通往",
+          "tail": "排云殿",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "鱼藻轩",
+          "relation": "邻近",
+          "tail": "排云殿",
+          "source": "名人踪迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "英法联军焚毁清漪园",
+          "relation": "焚毁",
+          "tail": "排云殿",
+          "source": "近代史史料汇编",
+          "rel_year": 1860.0
+        },
+        {
+          "head": "仁寿殿",
+          "relation": "位于",
+          "tail": "宫廷生活区",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "宫廷生活区",
+          "relation": "包含",
+          "tail": "仁寿殿",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "颐和园菊花",
+          "relation": "展览于",
+          "tail": "仁寿殿",
+          "source": "",
+          "rel_year": ""
+        },
+        {
+          "head": "英法联军焚毁清漪园",
+          "relation": "焚毁",
+          "tail": "仁寿殿",
+          "source": "近代史史料汇编",
+          "rel_year": 1860.0
+        },
+        {
+          "head": "德和园大戏楼",
+          "relation": "邻近",
+          "tail": "仁寿殿",
+          "source": "晚清宫廷戏曲史料",
+          "rel_year": 1891.0
+        },
+        {
+          "head": "仁寿殿牡丹",
+          "relation": "生长于",
+          "tail": "仁寿殿",
+          "source": "",
+          "rel_year": ""
+        },
+        {
+          "head": "光绪被软禁",
+          "relation": "发生在",
+          "tail": "玉澜堂",
+          "source": "颐和园的历史.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "夕佳楼",
+          "relation": "南接",
+          "tail": "玉澜堂",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "玉澜堂",
+          "relation": "位于",
+          "tail": "宫廷生活区",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "宫廷生活区",
+          "relation": "包含",
+          "tail": "玉澜堂",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "英法联军焚毁清漪园",
+          "relation": "焚毁",
+          "tail": "玉澜堂",
+          "source": "近代史史料汇编",
+          "rel_year": 1860.0
+        }
+      ]
+    },
+    "elapsed_seconds": 15.39,
+    "model": "qwen-plus"
+  },
+  {
+    "id": "Q07",
+    "question": "王国维在颐和园的什么位置投湖？",
+    "baseline": "王国维于1927年6月2日投昆明湖自尽，地点位于长廊西端临水建筑——**鱼藻轩**前的湖岸。鱼藻轩是颐和园长廊的重要组成部分，始建于乾隆年间，光绪时期重建，原为帝后临湖观景、登船休憩之所[Data: Sources (0), Reports (6), Entities (17), Relationships (242)]. 此处视野开阔，紧邻昆明湖心，环境静谧，与王国维作为清华国学研究院导师、逊帝溥仪“南书房行走”的身份及彼时政局剧变下的精神困境形成深刻呼应。他投湖后，遗体即从鱼藻轩附近被打捞，此事成为近代学术史与园林史交汇的悲怆印记。《清史稿》特为其立《忠义传》，而鱼藻轩自此也承载了特殊的人文记忆[Data: Reports (6), Entities (210, 211), Relationships (214, 215)]. 如今此处虽无碑铭，但长廊彩画中“伯牙摔琴”“洛神赋”等典故，无声映照着这位国学大师对文化理想的坚守与终结。",
+    "enhanced": "王国维先生于1927年6月2日在颐和园昆明湖投湖自尽，具体地点是昆明湖畔的**鱼藻轩**。鱼藻轩位于排云殿西侧，紧邻湖岸，是长廊西端连接的一处临水建筑；长廊始建于乾隆年间，光绪十二年（1886年）重建，鱼藻轩即在其西端终点附近[Data: Reports (6), Entities (17), Relationships (242)]。\n\n据知识图谱确认，王国维——浙江海宁人、近代学者、清华大学教授、清华四大导师之一——确于该日在此投湖，地点明确为“鱼藻轩”[Data: Entities (210, 211), Relationships (214, 215)]。昆明湖作为颐和园风景游览区的核心水域，原名西湖、瓮山泊，湖中分布南湖岛、藻鉴堂岛等，而鱼藻轩正坐落于其北岸，与排云殿遥相呼应。\n\n此处今无碑铭，但历史定格于此：一位以《静安文集》立言、以国学命脉为念的学者，在时代激荡中选择终结于这一方皇家园林的静水之滨。",
+    "knowledge": {
+      "seed_entities": [
+        "王国维",
+        "颐和园"
+      ],
+      "similar_entities": [
+        {
+          "name": "赵元任",
+          "seed": "王国维",
+          "score": 0.9629,
+          "type": "Person",
+          "summary": "与王国维等并称清华四大导师。"
+        },
+        {
+          "name": "陈寅恪",
+          "seed": "王国维",
+          "score": 0.9374,
+          "type": "Person",
+          "summary": "与王国维等并称清华四大导师。"
+        },
+        {
+          "name": "梁启超",
+          "seed": "王国维",
+          "score": 0.9312,
+          "type": "Person",
+          "summary": "维新派代表，戊戌变法"
+        },
+        {
+          "name": "风景游览区",
+          "seed": "颐和园",
+          "score": 0.9591,
+          "type": "Area",
+          "summary": "颐和园苑林区，主体为万寿山与昆明湖。"
+        },
+        {
+          "name": "北京西北郊",
+          "seed": "颐和园",
+          "score": 0.9446,
+          "type": "Area",
+          "summary": "颐和园所在区域，西山余脉环抱，玉泉山、万寿山分布其间。"
+        },
+        {
+          "name": "北京",
+          "seed": "颐和园",
+          "score": 0.9433,
+          "type": "Area",
+          "summary": "颐和园所在城市。"
+        }
+      ],
+      "mentioned_entities": [
+        "1927年6月2日",
+        "昆明湖",
+        "长廊",
+        "鱼藻轩"
+      ],
+      "profiles": [
+        {
+          "name": "王国维",
+          "type": "Person",
+          "summary": "浙江海宁人，近代学者，曾任清华大学教授，与梁启超、陈寅恪、赵元任并称清华四大导师。1927年6月2日在颐和园昆明湖投湖自尽。",
+          "aliases": "",
+          "properties": {
+            "type": "Person",
+            "description": "浙江海宁人，近代学者，曾任清华大学教授，与梁启超、陈寅恪、赵元任并称清华四大导师。1927年6月2日在颐和园昆明湖投湖自尽。"
+          }
+        },
+        {
+          "name": "颐和园",
+          "type": "Area",
+          "summary": "清代皇家园林，前身为清漪园，位于北京西北郊，1998年列入世界文化遗产。",
+          "aliases": "",
+          "properties": {
+            "type": "Area"
+          }
+        },
+        {
+          "name": "赵元任",
+          "type": "Person",
+          "summary": "与王国维等并称清华四大导师。",
+          "aliases": "",
+          "properties": {
+            "type": "Person",
+            "description": "与王国维等并称清华四大导师。"
+          }
+        },
+        {
+          "name": "陈寅恪",
+          "type": "Person",
+          "summary": "与王国维等并称清华四大导师。",
+          "aliases": "",
+          "properties": {
+            "type": "Person",
+            "description": "与王国维等并称清华四大导师。"
+          }
+        },
+        {
+          "name": "梁启超",
+          "type": "Person",
+          "summary": "维新派代表，戊戌变法",
+          "aliases": "",
+          "properties": {
+            "type": "Person",
+            "dynasty": "晚清",
+            "role": "维新派代表，戊戌变法"
+          }
+        },
+        {
+          "name": "风景游览区",
+          "type": "Area",
+          "summary": "颐和园苑林区，主体为万寿山与昆明湖。",
+          "aliases": "苑林区",
+          "properties": {
+            "type": "Area",
+            "description": "颐和园苑林区，主体为万寿山与昆明湖。"
+          }
+        },
+        {
+          "name": "北京西北郊",
+          "type": "Area",
+          "summary": "颐和园所在区域，西山余脉环抱，玉泉山、万寿山分布其间。",
+          "aliases": "",
+          "properties": {
+            "type": "Area",
+            "description": "颐和园所在区域，西山余脉环抱，玉泉山、万寿山分布其间。"
+          }
+        },
+        {
+          "name": "北京",
+          "type": "Area",
+          "summary": "颐和园所在城市。",
+          "aliases": "",
+          "properties": {
+            "type": "Area",
+            "description": "颐和园所在城市。"
+          }
+        },
+        {
+          "name": "1927年6月2日",
+          "type": "Time",
+          "summary": "王国维在颐和园昆明湖投湖自尽的日期。",
+          "aliases": "",
+          "properties": {
+            "type": "Time",
+            "description": "王国维在颐和园昆明湖投湖自尽的日期。"
+          }
+        },
+        {
+          "name": "昆明湖",
+          "type": "Area",
+          "summary": "清代皇家园林中最大的湖泊，原名西湖、瓮山泊，湖中有南湖岛、藻鉴堂岛、治镜阁岛。",
+          "aliases": "西湖|瓮山泊",
+          "properties": {
+            "type": "Area"
+          }
+        },
+        {
+          "name": "长廊",
+          "type": "Building",
+          "summary": "通行观景，彩绘画廊",
+          "aliases": "",
+          "properties": {
+            "type": "Building",
+            "built_year": "1750",
+            "rebuilt_year": "1886",
+            "function": "通行观景，彩绘画廊",
+            "area": "万寿山山脚昆明湖北岸",
+            "category": "廊"
+          }
+        },
+        {
+          "name": "鱼藻轩",
+          "type": "Building",
+          "summary": "昆明湖畔临水建筑，位于排云殿西侧，1927年王国维在此投湖。",
+          "aliases": "",
+          "properties": {
+            "type": "Building",
+            "description": "昆明湖畔临水建筑，位于排云殿西侧，1927年王国维在此投湖。"
+          }
+        }
+      ],
+      "triples": [
+        {
+          "head": "王国维",
+          "relation": "逝世时间",
+          "tail": "1927年6月2日",
+          "source": "名人踪迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "王国维",
+          "relation": "籍贯",
+          "tail": "浙江海宁",
+          "source": "名人踪迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "王国维",
+          "relation": "逝世于",
+          "tail": "昆明湖",
+          "source": "名人踪迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "王国维",
+          "relation": "属于",
+          "tail": "清华四大导师",
+          "source": "名人踪迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "王国维",
+          "relation": "任教于",
+          "tail": "清华大学",
+          "source": "名人踪迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "王国维",
+          "relation": "身份",
+          "tail": "近代学者",
+          "source": "名人踪迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "王国维",
+          "relation": "著作",
+          "tail": "静安文集",
+          "source": "名人踪迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "王国维",
+          "relation": "投湖地点",
+          "tail": "鱼藻轩",
+          "source": "名人踪迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "人民解放军",
+          "relation": "进驻",
+          "tail": "颐和园",
+          "source": "保护措施.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "颐和园",
+          "relation": "位于",
+          "tail": "北京西北郊",
+          "source": "颐和园的历史.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "颐和园",
+          "relation": "包含",
+          "tail": "昆明湖",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "联合国教科文组织",
+          "relation": "认定",
+          "tail": "颐和园",
+          "source": "保护措施.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "颐和园",
+          "relation": "包含",
+          "tail": "万寿山",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "颐和园",
+          "relation": "包含",
+          "tail": "宫廷生活区",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "颐和园",
+          "relation": "位于",
+          "tail": "北京",
+          "source": "颐和园的历史.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "颐和园",
+          "relation": "借入园内",
+          "tail": "玉峰塔",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "颐和园",
+          "relation": "包含",
+          "tail": "风景游览区",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "颐和园",
+          "relation": "造园手法",
+          "tail": "借景",
+          "source": "",
+          "rel_year": ""
+        },
+        {
+          "head": "颐和园",
+          "relation": "借入园内",
+          "tail": "西山",
+          "source": "",
+          "rel_year": ""
+        },
+        {
+          "head": "颐和园",
+          "relation": "前身是",
+          "tail": "清漪园",
+          "source": "",
+          "rel_year": ""
+        },
+        {
+          "head": "赵元任",
+          "relation": "属于",
+          "tail": "清华四大导师",
+          "source": "名人踪迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "陈寅恪",
+          "relation": "属于",
+          "tail": "清华四大导师",
+          "source": "名人踪迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "梁启超",
+          "relation": "属于",
+          "tail": "清华四大导师",
+          "source": "名人踪迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "梁启超",
+          "relation": "参与",
+          "tail": "戊戌变法",
+          "source": "戊戌变法史料",
+          "rel_year": 1898.0
+        },
+        {
+          "head": "风景游览区",
+          "relation": "包含",
+          "tail": "万寿山",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "风景游览区",
+          "relation": "包含",
+          "tail": "昆明湖",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "长廊",
+          "relation": "位于",
+          "tail": "昆明湖",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "昆明湖",
+          "relation": "包含",
+          "tail": "藻鉴堂岛",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "夕佳楼",
+          "relation": "位于",
+          "tail": "昆明湖",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "石丈亭",
+          "relation": "位于",
+          "tail": "昆明湖",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "长廊",
+          "relation": "终点",
+          "tail": "石丈亭",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "长廊",
+          "relation": "重建年份",
+          "tail": "1886年",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "长廊",
+          "relation": "是",
+          "tail": "国内最长游廊",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "长廊",
+          "relation": "连接",
+          "tail": "鱼藻轩",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "长廊",
+          "relation": "起点",
+          "tail": "邀月门",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "鱼藻轩",
+          "relation": "邻近",
+          "tail": "排云殿",
+          "source": "名人踪迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "鱼藻轩",
+          "relation": "位于",
+          "tail": "昆明湖",
+          "source": "名人踪迹.txt",
+          "rel_year": ""
+        }
+      ]
+    },
+    "elapsed_seconds": 13.73,
+    "model": "qwen-plus"
+  },
+  {
+    "id": "Q08",
+    "question": "耶律楚材和颐和园有什么关系？",
+    "baseline": "耶律楚材与颐和园的渊源，深植于其身后长眠之地——他去世后遵遗愿安葬于瓮山脚下，而这座瓮山，正是今日颐和园万寿山的前身[Sources: 6]。作为13世纪元初杰出的政治家、儒学大家与制度奠基者，耶律楚材曾任中书令，辅佐成吉思汗、窝阔台两朝，主持军国政务，被誉为“治天下匠”。他虽未亲历清代颐和园的营建，但其墓地所在的瓮山，自金元以来便是京西山水形胜与人文积淀之地；乾隆帝营建清漪园时，更将整座瓮山纳入皇家园林体系，山名亦随之更易为“万寿山”[Sources: 6]。因此，耶律楚材之墓是颐和园地域文脉中最早可考的重要历史层积之一，见证了这片山水从元代士大夫精神归宿，到清代皇家园林核心的漫长演进。如今虽墓迹已不可寻，但其文化象征仍被纳入颐和园历史叙事，成为连接蒙元政治文明与清代园林艺术的一条隐性脉络[Reports: 6]。",
+    "enhanced": "耶律楚材是契丹皇族后裔、元代著名政治家，官至中书令，曾于1218年跟随成吉思汗参政，辅佐蒙古政权建立早期制度。他去世后葬于瓮山脚下——这座瓮山，正是今日颐和园万寿山的前身[Sources: 6]。根据知识图谱确认，“耶律楚材 —葬于→ 万寿山”，这一史实构成其与颐和园最直接的地缘关联。\n\n颐和园前身为清漪园，始建于乾隆十五年（1750年），位于北京西北郊，主体为万寿山与昆明湖组成的风景游览区。清漪园在1860年遭英法联军焚毁，1888年重建后改名颐和园。虽耶律楚材未亲历清代园林营建，但其墓地所在的万寿山，自金元以来便是京西重要人文地标；郭守敬等元代水利专家也曾在此疏浚水源、导引玉泉山泉水汇入瓮山泊，为后世园林水系奠定基础。\n\n如今，万寿山作为颐和园核心组成部分，承载着从元代士人精神归宿到清代皇家园林的层积记忆。耶律楚材之墓虽已无存，但其“葬于万寿山”的史实，是颐和园地域历史文脉中可考的最早人物印记之一。",
+    "knowledge": {
+      "seed_entities": [
+        "耶律楚材",
+        "颐和园"
+      ],
+      "similar_entities": [
+        {
+          "name": "谭鑫培",
+          "seed": "耶律楚材",
+          "score": 0.2697,
+          "type": "Person",
+          "summary": "京剧名伶，德和园演出"
+        },
+        {
+          "name": "郭守敬",
+          "seed": "耶律楚材",
+          "score": 0.2609,
+          "type": "Person",
+          "summary": "元代水利专家，开辟上游水源，导引山泉汇入瓮山泊。"
+        },
+        {
+          "name": "王国维",
+          "seed": "耶律楚材",
+          "score": 0.2362,
+          "type": "Person",
+          "summary": "浙江海宁人，近代学者，曾任清华大学教授，与梁启超、陈寅恪、赵元任并称清华四大导师。1927年6月2日在颐和园昆明湖投湖自尽。"
+        },
+        {
+          "name": "风景游览区",
+          "seed": "颐和园",
+          "score": 0.9591,
+          "type": "Area",
+          "summary": "颐和园苑林区，主体为万寿山与昆明湖。"
+        },
+        {
+          "name": "北京西北郊",
+          "seed": "颐和园",
+          "score": 0.9446,
+          "type": "Area",
+          "summary": "颐和园所在区域，西山余脉环抱，玉泉山、万寿山分布其间。"
+        },
+        {
+          "name": "北京",
+          "seed": "颐和园",
+          "score": 0.9433,
+          "type": "Area",
+          "summary": "颐和园所在城市。"
+        }
+      ],
+      "mentioned_entities": [
+        "万寿山",
+        "中书令",
+        "成吉思汗",
+        "清漪园"
+      ],
+      "profiles": [
+        {
+          "name": "耶律楚材",
+          "type": "Person",
+          "summary": "契丹皇族后代，元代政治家，官至中书令，葬于瓮山（今万寿山）脚下。",
+          "aliases": "",
+          "properties": {
+            "type": "Person",
+            "description": "契丹皇族后代，元代政治家，官至中书令，葬于瓮山（今万寿山）脚下。"
+          }
+        },
+        {
+          "name": "颐和园",
+          "type": "Area",
+          "summary": "清代皇家园林，前身为清漪园，位于北京西北郊，1998年列入世界文化遗产。",
+          "aliases": "",
+          "properties": {
+            "type": "Area"
+          }
+        },
+        {
+          "name": "谭鑫培",
+          "type": "Person",
+          "summary": "京剧名伶，德和园演出",
+          "aliases": "",
+          "properties": {
+            "type": "Person",
+            "dynasty": "晚清",
+            "role": "京剧名伶，德和园演出"
+          }
+        },
+        {
+          "name": "郭守敬",
+          "type": "Person",
+          "summary": "元代水利专家，开辟上游水源，导引山泉汇入瓮山泊。",
+          "aliases": "",
+          "properties": {
+            "type": "Person",
+            "description": "元代水利专家，开辟上游水源，导引山泉汇入瓮山泊。"
+          }
+        },
+        {
+          "name": "王国维",
+          "type": "Person",
+          "summary": "浙江海宁人，近代学者，曾任清华大学教授，与梁启超、陈寅恪、赵元任并称清华四大导师。1927年6月2日在颐和园昆明湖投湖自尽。",
+          "aliases": "",
+          "properties": {
+            "type": "Person",
+            "description": "浙江海宁人，近代学者，曾任清华大学教授，与梁启超、陈寅恪、赵元任并称清华四大导师。1927年6月2日在颐和园昆明湖投湖自尽。"
+          }
+        },
+        {
+          "name": "风景游览区",
+          "type": "Area",
+          "summary": "颐和园苑林区，主体为万寿山与昆明湖。",
+          "aliases": "苑林区",
+          "properties": {
+            "type": "Area",
+            "description": "颐和园苑林区，主体为万寿山与昆明湖。"
+          }
+        },
+        {
+          "name": "北京西北郊",
+          "type": "Area",
+          "summary": "颐和园所在区域，西山余脉环抱，玉泉山、万寿山分布其间。",
+          "aliases": "",
+          "properties": {
+            "type": "Area",
+            "description": "颐和园所在区域，西山余脉环抱，玉泉山、万寿山分布其间。"
+          }
+        },
+        {
+          "name": "北京",
+          "type": "Area",
+          "summary": "颐和园所在城市。",
+          "aliases": "",
+          "properties": {
+            "type": "Area",
+            "description": "颐和园所在城市。"
+          }
+        },
+        {
+          "name": "万寿山",
+          "type": "Area",
+          "summary": "燕山余脉，高58.59米，颐和园主山；前山为宫廷建筑与佛香阁所在，后山分布四大部洲等建筑。",
+          "aliases": "瓮山",
+          "properties": {
+            "type": "Area"
+          }
+        },
+        {
+          "name": "中书令",
+          "type": "Concept",
+          "summary": "耶律楚材担任的官职。",
+          "aliases": "",
+          "properties": {
+            "type": "Concept",
+            "description": "耶律楚材担任的官职。"
+          }
+        },
+        {
+          "name": "成吉思汗",
+          "type": "Person",
+          "summary": "耶律楚材于1218年跟随其从军参政。",
+          "aliases": "",
+          "properties": {
+            "type": "Person",
+            "description": "耶律楚材于1218年跟随其从军参政。"
+          }
+        },
+        {
+          "name": "清漪园",
+          "type": "Area",
+          "summary": "颐和园前身，始建于乾隆十五年（1750年），1860年遭英法联军焚毁，1888年重建后改名颐和园。",
+          "aliases": "",
+          "properties": {
+            "type": "Area"
+          }
+        }
+      ],
+      "triples": [
+        {
+          "head": "耶律楚材",
+          "relation": "出生年份",
+          "tail": "1190年",
+          "source": "名人踪迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "耶律楚材",
+          "relation": "身份",
+          "tail": "元代政治家",
+          "source": "名人踪迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "耶律楚材",
+          "relation": "民族",
+          "tail": "契丹",
+          "source": "名人踪迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "耶律楚材",
+          "relation": "跟随",
+          "tail": "成吉思汗",
+          "source": "名人踪迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "耶律楚材",
+          "relation": "官职",
+          "tail": "中书令",
+          "source": "名人踪迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "耶律楚材",
+          "relation": "葬于",
+          "tail": "万寿山",
+          "source": "名人踪迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "人民解放军",
+          "relation": "进驻",
+          "tail": "颐和园",
+          "source": "保护措施.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "颐和园",
+          "relation": "位于",
+          "tail": "北京西北郊",
+          "source": "颐和园的历史.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "颐和园",
+          "relation": "包含",
+          "tail": "昆明湖",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "联合国教科文组织",
+          "relation": "认定",
+          "tail": "颐和园",
+          "source": "保护措施.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "颐和园",
+          "relation": "包含",
+          "tail": "万寿山",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "颐和园",
+          "relation": "包含",
+          "tail": "宫廷生活区",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "颐和园",
+          "relation": "位于",
+          "tail": "北京",
+          "source": "颐和园的历史.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "颐和园",
+          "relation": "借入园内",
+          "tail": "玉峰塔",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "颐和园",
+          "relation": "包含",
+          "tail": "风景游览区",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "颐和园",
+          "relation": "造园手法",
+          "tail": "借景",
+          "source": "",
+          "rel_year": ""
+        },
+        {
+          "head": "颐和园",
+          "relation": "借入园内",
+          "tail": "西山",
+          "source": "",
+          "rel_year": ""
+        },
+        {
+          "head": "颐和园",
+          "relation": "前身是",
+          "tail": "清漪园",
+          "source": "",
+          "rel_year": ""
+        },
+        {
+          "head": "谭鑫培",
+          "relation": "身份",
+          "tail": "京剧名家",
+          "source": "",
+          "rel_year": ""
+        },
+        {
+          "head": "谭鑫培",
+          "relation": "演出于",
+          "tail": "德和园大戏楼",
+          "source": "晚清宫廷戏曲史料",
+          "rel_year": ""
+        },
+        {
+          "head": "郭守敬",
+          "relation": "身份",
+          "tail": "元代水利专家",
+          "source": "颐和园的历史.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "郭守敬",
+          "relation": "开辟",
+          "tail": "玉泉山泉水",
+          "source": "颐和园的历史.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "王国维",
+          "relation": "逝世时间",
+          "tail": "1927年6月2日",
+          "source": "名人踪迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "王国维",
+          "relation": "籍贯",
+          "tail": "浙江海宁",
+          "source": "名人踪迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "王国维",
+          "relation": "逝世于",
+          "tail": "昆明湖",
+          "source": "名人踪迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "王国维",
+          "relation": "属于",
+          "tail": "清华四大导师",
+          "source": "名人踪迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "王国维",
+          "relation": "任教于",
+          "tail": "清华大学",
+          "source": "名人踪迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "王国维",
+          "relation": "身份",
+          "tail": "近代学者",
+          "source": "名人踪迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "风景游览区",
+          "relation": "包含",
+          "tail": "万寿山",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "风景游览区",
+          "relation": "包含",
+          "tail": "昆明湖",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "万寿山",
+          "relation": "包含",
+          "tail": "万寿山山顶",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "万寿山",
+          "relation": "包含",
+          "tail": "万寿山前山",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "万寿山",
+          "relation": "包含",
+          "tail": "万寿山后山",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "英法联军",
+          "relation": "焚毁",
+          "tail": "清漪园",
+          "source": "",
+          "rel_year": ""
+        },
+        {
+          "head": "清漪园",
+          "relation": "损毁时间",
+          "tail": "1860年",
+          "source": "",
+          "rel_year": ""
+        },
+        {
+          "head": "清漪园",
+          "relation": "毁于",
+          "tail": "英法联军",
+          "source": "",
+          "rel_year": ""
+        }
+      ]
+    },
+    "elapsed_seconds": 14.74,
+    "model": "qwen-plus"
+  },
+  {
+    "id": "Q09",
+    "question": "昆明湖和西堤有什么特点？",
+    "baseline": "昆明湖是颐和园的“水之心脏”，其前身可追溯至元代郭守敬疏浚而成的瓮山泊，曾为元大都漕运蓄水水库；乾隆时期大规模拓展湖面，形成今日约220公顷的广阔水域。湖水承自玉泉山、西山诸泉，经古代水利系统导入，兼具景观、防洪、供水与灌溉多重功能。夏季满湖荷花盛放，冬季冰面如镜，四时皆景；湖中十七孔桥横跨东堤与南湖岛，桥栏雕刻五百余只神态各异的石狮，堪称清代石作巅峰。西堤则仿杭州西湖苏堤而建，纵贯昆明湖西部，全长逾千米，六桥（界湖桥、豳风桥、玉带桥、镜桥、练桥、柳桥）错落其间，桃柳相间——春日桃花灼灼、垂柳依依，尽得江南烟雨意趣。值得注意的是，西堤并非简单复制，而是结合北方地貌调整尺度与节奏，堤岸舒展柔和，与万寿山倒影相映成趣，体现“虽由人作，宛自天开”的造园哲思[Data: Sources (0, 3), Reports (2), Relationships (236, 247)]。",
+    "enhanced": "昆明湖是清代皇家园林中最大的湖泊，原名西湖、瓮山泊，湖面广阔，现为颐和园风景游览区的核心水域。它承自玉泉山等西山诸泉，元代水利专家郭守敬曾开辟上游水源，导引山泉汇入瓮山泊，为后世昆明湖奠定基础。湖中分布南湖岛、藻鉴堂岛、治镜阁岛三座湖心岛，长廊、夕佳楼、石丈亭、对鸥舫、鱼藻轩等景观均环湖而设。\n\n西堤纵贯昆明湖西部，全长约2.5公里，仿杭州西湖苏堤而建，但结合北方地貌调整尺度与节奏。堤上六桥——界湖桥、豳风桥、玉带桥、镜桥、练桥、柳桥——错落有致；其中玉带桥为汉白玉高拱石拱桥，是西堤标志性建筑。西堤古旱柳群与西堤碧桃相映成趣，春日山桃烂漫、垂柳依依，尽显江南意象。景明楼亦坐落于西堤，仿岳阳楼形制，三层楼阁，登临可观湖光山色。西堤与万寿山倒影相映，体现“虽由人作，宛自天开”的造园理念。",
+    "knowledge": {
+      "seed_entities": [
+        "昆明湖",
+        "西堤"
+      ],
+      "similar_entities": [
+        {
+          "name": "治镜阁岛",
+          "seed": "昆明湖",
+          "score": 0.8648,
+          "type": "Area",
+          "summary": "昆明湖湖心三岛之一。"
+        },
+        {
+          "name": "藻鉴堂岛",
+          "seed": "昆明湖",
+          "score": 0.8477,
+          "type": "Area",
+          "summary": "昆明湖湖心三岛之一。"
+        },
+        {
+          "name": "风景游览区",
+          "seed": "昆明湖",
+          "score": 0.787,
+          "type": "Area",
+          "summary": "颐和园苑林区，主体为万寿山与昆明湖。"
+        },
+        {
+          "name": "景明楼",
+          "seed": "西堤",
+          "score": 0.8792,
+          "type": "Artifact",
+          "summary": "仿岳阳楼形制，三层楼阁，登楼可观湖景"
+        },
+        {
+          "name": "西堤古旱柳群",
+          "seed": "西堤",
+          "score": 0.584,
+          "type": "Plant",
+          "summary": "复刻苏堤春晓，江南意象"
+        },
+        {
+          "name": "西堤碧桃",
+          "seed": "西堤",
+          "score": 0.5676,
+          "type": "Plant",
+          "summary": "春色烂漫"
+        }
+      ],
+      "mentioned_entities": [
+        "颐和园",
+        "郭守敬",
+        "玉泉山",
+        "十七孔桥",
+        "南湖岛",
+        "界湖桥",
+        "豳风桥",
+        "玉带桥"
+      ],
+      "profiles": [
+        {
+          "name": "昆明湖",
+          "type": "Area",
+          "summary": "清代皇家园林中最大的湖泊，原名西湖、瓮山泊，湖中有南湖岛、藻鉴堂岛、治镜阁岛。",
+          "aliases": "西湖|瓮山泊",
+          "properties": {
+            "type": "Area"
+          }
+        },
+        {
+          "name": "西堤",
+          "type": "Area",
+          "summary": "",
+          "aliases": "",
+          "properties": {
+            "type": "Area"
+          }
+        },
+        {
+          "name": "治镜阁岛",
+          "type": "Area",
+          "summary": "昆明湖湖心三岛之一。",
+          "aliases": "",
+          "properties": {
+            "type": "Area",
+            "description": "昆明湖湖心三岛之一。"
+          }
+        },
+        {
+          "name": "藻鉴堂岛",
+          "type": "Area",
+          "summary": "昆明湖湖心三岛之一。",
+          "aliases": "",
+          "properties": {
+            "type": "Area",
+            "description": "昆明湖湖心三岛之一。"
+          }
+        },
+        {
+          "name": "风景游览区",
+          "type": "Area",
+          "summary": "颐和园苑林区，主体为万寿山与昆明湖。",
+          "aliases": "苑林区",
+          "properties": {
+            "type": "Area",
+            "description": "颐和园苑林区，主体为万寿山与昆明湖。"
+          }
+        },
+        {
+          "name": "景明楼",
+          "type": "Artifact",
+          "summary": "仿岳阳楼形制，三层楼阁，登楼可观湖景",
+          "aliases": "",
+          "properties": {
+            "type": "Artifact",
+            "location": "西堤南段",
+            "category": "建筑",
+            "year": "1750年建1992年复建",
+            "description": "仿岳阳楼形制，三层楼阁，登楼可观湖景",
+            "historical_value": "江南名楼仿建，西堤观景建筑",
+            "material": "木构"
+          }
+        },
+        {
+          "name": "西堤古旱柳群",
+          "type": "Plant",
+          "summary": "复刻苏堤春晓，江南意象",
+          "aliases": "",
+          "properties": {
+            "type": "Plant",
+            "location": "西堤沿线",
+            "category": "古树名木"
+          }
+        },
+        {
+          "name": "西堤碧桃",
+          "type": "Plant",
+          "summary": "春色烂漫",
+          "aliases": "",
+          "properties": {
+            "type": "Plant",
+            "location": "西堤乐寿堂周边",
+            "category": "花卉"
+          }
+        },
+        {
+          "name": "颐和园",
+          "type": "Area",
+          "summary": "清代皇家园林，前身为清漪园，位于北京西北郊，1998年列入世界文化遗产。",
+          "aliases": "",
+          "properties": {
+            "type": "Area"
+          }
+        },
+        {
+          "name": "郭守敬",
+          "type": "Person",
+          "summary": "元代水利专家，开辟上游水源，导引山泉汇入瓮山泊。",
+          "aliases": "",
+          "properties": {
+            "type": "Person",
+            "description": "元代水利专家，开辟上游水源，导引山泉汇入瓮山泊。"
+          }
+        },
+        {
+          "name": "玉泉山",
+          "type": "Area",
+          "summary": "",
+          "aliases": "",
+          "properties": {
+            "type": "Area"
+          }
+        },
+        {
+          "name": "十七孔桥",
+          "type": "Building",
+          "summary": "通行、冬至金光穿洞景观",
+          "aliases": "",
+          "properties": {
+            "type": "Building",
+            "built_year": "1750",
+            "function": "通行、冬至金光穿洞景观",
+            "area": "昆明湖水域景区",
+            "category": "桥"
+          }
+        },
+        {
+          "name": "南湖岛",
+          "type": "Area",
+          "summary": "",
+          "aliases": "",
+          "properties": {
+            "type": "Area"
+          }
+        },
+        {
+          "name": "界湖桥",
+          "type": "Building",
+          "summary": "",
+          "aliases": "",
+          "properties": {
+            "type": "Building"
+          }
+        },
+        {
+          "name": "豳风桥",
+          "type": "Building",
+          "summary": "",
+          "aliases": "",
+          "properties": {
+            "type": "Building"
+          }
+        },
+        {
+          "name": "玉带桥",
+          "type": "Building",
+          "summary": "通航、西堤标志性桥梁",
+          "aliases": "",
+          "properties": {
+            "type": "Building",
+            "built_year": "1750",
+            "function": "通航、西堤标志性桥梁",
+            "area": "西堤",
+            "category": "桥"
+          }
+        }
+      ],
+      "triples": [
+        {
+          "head": "长廊",
+          "relation": "位于",
+          "tail": "昆明湖",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "昆明湖",
+          "relation": "包含",
+          "tail": "藻鉴堂岛",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "王国维",
+          "relation": "逝世于",
+          "tail": "昆明湖",
+          "source": "名人踪迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "颐和园",
+          "relation": "包含",
+          "tail": "昆明湖",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "夕佳楼",
+          "relation": "位于",
+          "tail": "昆明湖",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "石丈亭",
+          "relation": "位于",
+          "tail": "昆明湖",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "昆明湖",
+          "relation": "包含",
+          "tail": "南湖岛",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "昆明湖",
+          "relation": "是",
+          "tail": "清代皇家最大湖泊",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "昆明湖",
+          "relation": "包含",
+          "tail": "治镜阁岛",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "风景游览区",
+          "relation": "包含",
+          "tail": "昆明湖",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "对鸥舫",
+          "relation": "位于",
+          "tail": "昆明湖",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "鱼藻轩",
+          "relation": "位于",
+          "tail": "昆明湖",
+          "source": "名人踪迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "西堤古旱柳群",
+          "relation": "生长于",
+          "tail": "西堤",
+          "source": "",
+          "rel_year": ""
+        },
+        {
+          "head": "西堤",
+          "relation": "全长",
+          "tail": "约2.5公里",
+          "source": "",
+          "rel_year": ""
+        },
+        {
+          "head": "西堤山桃",
+          "relation": "生长于",
+          "tail": "西堤",
+          "source": "",
+          "rel_year": ""
+        },
+        {
+          "head": "西堤碧桃",
+          "relation": "生长于",
+          "tail": "西堤",
+          "source": "",
+          "rel_year": ""
+        },
+        {
+          "head": "景明楼",
+          "relation": "位于",
+          "tail": "西堤",
+          "source": "",
+          "rel_year": ""
+        },
+        {
+          "head": "风景游览区",
+          "relation": "包含",
+          "tail": "万寿山",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "颐和园",
+          "relation": "包含",
+          "tail": "风景游览区",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "景明楼",
+          "relation": "仿建自",
+          "tail": "岳阳楼",
+          "source": "",
+          "rel_year": ""
+        },
+        {
+          "head": "人民解放军",
+          "relation": "进驻",
+          "tail": "颐和园",
+          "source": "保护措施.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "颐和园",
+          "relation": "位于",
+          "tail": "北京西北郊",
+          "source": "颐和园的历史.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "联合国教科文组织",
+          "relation": "认定",
+          "tail": "颐和园",
+          "source": "保护措施.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "颐和园",
+          "relation": "包含",
+          "tail": "万寿山",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "颐和园",
+          "relation": "包含",
+          "tail": "宫廷生活区",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "郭守敬",
+          "relation": "身份",
+          "tail": "元代水利专家",
+          "source": "颐和园的历史.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "郭守敬",
+          "relation": "开辟",
+          "tail": "玉泉山泉水",
+          "source": "颐和园的历史.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "玉峰塔",
+          "relation": "位于",
+          "tail": "玉泉山",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "颐和园",
+          "relation": "借入园内",
+          "tail": "玉泉山",
+          "source": "",
+          "rel_year": ""
+        },
+        {
+          "head": "十七孔桥",
+          "relation": "石狮数量",
+          "tail": "544只",
+          "source": "",
+          "rel_year": ""
+        },
+        {
+          "head": "昆明湖水上游",
+          "relation": "途经",
+          "tail": "十七孔桥",
+          "source": "",
+          "rel_year": ""
+        },
+        {
+          "head": "修蝀凌波",
+          "relation": "位于",
+          "tail": "十七孔桥",
+          "source": "",
+          "rel_year": ""
+        },
+        {
+          "head": "十七孔桥",
+          "relation": "桥洞数量",
+          "tail": "17个",
+          "source": "",
+          "rel_year": ""
+        },
+        {
+          "head": "十七孔桥",
+          "relation": "全长",
+          "tail": "150米",
+          "source": "",
+          "rel_year": ""
+        },
+        {
+          "head": "十七孔桥",
+          "relation": "连接",
+          "tail": "廓如亭",
+          "source": "颐和园石桥建筑史料",
+          "rel_year": 1750.0
+        },
+        {
+          "head": "昆明湖水上游",
+          "relation": "途经",
+          "tail": "南湖岛",
+          "source": "",
+          "rel_year": ""
+        },
+        {
+          "head": "西堤六桥",
+          "relation": "包含",
+          "tail": "界湖桥",
+          "source": "",
+          "rel_year": ""
+        },
+        {
+          "head": "西堤六桥",
+          "relation": "包含",
+          "tail": "豳风桥",
+          "source": "",
+          "rel_year": ""
+        },
+        {
+          "head": "玉带桥",
+          "relation": "材质",
+          "tail": "汉白玉",
+          "source": "",
+          "rel_year": ""
+        },
+        {
+          "head": "玉带桥",
+          "relation": "建筑类型",
+          "tail": "高拱石拱桥",
+          "source": "",
+          "rel_year": ""
+        },
+        {
+          "head": "西堤赏花线",
+          "relation": "途经",
+          "tail": "玉带桥",
+          "source": "",
+          "rel_year": ""
+        },
+        {
+          "head": "西堤六桥",
+          "relation": "包含",
+          "tail": "玉带桥",
+          "source": "",
+          "rel_year": ""
+        }
+      ]
+    },
+    "elapsed_seconds": 15.01,
+    "model": "qwen-plus"
+  },
+  {
+    "id": "Q10",
+    "question": "颐和园经历了哪些重要的历史事件？",
+    "baseline": "颐和园的历史，是一部浓缩晚清兴衰与文化韧性的厚重长卷。它肇始于乾隆十五年（1750年）的清漪园，为庆贺皇太后寿辰并治理西北水系而建[Data: Sources (0, 6)]。1860年，第二次鸦片战争中，英法联军攻入北京，焚毁清漪园，仅余残迹[Data: Reports (0), Relationships (316), Entities (272)]。光绪十四年（1888年），慈禧太后以“颐养冲和”为名重建，并挪用部分海军经费，工程由海军衙门主导，园名正式更改为“颐和园”[Data: Reports (0)]。1900年，八国联军（含沙俄军队）再次占领颐和园，造成严重破坏[Data: Reports (0), Relationships (348)]。光绪二十八年（1902年）起，清廷陆续修复主要建筑。1927年，国学大师王国维在昆明湖鱼藻轩投湖自尽，成为逊清遗绪与文化殉节的悲怆注脚[Data: Reports (6), Sources (0)]。1948年12月，人民解放军进驻颐和园；1959年、1960年又开展大规模修缮与疏浚[Data: Entities (94, 92, 91)]。1998年12月，颐和园被联合国教科文组织列为世界文化遗产，标志着其历史价值与艺术成就获得全球公认[Data: Reports (0), Entities (80), Relationships (54, 55)]。",
+    "enhanced": "颐和园的历史，紧密关联着清代国运的起伏。它前身是乾隆十五年（1750年）所建的清漪园，位于北京西北郊，以万寿山与昆明湖为主体，属清代皇家园林[Data: Sources (0,6); Entities (80,94,92,91)]。1860年，英法联军焚毁清漪园，园内建筑尽毁[Data: Reports (0); Relationships (316); Entities (272); 三元组：英法联军—焚毁→清漪园；清漪园—损毁时间→1860年]。  \n1888年，慈禧太后主持重修，并将园名更改为“颐和园”，工程由海军衙门负责[Data: Reports (0); 三元组：颐和园—重修更名年份→1888年；颐和园—重修主持者→慈禧太后]。  \n1900年，八国联军劫掠颐和园，造成严重破坏[Data: Reports (0); Relationships (348); 三元组：八国联军—劫掠→颐和园]。  \n1927年6月2日，近代学者、清华四大导师之一王国维在昆明湖投湖自尽[Data: Reports (6); Entities (94,92,91); 三元组：王国维—逝世时间→1927年6月2日；王国维—逝世于→昆明湖；王国维—身份→近代学者；王国维—属于→清华四大导师]。  \n1948年12月，人民解放军进驻颐和园[Data: Entities (94,92,91); 三元组：人民解放军—进驻→颐和园]。1998年12月，联合国教科文组织将颐和园列入世界文化遗产[Data: Reports (0); Entities (80); Relationships (54,55); 三元组：联合国教科文组织—认定→颐和园]。",
+    "knowledge": {
+      "seed_entities": [
+        "颐和园"
+      ],
+      "similar_entities": [
+        {
+          "name": "风景游览区",
+          "seed": "颐和园",
+          "score": 0.9591,
+          "type": "Area",
+          "summary": "颐和园苑林区，主体为万寿山与昆明湖。"
+        },
+        {
+          "name": "北京西北郊",
+          "seed": "颐和园",
+          "score": 0.9446,
+          "type": "Area",
+          "summary": "颐和园所在区域，西山余脉环抱，玉泉山、万寿山分布其间。"
+        },
+        {
+          "name": "北京",
+          "seed": "颐和园",
+          "score": 0.9433,
+          "type": "Area",
+          "summary": "颐和园所在城市。"
+        }
+      ],
+      "mentioned_entities": [
+        "清漪园",
+        "1860年",
+        "英法联军",
+        "1888年",
+        "慈禧太后",
+        "八国联军",
+        "王国维",
+        "昆明湖"
+      ],
+      "profiles": [
+        {
+          "name": "颐和园",
+          "type": "Area",
+          "summary": "清代皇家园林，前身为清漪园，位于北京西北郊，1998年列入世界文化遗产。",
+          "aliases": "",
+          "properties": {
+            "type": "Area"
+          }
+        },
+        {
+          "name": "风景游览区",
+          "type": "Area",
+          "summary": "颐和园苑林区，主体为万寿山与昆明湖。",
+          "aliases": "苑林区",
+          "properties": {
+            "type": "Area",
+            "description": "颐和园苑林区，主体为万寿山与昆明湖。"
+          }
+        },
+        {
+          "name": "北京西北郊",
+          "type": "Area",
+          "summary": "颐和园所在区域，西山余脉环抱，玉泉山、万寿山分布其间。",
+          "aliases": "",
+          "properties": {
+            "type": "Area",
+            "description": "颐和园所在区域，西山余脉环抱，玉泉山、万寿山分布其间。"
+          }
+        },
+        {
+          "name": "北京",
+          "type": "Area",
+          "summary": "颐和园所在城市。",
+          "aliases": "",
+          "properties": {
+            "type": "Area",
+            "description": "颐和园所在城市。"
+          }
+        },
+        {
+          "name": "清漪园",
+          "type": "Area",
+          "summary": "颐和园前身，始建于乾隆十五年（1750年），1860年遭英法联军焚毁，1888年重建后改名颐和园。",
+          "aliases": "",
+          "properties": {
+            "type": "Area"
+          }
+        },
+        {
+          "name": "1860年",
+          "type": "Time",
+          "summary": "",
+          "aliases": "",
+          "properties": {
+            "type": "Time"
+          }
+        },
+        {
+          "name": "英法联军",
+          "type": "Organization",
+          "summary": "",
+          "aliases": "",
+          "properties": {
+            "type": "Organization"
+          }
+        },
+        {
+          "name": "1888年",
+          "type": "Time",
+          "summary": "",
+          "aliases": "",
+          "properties": {
+            "type": "Time"
+          }
+        },
+        {
+          "name": "慈禧太后",
+          "type": "Person",
+          "summary": "晚清实际统治者，重修颐和园",
+          "aliases": "",
+          "properties": {
+            "type": "Person",
+            "dynasty": "晚清",
+            "role": "晚清实际统治者，重修颐和园"
+          }
+        },
+        {
+          "name": "八国联军",
+          "type": "Organization",
+          "summary": "",
+          "aliases": "",
+          "properties": {
+            "type": "Organization"
+          }
+        },
+        {
+          "name": "王国维",
+          "type": "Person",
+          "summary": "浙江海宁人，近代学者，曾任清华大学教授，与梁启超、陈寅恪、赵元任并称清华四大导师。1927年6月2日在颐和园昆明湖投湖自尽。",
+          "aliases": "",
+          "properties": {
+            "type": "Person",
+            "description": "浙江海宁人，近代学者，曾任清华大学教授，与梁启超、陈寅恪、赵元任并称清华四大导师。1927年6月2日在颐和园昆明湖投湖自尽。"
+          }
+        },
+        {
+          "name": "昆明湖",
+          "type": "Area",
+          "summary": "清代皇家园林中最大的湖泊，原名西湖、瓮山泊，湖中有南湖岛、藻鉴堂岛、治镜阁岛。",
+          "aliases": "西湖|瓮山泊",
+          "properties": {
+            "type": "Area"
+          }
+        }
+      ],
+      "triples": [
+        {
+          "head": "人民解放军",
+          "relation": "进驻",
+          "tail": "颐和园",
+          "source": "保护措施.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "颐和园",
+          "relation": "位于",
+          "tail": "北京西北郊",
+          "source": "颐和园的历史.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "颐和园",
+          "relation": "包含",
+          "tail": "昆明湖",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "联合国教科文组织",
+          "relation": "认定",
+          "tail": "颐和园",
+          "source": "保护措施.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "颐和园",
+          "relation": "包含",
+          "tail": "万寿山",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "颐和园",
+          "relation": "包含",
+          "tail": "宫廷生活区",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "颐和园",
+          "relation": "位于",
+          "tail": "北京",
+          "source": "颐和园的历史.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "颐和园",
+          "relation": "借入园内",
+          "tail": "玉峰塔",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "颐和园",
+          "relation": "包含",
+          "tail": "风景游览区",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "颐和园",
+          "relation": "造园手法",
+          "tail": "借景",
+          "source": "",
+          "rel_year": ""
+        },
+        {
+          "head": "颐和园",
+          "relation": "借入园内",
+          "tail": "西山",
+          "source": "",
+          "rel_year": ""
+        },
+        {
+          "head": "颐和园",
+          "relation": "前身是",
+          "tail": "清漪园",
+          "source": "",
+          "rel_year": ""
+        },
+        {
+          "head": "风景游览区",
+          "relation": "包含",
+          "tail": "万寿山",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "风景游览区",
+          "relation": "包含",
+          "tail": "昆明湖",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "英法联军",
+          "relation": "焚毁",
+          "tail": "清漪园",
+          "source": "",
+          "rel_year": ""
+        },
+        {
+          "head": "清漪园",
+          "relation": "损毁时间",
+          "tail": "1860年",
+          "source": "",
+          "rel_year": ""
+        },
+        {
+          "head": "清漪园",
+          "relation": "毁于",
+          "tail": "英法联军",
+          "source": "",
+          "rel_year": ""
+        },
+        {
+          "head": "颐和园",
+          "relation": "重修更名年份",
+          "tail": "1888年",
+          "source": "",
+          "rel_year": ""
+        },
+        {
+          "head": "颐和园",
+          "relation": "重修主持者",
+          "tail": "慈禧太后",
+          "source": "",
+          "rel_year": ""
+        },
+        {
+          "head": "慈禧太后",
+          "relation": "参与",
+          "tail": "光绪慈禧相继去世",
+          "source": "《清史稿》",
+          "rel_year": 1908.0
+        },
+        {
+          "head": "慈禧太后",
+          "relation": "看戏场所",
+          "tail": "德和园大戏楼",
+          "source": "",
+          "rel_year": ""
+        },
+        {
+          "head": "慈禧太后",
+          "relation": "主持修建",
+          "tail": "颐和园重修更名",
+          "source": "清宫档案",
+          "rel_year": 1888.0
+        },
+        {
+          "head": "慈禧太后",
+          "relation": "祝寿场所",
+          "tail": "排云殿",
+          "source": "",
+          "rel_year": ""
+        },
+        {
+          "head": "慈禧太后",
+          "relation": "主持修建",
+          "tail": "慈禧六十大寿万寿庆典",
+          "source": "清宫庆典档案",
+          "rel_year": 1894.0
+        },
+        {
+          "head": "八国联军",
+          "relation": "劫掠",
+          "tail": "颐和园",
+          "source": "",
+          "rel_year": ""
+        },
+        {
+          "head": "王国维",
+          "relation": "逝世时间",
+          "tail": "1927年6月2日",
+          "source": "名人踪迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "王国维",
+          "relation": "籍贯",
+          "tail": "浙江海宁",
+          "source": "名人踪迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "王国维",
+          "relation": "逝世于",
+          "tail": "昆明湖",
+          "source": "名人踪迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "王国维",
+          "relation": "属于",
+          "tail": "清华四大导师",
+          "source": "名人踪迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "王国维",
+          "relation": "任教于",
+          "tail": "清华大学",
+          "source": "名人踪迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "王国维",
+          "relation": "身份",
+          "tail": "近代学者",
+          "source": "名人踪迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "长廊",
+          "relation": "位于",
+          "tail": "昆明湖",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "昆明湖",
+          "relation": "包含",
+          "tail": "藻鉴堂岛",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "夕佳楼",
+          "relation": "位于",
+          "tail": "昆明湖",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        },
+        {
+          "head": "石丈亭",
+          "relation": "位于",
+          "tail": "昆明湖",
+          "source": "颐和园名胜古迹.txt",
+          "rel_year": ""
+        }
+      ]
+    },
+    "elapsed_seconds": 20.46,
+    "model": "qwen-plus"
+  }
+]
